@@ -1,0 +1,2734 @@
+{
+ "components": {
+  "schemas": {
+   "AgentMessage": {
+    "properties": {
+     "content": {
+      "title": "Content",
+      "type": "string"
+     },
+     "from": {
+      "title": "From",
+      "type": "string"
+     },
+     "to": {
+      "title": "To",
+      "type": "string"
+     },
+     "ts": {
+      "anyOf": [
+       {
+        "type": "string"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Ts"
+     }
+    },
+    "required": [
+     "from",
+     "to",
+     "content"
+    ],
+    "title": "AgentMessage",
+    "type": "object"
+   },
+   "AlertOut": {
+    "additionalProperties": true,
+    "properties": {
+     "alert_id": {
+      "title": "Alert Id",
+      "type": "string"
+     },
+     "analyst_note": {
+      "anyOf": [
+       {
+        "type": "string"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "default": "",
+      "title": "Analyst Note"
+     },
+     "entity_id": {
+      "anyOf": [
+       {
+        "type": "string"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Entity Id"
+     },
+     "evidence": {
+      "additionalProperties": true,
+      "default": {},
+      "title": "Evidence",
+      "type": "object"
+     },
+     "frame_id": {
+      "title": "Frame Id",
+      "type": "integer"
+     },
+     "message": {
+      "title": "Message",
+      "type": "string"
+     },
+     "recommendation": {
+      "default": "",
+      "title": "Recommendation",
+      "type": "string"
+     },
+     "rule_id": {
+      "title": "Rule Id",
+      "type": "string"
+     },
+     "severity": {
+      "title": "Severity",
+      "type": "string"
+     },
+     "severity_rank": {
+      "title": "Severity Rank",
+      "type": "integer"
+     },
+     "ts": {
+      "title": "Ts",
+      "type": "string"
+     },
+     "zone": {
+      "title": "Zone",
+      "type": "string"
+     }
+    },
+    "required": [
+     "alert_id",
+     "rule_id",
+     "severity",
+     "severity_rank",
+     "message",
+     "ts",
+     "frame_id",
+     "zone"
+    ],
+    "title": "AlertOut",
+    "type": "object"
+   },
+   "AskIn": {
+    "properties": {
+     "question": {
+      "title": "Question",
+      "type": "string"
+     }
+    },
+    "required": [
+     "question"
+    ],
+    "title": "AskIn",
+    "type": "object"
+   },
+   "AskOut": {
+    "properties": {
+     "answer": {
+      "title": "Answer",
+      "type": "string"
+     },
+     "evidence": {
+      "default": [],
+      "items": {
+       "additionalProperties": true,
+       "type": "object"
+      },
+      "title": "Evidence",
+      "type": "array"
+     },
+     "mode": {
+      "title": "Mode",
+      "type": "string"
+     },
+     "tool_calls": {
+      "items": {
+       "type": "string"
+      },
+      "title": "Tool Calls",
+      "type": "array"
+     }
+    },
+    "required": [
+     "answer",
+     "mode",
+     "tool_calls"
+    ],
+    "title": "AskOut",
+    "type": "object"
+   },
+   "Body_upload_video_videos_upload_post": {
+    "properties": {
+     "file": {
+      "contentMediaType": "application/octet-stream",
+      "title": "File",
+      "type": "string"
+     }
+    },
+    "required": [
+     "file"
+    ],
+    "title": "Body_upload_video_videos_upload_post",
+    "type": "object"
+   },
+   "DecisionIn": {
+    "properties": {
+     "approved": {
+      "title": "Approved",
+      "type": "boolean"
+     },
+     "by": {
+      "default": "operator",
+      "title": "By",
+      "type": "string"
+     },
+     "note": {
+      "default": "",
+      "title": "Note",
+      "type": "string"
+     }
+    },
+    "required": [
+     "approved"
+    ],
+    "title": "DecisionIn",
+    "type": "object"
+   },
+   "DroneOut": {
+    "properties": {
+     "audit": {
+      "items": {
+       "additionalProperties": true,
+       "type": "object"
+      },
+      "title": "Audit",
+      "type": "array"
+     },
+     "fail_next": {
+      "title": "Fail Next",
+      "type": "integer"
+     },
+     "status": {
+      "$ref": "#/components/schemas/DroneStatusOut"
+     }
+    },
+    "required": [
+     "status",
+     "audit",
+     "fail_next"
+    ],
+    "title": "DroneOut",
+    "type": "object"
+   },
+   "DroneStatusOut": {
+    "additionalProperties": true,
+    "properties": {
+     "altitude_m": {
+      "title": "Altitude M",
+      "type": "number"
+     },
+     "battery_pct": {
+      "title": "Battery Pct",
+      "type": "number"
+     },
+     "drone_id": {
+      "title": "Drone Id",
+      "type": "string"
+     },
+     "est_flight_minutes": {
+      "title": "Est Flight Minutes",
+      "type": "integer"
+     },
+     "flight_ready": {
+      "title": "Flight Ready",
+      "type": "boolean"
+     },
+     "link_ok": {
+      "title": "Link Ok",
+      "type": "boolean"
+     },
+     "recording": {
+      "title": "Recording",
+      "type": "boolean"
+     },
+     "spotlight": {
+      "title": "Spotlight",
+      "type": "boolean"
+     },
+     "status": {
+      "title": "Status",
+      "type": "string"
+     },
+     "zone": {
+      "title": "Zone",
+      "type": "string"
+     }
+    },
+    "required": [
+     "drone_id",
+     "zone",
+     "battery_pct",
+     "altitude_m",
+     "status",
+     "link_ok",
+     "spotlight",
+     "recording",
+     "flight_ready",
+     "est_flight_minutes"
+    ],
+    "title": "DroneStatusOut",
+    "type": "object"
+   },
+   "EntityOut": {
+    "properties": {
+     "alert_ids": {
+      "items": {
+       "type": "string"
+      },
+      "title": "Alert Ids",
+      "type": "array"
+     },
+     "clothing": {
+      "anyOf": [
+       {
+        "type": "string"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Clothing"
+     },
+     "entity_id": {
+      "title": "Entity Id",
+      "type": "string"
+     },
+     "entries": {
+      "items": {
+       "type": "string"
+      },
+      "title": "Entries",
+      "type": "array"
+     },
+     "first_seen": {
+      "title": "First Seen",
+      "type": "string"
+     },
+     "history": {
+      "items": {
+       "additionalProperties": true,
+       "type": "object"
+      },
+      "title": "History",
+      "type": "array"
+     },
+     "known": {
+      "anyOf": [
+       {
+        "type": "boolean"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Known"
+     },
+     "label": {
+      "title": "Label",
+      "type": "string"
+     },
+     "last_seen": {
+      "title": "Last Seen",
+      "type": "string"
+     },
+     "object_type": {
+      "title": "Object Type",
+      "type": "string"
+     },
+     "possible_match": {
+      "anyOf": [
+       {
+        "additionalProperties": true,
+        "type": "object"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Possible Match"
+     },
+     "role": {
+      "anyOf": [
+       {
+        "type": "string"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Role"
+     },
+     "sightings": {
+      "title": "Sightings",
+      "type": "integer"
+     },
+     "zone": {
+      "title": "Zone",
+      "type": "string"
+     },
+     "zone_minutes": {
+      "additionalProperties": {
+       "type": "number"
+      },
+      "title": "Zone Minutes",
+      "type": "object"
+     }
+    },
+    "required": [
+     "entity_id",
+     "object_type",
+     "label",
+     "first_seen",
+     "last_seen",
+     "zone",
+     "sightings",
+     "entries",
+     "zone_minutes",
+     "history",
+     "alert_ids"
+    ],
+    "title": "EntityOut",
+    "type": "object"
+   },
+   "EventOut": {
+    "properties": {
+     "data": {
+      "additionalProperties": true,
+      "title": "Data",
+      "type": "object"
+     },
+     "seq": {
+      "title": "Seq",
+      "type": "integer"
+     },
+     "type": {
+      "title": "Type",
+      "type": "string"
+     }
+    },
+    "required": [
+     "seq",
+     "type",
+     "data"
+    ],
+    "title": "EventOut",
+    "type": "object"
+   },
+   "FootageClip": {
+    "properties": {
+     "clip": {
+      "title": "Clip",
+      "type": "string"
+     },
+     "frames": {
+      "title": "Frames",
+      "type": "integer"
+     },
+     "night": {
+      "title": "Night",
+      "type": "boolean"
+     },
+     "zone": {
+      "title": "Zone",
+      "type": "string"
+     }
+    },
+    "required": [
+     "clip",
+     "frames",
+     "night",
+     "zone"
+    ],
+    "title": "FootageClip",
+    "type": "object"
+   },
+   "FootageFrame": {
+    "properties": {
+     "alerts": {
+      "items": {
+       "additionalProperties": true,
+       "type": "object"
+      },
+      "title": "Alerts",
+      "type": "array"
+     },
+     "boxes": {
+      "items": {
+       "additionalProperties": true,
+       "type": "object"
+      },
+      "title": "Boxes",
+      "type": "array"
+     },
+     "caption": {
+      "title": "Caption",
+      "type": "string"
+     },
+     "detections": {
+      "items": {
+       "additionalProperties": true,
+       "type": "object"
+      },
+      "title": "Detections",
+      "type": "array"
+     },
+     "height": {
+      "anyOf": [
+       {
+        "type": "integer"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Height"
+     },
+     "image_url": {
+      "title": "Image Url",
+      "type": "string"
+     },
+     "index": {
+      "title": "Index",
+      "type": "integer"
+     },
+     "name": {
+      "title": "Name",
+      "type": "string"
+     },
+     "truth": {
+      "additionalProperties": true,
+      "default": {},
+      "title": "Truth",
+      "type": "object"
+     },
+     "ts": {
+      "title": "Ts",
+      "type": "string"
+     },
+     "vlm_latency_s": {
+      "anyOf": [
+       {
+        "type": "number"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Vlm Latency S"
+     },
+     "width": {
+      "anyOf": [
+       {
+        "type": "integer"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Width"
+     }
+    },
+    "required": [
+     "index",
+     "name",
+     "image_url",
+     "ts",
+     "caption",
+     "boxes",
+     "detections",
+     "alerts"
+    ],
+    "title": "FootageFrame",
+    "type": "object"
+   },
+   "FrameIn": {
+    "properties": {
+     "description": {
+      "description": "caption (simulated text or VLM output)",
+      "title": "Description",
+      "type": "string"
+     },
+     "source": {
+      "default": "simulated",
+      "title": "Source",
+      "type": "string"
+     },
+     "telemetry": {
+      "$ref": "#/components/schemas/TelemetryIn"
+     },
+     "timestamp": {
+      "format": "date-time",
+      "title": "Timestamp",
+      "type": "string"
+     }
+    },
+    "required": [
+     "timestamp",
+     "description",
+     "telemetry"
+    ],
+    "title": "FrameIn",
+    "type": "object"
+   },
+   "HTTPValidationError": {
+    "properties": {
+     "detail": {
+      "items": {
+       "$ref": "#/components/schemas/ValidationError"
+      },
+      "title": "Detail",
+      "type": "array"
+     }
+    },
+    "title": "HTTPValidationError",
+    "type": "object"
+   },
+   "IncidentOut": {
+    "additionalProperties": true,
+    "properties": {
+     "alert": {
+      "anyOf": [
+       {
+        "type": "string"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Alert"
+     },
+     "alert_id": {
+      "anyOf": [
+       {
+        "type": "string"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Alert Id"
+     },
+     "approval": {
+      "anyOf": [
+       {
+        "additionalProperties": true,
+        "type": "object"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Approval"
+     },
+     "entity_id": {
+      "anyOf": [
+       {
+        "type": "string"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Entity Id"
+     },
+     "execution": {
+      "default": [],
+      "items": {
+       "additionalProperties": true,
+       "type": "object"
+      },
+      "title": "Execution",
+      "type": "array"
+     },
+     "incident_id": {
+      "title": "Incident Id",
+      "type": "string"
+     },
+     "messages": {
+      "default": [],
+      "items": {
+       "$ref": "#/components/schemas/AgentMessage"
+      },
+      "title": "Messages",
+      "type": "array"
+     },
+     "proposed_actions": {
+      "default": [],
+      "items": {
+       "type": "string"
+      },
+      "title": "Proposed Actions",
+      "type": "array"
+     },
+     "rule_id": {
+      "anyOf": [
+       {
+        "type": "string"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Rule Id"
+     },
+     "safety": {
+      "additionalProperties": true,
+      "default": {},
+      "title": "Safety",
+      "type": "object"
+     },
+     "status": {
+      "title": "Status",
+      "type": "string"
+     },
+     "threat": {
+      "anyOf": [
+       {
+        "type": "string"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Threat"
+     },
+     "trace": {
+      "default": [],
+      "items": {
+       "type": "string"
+      },
+      "title": "Trace",
+      "type": "array"
+     },
+     "ts": {
+      "anyOf": [
+       {
+        "type": "string"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Ts"
+     },
+     "zone": {
+      "anyOf": [
+       {
+        "type": "string"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Zone"
+     }
+    },
+    "required": [
+     "incident_id",
+     "status"
+    ],
+    "title": "IncidentOut",
+    "type": "object"
+   },
+   "InjectIn": {
+    "properties": {
+     "battery_pct": {
+      "anyOf": [
+       {
+        "maximum": 100.0,
+        "minimum": 0.0,
+        "type": "number"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Battery Pct"
+     },
+     "fail_next": {
+      "anyOf": [
+       {
+        "maximum": 10.0,
+        "minimum": 0.0,
+        "type": "integer"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Fail Next"
+     },
+     "link_ok": {
+      "anyOf": [
+       {
+        "type": "boolean"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Link Ok"
+     }
+    },
+    "title": "InjectIn",
+    "type": "object"
+   },
+   "OverviewOut": {
+    "properties": {
+     "alerts_by_severity": {
+      "additionalProperties": {
+       "type": "integer"
+      },
+      "title": "Alerts By Severity",
+      "type": "object"
+     },
+     "alerts_per_hour": {
+      "items": {
+       "additionalProperties": true,
+       "type": "object"
+      },
+      "title": "Alerts Per Hour",
+      "type": "array"
+     },
+     "awaiting_approval": {
+      "title": "Awaiting Approval",
+      "type": "integer"
+     },
+     "detections": {
+      "title": "Detections",
+      "type": "integer"
+     },
+     "drone": {
+      "$ref": "#/components/schemas/DroneStatusOut"
+     },
+     "drones": {
+      "title": "Drones",
+      "type": "integer"
+     },
+     "frames": {
+      "title": "Frames",
+      "type": "integer"
+     },
+     "incidents_by_status": {
+      "additionalProperties": {
+       "type": "integer"
+      },
+      "title": "Incidents By Status",
+      "type": "object"
+     },
+     "property_name": {
+      "title": "Property Name",
+      "type": "string"
+     },
+     "recent_serious": {
+      "items": {
+       "$ref": "#/components/schemas/AlertOut"
+      },
+      "title": "Recent Serious",
+      "type": "array"
+     },
+     "safety_vetoes": {
+      "title": "Safety Vetoes",
+      "type": "integer"
+     },
+     "status": {
+      "title": "Status",
+      "type": "string"
+     },
+     "summary": {
+      "title": "Summary",
+      "type": "string"
+     },
+     "total_frames": {
+      "title": "Total Frames",
+      "type": "integer"
+     },
+     "tracked_objects": {
+      "additionalProperties": {
+       "type": "integer"
+      },
+      "title": "Tracked Objects",
+      "type": "object"
+     }
+    },
+    "required": [
+     "property_name",
+     "drones",
+     "status",
+     "frames",
+     "total_frames",
+     "detections",
+     "tracked_objects",
+     "alerts_by_severity",
+     "incidents_by_status",
+     "awaiting_approval",
+     "safety_vetoes",
+     "drone",
+     "alerts_per_hour",
+     "recent_serious",
+     "summary"
+    ],
+    "title": "OverviewOut",
+    "type": "object"
+   },
+   "PruneIn": {
+    "properties": {
+     "older_than_days": {
+      "anyOf": [
+       {
+        "exclusiveMinimum": 0.0,
+        "type": "number"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Older Than Days"
+     }
+    },
+    "title": "PruneIn",
+    "type": "object"
+   },
+   "ScenarioOut": {
+    "properties": {
+     "alerts": {
+      "title": "Alerts",
+      "type": "integer"
+     },
+     "frames": {
+      "title": "Frames",
+      "type": "integer"
+     },
+     "incidents": {
+      "default": [],
+      "items": {
+       "additionalProperties": true,
+       "type": "object"
+      },
+      "title": "Incidents",
+      "type": "array"
+     },
+     "pos": {
+      "title": "Pos",
+      "type": "integer"
+     },
+     "total": {
+      "title": "Total",
+      "type": "integer"
+     }
+    },
+    "required": [
+     "pos",
+     "total",
+     "frames",
+     "alerts"
+    ],
+    "title": "ScenarioOut",
+    "type": "object"
+   },
+   "SiteOut": {
+    "properties": {
+     "center": {
+      "additionalProperties": {
+       "type": "number"
+      },
+      "title": "Center",
+      "type": "object"
+     },
+     "drone_status": {
+      "title": "Drone Status",
+      "type": "string"
+     },
+     "drone_zone": {
+      "title": "Drone Zone",
+      "type": "string"
+     },
+     "geofence_radius_m": {
+      "title": "Geofence Radius M",
+      "type": "number"
+     },
+     "max_altitude_m": {
+      "title": "Max Altitude M",
+      "type": "number"
+     },
+     "night_hours": {
+      "title": "Night Hours",
+      "type": "string"
+     },
+     "property_name": {
+      "title": "Property Name",
+      "type": "string"
+     },
+     "zones": {
+      "items": {
+       "$ref": "#/components/schemas/SiteZone"
+      },
+      "title": "Zones",
+      "type": "array"
+     }
+    },
+    "required": [
+     "property_name",
+     "center",
+     "geofence_radius_m",
+     "max_altitude_m",
+     "night_hours",
+     "zones",
+     "drone_zone",
+     "drone_status"
+    ],
+    "title": "SiteOut",
+    "type": "object"
+   },
+   "SiteZone": {
+    "properties": {
+     "adjacent": {
+      "items": {
+       "type": "string"
+      },
+      "title": "Adjacent",
+      "type": "array"
+     },
+     "alerts": {
+      "title": "Alerts",
+      "type": "integer"
+     },
+     "key": {
+      "title": "Key",
+      "type": "string"
+     },
+     "lat": {
+      "title": "Lat",
+      "type": "number"
+     },
+     "lon": {
+      "title": "Lon",
+      "type": "number"
+     },
+     "name": {
+      "title": "Name",
+      "type": "string"
+     },
+     "restricted": {
+      "title": "Restricted",
+      "type": "string"
+     },
+     "serious_alerts": {
+      "title": "Serious Alerts",
+      "type": "integer"
+     }
+    },
+    "required": [
+     "key",
+     "name",
+     "lat",
+     "lon",
+     "restricted",
+     "adjacent",
+     "alerts",
+     "serious_alerts"
+    ],
+    "title": "SiteZone",
+    "type": "object"
+   },
+   "StepIn": {
+    "properties": {
+     "n": {
+      "default": 20,
+      "maximum": 10000.0,
+      "minimum": 1.0,
+      "title": "N",
+      "type": "integer"
+     }
+    },
+    "title": "StepIn",
+    "type": "object"
+   },
+   "TelemetryIn": {
+    "properties": {
+     "altitude_m": {
+      "default": 50,
+      "title": "Altitude M",
+      "type": "number"
+     },
+     "battery_pct": {
+      "default": 100,
+      "title": "Battery Pct",
+      "type": "number"
+     },
+     "heading_deg": {
+      "default": 0,
+      "title": "Heading Deg",
+      "type": "number"
+     },
+     "lat": {
+      "title": "Lat",
+      "type": "number"
+     },
+     "lon": {
+      "title": "Lon",
+      "type": "number"
+     },
+     "status": {
+      "default": "patrol",
+      "title": "Status",
+      "type": "string"
+     },
+     "zone": {
+      "default": "main_gate",
+      "title": "Zone",
+      "type": "string"
+     }
+    },
+    "required": [
+     "lat",
+     "lon"
+    ],
+    "title": "TelemetryIn",
+    "type": "object"
+   },
+   "TelemetryPoint": {
+    "properties": {
+     "altitude_m": {
+      "title": "Altitude M",
+      "type": "number"
+     },
+     "battery_pct": {
+      "title": "Battery Pct",
+      "type": "number"
+     },
+     "frame_id": {
+      "title": "Frame Id",
+      "type": "integer"
+     },
+     "lat": {
+      "title": "Lat",
+      "type": "number"
+     },
+     "lon": {
+      "title": "Lon",
+      "type": "number"
+     },
+     "status": {
+      "anyOf": [
+       {
+        "type": "string"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "title": "Status"
+     },
+     "ts": {
+      "title": "Ts",
+      "type": "string"
+     },
+     "zone": {
+      "title": "Zone",
+      "type": "string"
+     }
+    },
+    "required": [
+     "frame_id",
+     "ts",
+     "lat",
+     "lon",
+     "altitude_m",
+     "battery_pct",
+     "zone"
+    ],
+    "title": "TelemetryPoint",
+    "type": "object"
+   },
+   "ValidationError": {
+    "properties": {
+     "ctx": {
+      "title": "Context",
+      "type": "object"
+     },
+     "input": {
+      "title": "Input"
+     },
+     "loc": {
+      "items": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "integer"
+        }
+       ]
+      },
+      "title": "Location",
+      "type": "array"
+     },
+     "msg": {
+      "title": "Message",
+      "type": "string"
+     },
+     "type": {
+      "title": "Error Type",
+      "type": "string"
+     }
+    },
+    "required": [
+     "loc",
+     "msg",
+     "type"
+    ],
+    "title": "ValidationError",
+    "type": "object"
+   },
+   "VideoIn": {
+    "properties": {
+     "every_s": {
+      "default": 4.0,
+      "maximum": 60.0,
+      "minimum": 0.5,
+      "title": "Every S",
+      "type": "number"
+     },
+     "max_frames": {
+      "default": 8,
+      "maximum": 60.0,
+      "minimum": 1.0,
+      "title": "Max Frames",
+      "type": "integer"
+     },
+     "source": {
+      "description": "file name from GET /videos/sources",
+      "title": "Source",
+      "type": "string"
+     },
+     "start": {
+      "anyOf": [
+       {
+        "format": "date-time",
+        "type": "string"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "description": "time of day the clip stands for (clips have no telemetry)",
+      "title": "Start"
+     },
+     "zone": {
+      "default": "main_gate",
+      "title": "Zone",
+      "type": "string"
+     }
+    },
+    "required": [
+     "source"
+    ],
+    "title": "VideoIn",
+    "type": "object"
+   }
+  }
+ },
+ "info": {
+  "title": "Drone Security Analyst Agent",
+  "version": "0.3.0"
+ },
+ "openapi": "3.1.0",
+ "paths": {
+  "/admin/prune": {
+   "post": {
+    "description": "Data retention: delete frames, detections, alerts, vectors and incident records older than N days\n(relative to now). Uses RETENTION_DAYS when no value is given.",
+    "operationId": "prune_admin_prune_post",
+    "requestBody": {
+     "content": {
+      "application/json": {
+       "schema": {
+        "$ref": "#/components/schemas/PruneIn"
+       }
+      }
+     },
+     "required": true
+    },
+    "responses": {
+     "200": {
+      "content": {
+       "application/json": {
+        "schema": {}
+       }
+      },
+      "description": "Successful Response"
+     },
+     "422": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      },
+      "description": "Validation Error"
+     }
+    },
+    "summary": "Prune"
+   }
+  },
+  "/alerts": {
+   "get": {
+    "operationId": "get_alerts_alerts_get",
+    "parameters": [
+     {
+      "in": "query",
+      "name": "min_severity",
+      "required": false,
+      "schema": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "title": "Min Severity"
+      }
+     },
+     {
+      "in": "query",
+      "name": "start",
+      "required": false,
+      "schema": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "title": "Start"
+      }
+     },
+     {
+      "in": "query",
+      "name": "end",
+      "required": false,
+      "schema": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "title": "End"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "items": {
+          "$ref": "#/components/schemas/AlertOut"
+         },
+         "title": "Response Get Alerts Alerts Get",
+         "type": "array"
+        }
+       }
+      },
+      "description": "Successful Response"
+     },
+     "422": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      },
+      "description": "Validation Error"
+     }
+    },
+    "summary": "Get Alerts"
+   }
+  },
+  "/alerts/{alert_id}/explain": {
+   "get": {
+    "operationId": "explain_alerts__alert_id__explain_get",
+    "parameters": [
+     {
+      "in": "path",
+      "name": "alert_id",
+      "required": true,
+      "schema": {
+       "title": "Alert Id",
+       "type": "string"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "content": {
+       "application/json": {
+        "schema": {}
+       }
+      },
+      "description": "Successful Response"
+     },
+     "422": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      },
+      "description": "Validation Error"
+     }
+    },
+    "summary": "Explain"
+   }
+  },
+  "/anomalies": {
+   "get": {
+    "description": "Unusual activity found by the learned baseline: one record per entity visit, each with the counts behind\nit (\"seen on 0 of 14 past days\") and the rule alerts that also fired for that entity (if any).",
+    "operationId": "anomalies_anomalies_get",
+    "responses": {
+     "200": {
+      "content": {
+       "application/json": {
+        "schema": {}
+       }
+      },
+      "description": "Successful Response"
+     }
+    },
+    "summary": "Anomalies"
+   }
+  },
+  "/ask": {
+   "post": {
+    "operationId": "ask_ask_post",
+    "requestBody": {
+     "content": {
+      "application/json": {
+       "schema": {
+        "$ref": "#/components/schemas/AskIn"
+       }
+      }
+     },
+     "required": true
+    },
+    "responses": {
+     "200": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/AskOut"
+        }
+       }
+      },
+      "description": "Successful Response"
+     },
+     "422": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      },
+      "description": "Validation Error"
+     }
+    },
+    "summary": "Ask"
+   }
+  },
+  "/auth/check": {
+   "get": {
+    "description": "Lets the console ask whether a key is required and whether the one it holds is valid.",
+    "operationId": "auth_check_auth_check_get",
+    "responses": {
+     "200": {
+      "content": {
+       "application/json": {
+        "schema": {}
+       }
+      },
+      "description": "Successful Response"
+     }
+    },
+    "summary": "Auth Check"
+   }
+  },
+  "/baseline": {
+   "get": {
+    "description": "The learned activity profile: share of past days with activity per zone and hour (for a heatmap).",
+    "operationId": "baseline_baseline_get",
+    "parameters": [
+     {
+      "in": "query",
+      "name": "kind",
+      "required": false,
+      "schema": {
+       "anyOf": [
+        {
+         "items": {
+          "type": "string"
+         },
+         "type": "array"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "title": "Kind"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "content": {
+       "application/json": {
+        "schema": {}
+       }
+      },
+      "description": "Successful Response"
+     },
+     "422": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      },
+      "description": "Validation Error"
+     }
+    },
+    "summary": "Baseline"
+   }
+  },
+  "/drone": {
+   "get": {
+    "operationId": "drone_drone_get",
+    "responses": {
+     "200": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/DroneOut"
+        }
+       }
+      },
+      "description": "Successful Response"
+     }
+    },
+    "summary": "Drone"
+   }
+  },
+  "/drone/inject": {
+   "post": {
+    "description": "Demo failure injection. Applied to the live drone, so a pending incident's pre-flight check sees it.",
+    "operationId": "inject_drone_inject_post",
+    "requestBody": {
+     "content": {
+      "application/json": {
+       "schema": {
+        "$ref": "#/components/schemas/InjectIn"
+       }
+      }
+     },
+     "required": true
+    },
+    "responses": {
+     "200": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/DroneOut"
+        }
+       }
+      },
+      "description": "Successful Response"
+     },
+     "422": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      },
+      "description": "Validation Error"
+     }
+    },
+    "summary": "Inject"
+   }
+  },
+  "/entities": {
+   "get": {
+    "operationId": "entities_entities_get",
+    "parameters": [
+     {
+      "in": "query",
+      "name": "object_type",
+      "required": false,
+      "schema": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "title": "Object Type"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "items": {
+          "$ref": "#/components/schemas/EntityOut"
+         },
+         "title": "Response Entities Entities Get",
+         "type": "array"
+        }
+       }
+      },
+      "description": "Successful Response"
+     },
+     "422": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      },
+      "description": "Validation Error"
+     }
+    },
+    "summary": "Entities"
+   }
+  },
+  "/entities/{entity_id}": {
+   "get": {
+    "operationId": "entity_entities__entity_id__get",
+    "parameters": [
+     {
+      "in": "path",
+      "name": "entity_id",
+      "required": true,
+      "schema": {
+       "title": "Entity Id",
+       "type": "string"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/EntityOut"
+        }
+       }
+      },
+      "description": "Successful Response"
+     },
+     "422": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      },
+      "description": "Validation Error"
+     }
+    },
+    "summary": "Entity"
+   }
+  },
+  "/events": {
+   "get": {
+    "description": "The most recent backend events, oldest first: lets a client that opens later show history, then\ncontinue from the last seq over /ws.",
+    "operationId": "recent_events_events_get",
+    "parameters": [
+     {
+      "in": "query",
+      "name": "limit",
+      "required": false,
+      "schema": {
+       "default": 200,
+       "maximum": 2000,
+       "minimum": 1,
+       "title": "Limit",
+       "type": "integer"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "items": {
+          "$ref": "#/components/schemas/EventOut"
+         },
+         "title": "Response Recent Events Events Get",
+         "type": "array"
+        }
+       }
+      },
+      "description": "Successful Response"
+     },
+     "422": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      },
+      "description": "Validation Error"
+     }
+    },
+    "summary": "Recent Events"
+   }
+  },
+  "/footage": {
+   "get": {
+    "operationId": "footage_clips_footage_get",
+    "responses": {
+     "200": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "items": {
+          "$ref": "#/components/schemas/FootageClip"
+         },
+         "title": "Response Footage Clips Footage Get",
+         "type": "array"
+        }
+       }
+      },
+      "description": "Successful Response"
+     }
+    },
+    "summary": "Footage Clips"
+   }
+  },
+  "/footage-image/{name}": {
+   "get": {
+    "operationId": "footage_image_footage_image__name__get",
+    "parameters": [
+     {
+      "in": "path",
+      "name": "name",
+      "required": true,
+      "schema": {
+       "title": "Name",
+       "type": "string"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "content": {
+       "application/json": {
+        "schema": {}
+       }
+      },
+      "description": "Successful Response"
+     },
+     "422": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      },
+      "description": "Validation Error"
+     }
+    },
+    "summary": "Footage Image"
+   }
+  },
+  "/footage/{clip}": {
+   "get": {
+    "operationId": "footage_footage__clip__get",
+    "parameters": [
+     {
+      "in": "path",
+      "name": "clip",
+      "required": true,
+      "schema": {
+       "title": "Clip",
+       "type": "string"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "items": {
+          "$ref": "#/components/schemas/FootageFrame"
+         },
+         "title": "Response Footage Footage  Clip  Get",
+         "type": "array"
+        }
+       }
+      },
+      "description": "Successful Response"
+     },
+     "422": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      },
+      "description": "Validation Error"
+     }
+    },
+    "summary": "Footage"
+   }
+  },
+  "/frames": {
+   "post": {
+    "operationId": "post_frame_frames_post",
+    "requestBody": {
+     "content": {
+      "application/json": {
+       "schema": {
+        "$ref": "#/components/schemas/FrameIn"
+       }
+      }
+     },
+     "required": true
+    },
+    "responses": {
+     "200": {
+      "content": {
+       "application/json": {
+        "schema": {}
+       }
+      },
+      "description": "Successful Response"
+     },
+     "422": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      },
+      "description": "Validation Error"
+     }
+    },
+    "summary": "Post Frame"
+   }
+  },
+  "/health": {
+   "get": {
+    "operationId": "health_health_get",
+    "responses": {
+     "200": {
+      "content": {
+       "application/json": {
+        "schema": {}
+       }
+      },
+      "description": "Successful Response"
+     }
+    },
+    "summary": "Health"
+   }
+  },
+  "/incidents": {
+   "get": {
+    "operationId": "incidents_incidents_get",
+    "parameters": [
+     {
+      "in": "query",
+      "name": "status",
+      "required": false,
+      "schema": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "title": "Status"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "items": {
+          "$ref": "#/components/schemas/IncidentOut"
+         },
+         "title": "Response Incidents Incidents Get",
+         "type": "array"
+        }
+       }
+      },
+      "description": "Successful Response"
+     },
+     "422": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      },
+      "description": "Validation Error"
+     }
+    },
+    "summary": "Incidents"
+   }
+  },
+  "/incidents/{incident_id}": {
+   "get": {
+    "operationId": "incident_incidents__incident_id__get",
+    "parameters": [
+     {
+      "in": "path",
+      "name": "incident_id",
+      "required": true,
+      "schema": {
+       "title": "Incident Id",
+       "type": "string"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/IncidentOut"
+        }
+       }
+      },
+      "description": "Successful Response"
+     },
+     "422": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      },
+      "description": "Validation Error"
+     }
+    },
+    "summary": "Incident"
+   }
+  },
+  "/incidents/{incident_id}/decision": {
+   "post": {
+    "operationId": "decide_incidents__incident_id__decision_post",
+    "parameters": [
+     {
+      "in": "path",
+      "name": "incident_id",
+      "required": true,
+      "schema": {
+       "title": "Incident Id",
+       "type": "string"
+      }
+     }
+    ],
+    "requestBody": {
+     "content": {
+      "application/json": {
+       "schema": {
+        "$ref": "#/components/schemas/DecisionIn"
+       }
+      }
+     },
+     "required": true
+    },
+    "responses": {
+     "200": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/IncidentOut"
+        }
+       }
+      },
+      "description": "Successful Response"
+     },
+     "422": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      },
+      "description": "Validation Error"
+     }
+    },
+    "summary": "Decide"
+   }
+  },
+  "/overview": {
+   "get": {
+    "operationId": "overview_overview_get",
+    "responses": {
+     "200": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/OverviewOut"
+        }
+       }
+      },
+      "description": "Successful Response"
+     }
+    },
+    "summary": "Overview"
+   }
+  },
+  "/query": {
+   "get": {
+    "operationId": "query_query_get",
+    "parameters": [
+     {
+      "in": "query",
+      "name": "term",
+      "required": false,
+      "schema": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "title": "Term"
+      }
+     },
+     {
+      "in": "query",
+      "name": "object_type",
+      "required": false,
+      "schema": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "title": "Object Type"
+      }
+     },
+     {
+      "in": "query",
+      "name": "zone",
+      "required": false,
+      "schema": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "title": "Zone"
+      }
+     },
+     {
+      "in": "query",
+      "name": "start",
+      "required": false,
+      "schema": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "title": "Start"
+      }
+     },
+     {
+      "in": "query",
+      "name": "end",
+      "required": false,
+      "schema": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "title": "End"
+      }
+     },
+     {
+      "in": "query",
+      "name": "limit",
+      "required": false,
+      "schema": {
+       "default": 100,
+       "title": "Limit",
+       "type": "integer"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "content": {
+       "application/json": {
+        "schema": {}
+       }
+      },
+      "description": "Successful Response"
+     },
+     "422": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      },
+      "description": "Validation Error"
+     }
+    },
+    "summary": "Query"
+   }
+  },
+  "/ready": {
+   "get": {
+    "operationId": "ready_ready_get",
+    "responses": {
+     "200": {
+      "content": {
+       "application/json": {
+        "schema": {}
+       }
+      },
+      "description": "Successful Response"
+     }
+    },
+    "summary": "Ready"
+   }
+  },
+  "/report": {
+   "get": {
+    "operationId": "report_report_get",
+    "parameters": [
+     {
+      "in": "query",
+      "name": "section",
+      "required": false,
+      "schema": {
+       "anyOf": [
+        {
+         "items": {
+          "type": "string"
+         },
+         "type": "array"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "title": "Section"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "content": {
+       "application/json": {
+        "schema": {}
+       }
+      },
+      "description": "Successful Response"
+     },
+     "422": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      },
+      "description": "Validation Error"
+     }
+    },
+    "summary": "Report"
+   }
+  },
+  "/scenario": {
+   "get": {
+    "operationId": "scenario_status_scenario_get",
+    "responses": {
+     "200": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/ScenarioOut"
+        }
+       }
+      },
+      "description": "Successful Response"
+     }
+    },
+    "summary": "Scenario Status"
+   }
+  },
+  "/scenario/reset": {
+   "post": {
+    "description": "Fresh pipeline, drone and incident records (the durable store is cleared too).",
+    "operationId": "reset_scenario_scenario_reset_post",
+    "responses": {
+     "200": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/ScenarioOut"
+        }
+       }
+      },
+      "description": "Successful Response"
+     }
+    },
+    "summary": "Reset Scenario"
+   }
+  },
+  "/scenario/run": {
+   "post": {
+    "operationId": "run_scenario_scenario_run_post",
+    "responses": {
+     "200": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/ScenarioOut"
+        }
+       }
+      },
+      "description": "Successful Response"
+     }
+    },
+    "summary": "Run Scenario"
+   }
+  },
+  "/scenario/step": {
+   "post": {
+    "operationId": "step_scenario_scenario_step_post",
+    "requestBody": {
+     "content": {
+      "application/json": {
+       "schema": {
+        "$ref": "#/components/schemas/StepIn"
+       }
+      }
+     },
+     "required": true
+    },
+    "responses": {
+     "200": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/ScenarioOut"
+        }
+       }
+      },
+      "description": "Successful Response"
+     },
+     "422": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      },
+      "description": "Validation Error"
+     }
+    },
+    "summary": "Step Scenario"
+   }
+  },
+  "/search": {
+   "get": {
+    "operationId": "search_search_get",
+    "parameters": [
+     {
+      "in": "query",
+      "name": "q",
+      "required": true,
+      "schema": {
+       "title": "Q",
+       "type": "string"
+      }
+     },
+     {
+      "in": "query",
+      "name": "k",
+      "required": false,
+      "schema": {
+       "default": 5,
+       "title": "K",
+       "type": "integer"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "content": {
+       "application/json": {
+        "schema": {}
+       }
+      },
+      "description": "Successful Response"
+     },
+     "422": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      },
+      "description": "Validation Error"
+     }
+    },
+    "summary": "Search"
+   }
+  },
+  "/site": {
+   "get": {
+    "operationId": "site_site_get",
+    "responses": {
+     "200": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/SiteOut"
+        }
+       }
+      },
+      "description": "Successful Response"
+     }
+    },
+    "summary": "Site"
+   }
+  },
+  "/summary": {
+   "get": {
+    "operationId": "summary_summary_get",
+    "responses": {
+     "200": {
+      "content": {
+       "application/json": {
+        "schema": {}
+       }
+      },
+      "description": "Successful Response"
+     }
+    },
+    "summary": "Summary"
+   }
+  },
+  "/telemetry": {
+   "get": {
+    "operationId": "telemetry_telemetry_get",
+    "parameters": [
+     {
+      "in": "query",
+      "name": "limit",
+      "required": false,
+      "schema": {
+       "default": 5000,
+       "title": "Limit",
+       "type": "integer"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "items": {
+          "$ref": "#/components/schemas/TelemetryPoint"
+         },
+         "title": "Response Telemetry Telemetry Get",
+         "type": "array"
+        }
+       }
+      },
+      "description": "Successful Response"
+     },
+     "422": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      },
+      "description": "Validation Error"
+     }
+    },
+    "summary": "Telemetry"
+   }
+  },
+  "/videos": {
+   "get": {
+    "operationId": "video_jobs_videos_get",
+    "responses": {
+     "200": {
+      "content": {
+       "application/json": {
+        "schema": {}
+       }
+      },
+      "description": "Successful Response"
+     }
+    },
+    "summary": "Video Jobs"
+   },
+   "post": {
+    "operationId": "process_video_videos_post",
+    "requestBody": {
+     "content": {
+      "application/json": {
+       "schema": {
+        "$ref": "#/components/schemas/VideoIn"
+       }
+      }
+     },
+     "required": true
+    },
+    "responses": {
+     "200": {
+      "content": {
+       "application/json": {
+        "schema": {}
+       }
+      },
+      "description": "Successful Response"
+     },
+     "422": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      },
+      "description": "Validation Error"
+     }
+    },
+    "summary": "Process Video"
+   }
+  },
+  "/videos/locate/{incident_id}": {
+   "get": {
+    "description": "Which processed clip, and which moment in it, raised this incident (for \"watch the footage\").",
+    "operationId": "video_locate_videos_locate__incident_id__get",
+    "parameters": [
+     {
+      "in": "path",
+      "name": "incident_id",
+      "required": true,
+      "schema": {
+       "title": "Incident Id",
+       "type": "string"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "content": {
+       "application/json": {
+        "schema": {}
+       }
+      },
+      "description": "Successful Response"
+     },
+     "422": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      },
+      "description": "Validation Error"
+     }
+    },
+    "summary": "Video Locate"
+   }
+  },
+  "/videos/sources": {
+   "get": {
+    "operationId": "video_sources_videos_sources_get",
+    "responses": {
+     "200": {
+      "content": {
+       "application/json": {
+        "schema": {}
+       }
+      },
+      "description": "Successful Response"
+     }
+    },
+    "summary": "Video Sources"
+   }
+  },
+  "/videos/upload": {
+   "post": {
+    "operationId": "upload_video_videos_upload_post",
+    "requestBody": {
+     "content": {
+      "multipart/form-data": {
+       "schema": {
+        "$ref": "#/components/schemas/Body_upload_video_videos_upload_post"
+       }
+      }
+     },
+     "required": true
+    },
+    "responses": {
+     "200": {
+      "content": {
+       "application/json": {
+        "schema": {}
+       }
+      },
+      "description": "Successful Response"
+     },
+     "422": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      },
+      "description": "Validation Error"
+     }
+    },
+    "summary": "Upload Video"
+   }
+  },
+  "/videos/{job_id}": {
+   "get": {
+    "operationId": "video_job_videos__job_id__get",
+    "parameters": [
+     {
+      "in": "path",
+      "name": "job_id",
+      "required": true,
+      "schema": {
+       "title": "Job Id",
+       "type": "string"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "content": {
+       "application/json": {
+        "schema": {}
+       }
+      },
+      "description": "Successful Response"
+     },
+     "422": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      },
+      "description": "Validation Error"
+     }
+    },
+    "summary": "Video Job"
+   }
+  },
+  "/videos/{job_id}/annotated.mp4": {
+   "get": {
+    "operationId": "video_annotated_videos__job_id__annotated_mp4_get",
+    "parameters": [
+     {
+      "in": "path",
+      "name": "job_id",
+      "required": true,
+      "schema": {
+       "title": "Job Id",
+       "type": "string"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "content": {
+       "application/json": {
+        "schema": {}
+       }
+      },
+      "description": "Successful Response"
+     },
+     "422": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      },
+      "description": "Validation Error"
+     }
+    },
+    "summary": "Video Annotated"
+   }
+  },
+  "/videos/{job_id}/frames/{n}.jpg": {
+   "get": {
+    "operationId": "video_frame_videos__job_id__frames__n__jpg_get",
+    "parameters": [
+     {
+      "in": "path",
+      "name": "job_id",
+      "required": true,
+      "schema": {
+       "title": "Job Id",
+       "type": "string"
+      }
+     },
+     {
+      "in": "path",
+      "name": "n",
+      "required": true,
+      "schema": {
+       "title": "N",
+       "type": "integer"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "content": {
+       "application/json": {
+        "schema": {}
+       }
+      },
+      "description": "Successful Response"
+     },
+     "422": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      },
+      "description": "Validation Error"
+     }
+    },
+    "summary": "Video Frame"
+   }
+  },
+  "/videos/{job_id}/source.mp4": {
+   "get": {
+    "description": "The original clip, for playback in the console (FileResponse supports HTTP range requests, so seeking works).\nLooked up by the job's source name among the listed clips only: no path from the client.",
+    "operationId": "video_source_videos__job_id__source_mp4_get",
+    "parameters": [
+     {
+      "in": "path",
+      "name": "job_id",
+      "required": true,
+      "schema": {
+       "title": "Job Id",
+       "type": "string"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "content": {
+       "application/json": {
+        "schema": {}
+       }
+      },
+      "description": "Successful Response"
+     },
+     "422": {
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      },
+      "description": "Validation Error"
+     }
+    },
+    "summary": "Video Source"
+   }
+  }
+ }
+}

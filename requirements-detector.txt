@@ -1,0 +1,4 @@
+# Optional: YOLOv8n second opinion + appearance re-ID (pulls in PyTorch).
+# Without it the system runs VLM-only and the detector tests skip.
+-r requirements.txt
+ultralytics>=8.3

@@ -1,0 +1,101 @@
+/* Design system tokens: a near-black neutral scale, an orange accent scale, an emerald secondary accent and
+   status colours, set in Geist Sans, Geist Mono and Lora (free, open-licence). See frontend/DESIGN_SYSTEM.md.
+   Token names describe roles (canvas, panel, brand ...), not hues, so the palette can change without renames. */
+@import "tailwindcss";
+@import "@fontsource/geist-sans/400.css";
+@import "@fontsource/geist-sans/500.css";
+@import "@fontsource/geist-sans/600.css";
+@import "@fontsource/geist-mono/400.css";
+@import "@fontsource/geist-mono/600.css";
+@import "@fontsource/lora/500.css";
+@import "@fontsource/lora/600.css";
+
+@theme {
+  /* surfaces:
+     body #1a1a1a, panels rgba(36,36,36,.6) over it (= #202020), hairlines white/5% (= #2e2e2e),
+     dotted section dividers #3d3d3d, square corners, no shadows. */
+  --color-canvas: #1a1a1a;     /* page background */
+  --color-panel: #202020;      /* panels */
+  --color-raised: #232323;     /* row hover, raised (ref #242424, -1 step so orange text stays >= 4.5:1) */
+  --color-line: #2e2e2e;       /* panel hairlines, table rules */
+  --color-line-strong: #3d3d3d;/* dotted section dividers, inputs, outline buttons */
+  --color-sidebar: #141414;    /* navigation rail */
+
+  /* text */
+  --color-fg: #f0f0f0;         /* headings, values */
+  --color-fg-2: #d6d6d6;       /* body text */
+  --color-muted: #999999;      /* secondary text */
+  --color-ink: #111111;        /* text on light fills (ok / critical badges) */
+
+  /* accents. Plain #d95b28 is shifted slightly so text and the white-on-orange
+     button pass WCAG AA (#d95b28 is 3.8:1): */
+  --color-brand: #e0652f;      /* orange text & accents: eyebrows, numbers, active nav, focus (5.0:1) */
+  --color-brand-fill: #c4501f; /* primary button fill, white text 4.65:1 */
+  --color-brand-fill-hover: #b84a1d;
+  --color-flare: #72a899;      /* emerald: secondary accent */
+
+  /* light "paper" section: used for documents
+     and summaries. Contrast (computed): paper-fg 18.1:1, paper-body 6.85:1, brand-ink 4.78:1 on paper. */
+  --color-paper: #f5f5f7;
+  --color-paper-fg: #111111;
+  --color-paper-body: #555555;
+  --color-paper-line: #d6d6d6;
+  --color-brand-ink: #b84a1e;  /* orange text on paper (#d95b28 is only 3.5:1 there) */
+
+  /* status (reserved: always shown with an icon + label, never colour alone) */
+  --color-sev-critical: #f65d74;
+  --color-sev-high: #e8723a;
+  --color-sev-medium: #d9a441;
+  --color-sev-low: #6f9cc7;
+  --color-sev-info: #999999;
+  --color-ok: #00d294;
+
+  /* type */
+  --font-display: "Lora", ui-serif, Georgia, serif;
+  --font-mono: "Geist Mono", ui-monospace, Menlo, monospace;
+  --font-sans: "Geist Sans", ui-sans-serif, system-ui, sans-serif;
+
+  /* elevation: flat, like the reference. Token names are kept so components need no rename. */
+  --shadow-hard-sm: none;
+  --shadow-hard: none;
+  --shadow-brand: none;
+  --shadow-fg: none;
+
+  /* motion */
+  --ease-snap: cubic-bezier(0.2, 0.9, 0.1, 1);
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+  body {
+    background: var(--color-canvas);
+    color: var(--color-fg-2);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+  /* structured background: a faint dot grid (the reference's hero texture), like a flight-planning map */
+  .grid-bg {
+    background-image: radial-gradient(rgb(255 255 255 / 0.07) 1px, transparent 1.2px);
+    background-size: 24px 24px;
+  }
+  ::selection {
+    background: var(--color-brand);
+    color: var(--color-ink);
+  }
+  :focus-visible {
+    outline: 3px solid var(--color-brand);
+    outline-offset: 2px;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}

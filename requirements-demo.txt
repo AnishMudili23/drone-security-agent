@@ -1,0 +1,16 @@
+# Hosted demo (Render free tier, 512 MB): the core service without the heavy optional parts.
+# - chromadb (MiniLM/ONNX embeddings): retrieval falls back to SQLite FTS5 keyword search
+# - streamlit (legacy dashboard) and the Ollama client are not needed: no models run here (DEMO_REPLAY=1)
+# Local and graded runs use requirements.txt.
+langchain>=1.0
+langchain-core>=1.0
+langchain-ollama>=1.0
+langgraph>=1.0
+langgraph-checkpoint-sqlite>=3.0
+fastapi>=0.110
+uvicorn[standard]>=0.29
+python-multipart>=0.0.9
+httpx>=0.27
+markdown>=3.5
+python-dotenv>=1.0
+opencv-python-headless>=4.9

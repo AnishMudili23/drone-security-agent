@@ -1,0 +1,22 @@
+# core (pipeline, index, tests)
+chromadb>=1.0
+pytest>=8.0
+python-dotenv>=1.0
+
+# agent
+langchain>=1.0
+langchain-core>=1.0
+langchain-ollama>=1.0
+langgraph>=1.0
+langgraph-checkpoint-sqlite>=3.0   # durable human-approval interrupts (optional: falls back to in-memory)
+
+# API service
+fastapi>=0.110
+uvicorn[standard]>=0.29
+python-multipart>=0.0.9
+httpx>=0.27
+markdown>=3.5
+
+# real-footage mode + dashboard
+opencv-python>=4.9
+streamlit>=1.40

@@ -1,0 +1,2756 @@
+[
+ {
+  "frame_id": 1,
+  "timestamp": "2026-11-25T00:01:00",
+  "description": "Frame 1: Person in dark hoodie loitering near main gate",
+  "telemetry": {
+   "timestamp": "2026-11-25T00:01:00",
+   "lat": 18.52041,
+   "lon": 73.85669,
+   "altitude_m": 41,
+   "battery_pct": 85.0,
+   "heading_deg": 37.0,
+   "zone": "main_gate",
+   "status": "investigating",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 2,
+  "timestamp": "2026-11-25T00:03:00",
+  "description": "Frame 2: Person in dark hoodie standing at main gate, looking at the keypad",
+  "telemetry": {
+   "timestamp": "2026-11-25T00:03:00",
+   "lat": 18.520397,
+   "lon": 73.856703,
+   "altitude_m": 42,
+   "battery_pct": 84.8,
+   "heading_deg": 74.0,
+   "zone": "main_gate",
+   "status": "investigating",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 3,
+  "timestamp": "2026-11-25T00:05:00",
+  "description": "Frame 3: Person in dark hoodie still standing near main gate",
+  "telemetry": {
+   "timestamp": "2026-11-25T00:05:00",
+   "lat": 18.520391,
+   "lon": 73.856709,
+   "altitude_m": 40,
+   "battery_pct": 84.5,
+   "heading_deg": 111.0,
+   "zone": "main_gate",
+   "status": "investigating",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 4,
+  "timestamp": "2026-11-25T00:07:00",
+  "description": "Frame 4: Person in dark hoodie walking away from main gate toward the street",
+  "telemetry": {
+   "timestamp": "2026-11-25T00:07:00",
+   "lat": 18.520405,
+   "lon": 73.856695,
+   "altitude_m": 41,
+   "battery_pct": 84.3,
+   "heading_deg": 148.0,
+   "zone": "main_gate",
+   "status": "investigating",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 5,
+  "timestamp": "2026-11-25T00:10:00",
+  "description": "Frame 5: Main gate closed, no activity",
+  "telemetry": {
+   "timestamp": "2026-11-25T00:10:00",
+   "lat": 18.520408,
+   "lon": 73.856692,
+   "altitude_m": 42,
+   "battery_pct": 83.9,
+   "heading_deg": 185.0,
+   "zone": "main_gate",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 6,
+  "timestamp": "2026-11-25T00:20:00",
+  "description": "Frame 6: Driveway empty",
+  "telemetry": {
+   "timestamp": "2026-11-25T00:20:00",
+   "lat": 18.520593,
+   "lon": 73.856807,
+   "altitude_m": 45,
+   "battery_pct": 82.7,
+   "heading_deg": 222.0,
+   "zone": "driveway",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 7,
+  "timestamp": "2026-11-25T00:30:00",
+  "description": "Frame 7: Front door closed, porch clear",
+  "telemetry": {
+   "timestamp": "2026-11-25T00:30:00",
+   "lat": 18.520694,
+   "lon": 73.856906,
+   "altitude_m": 36,
+   "battery_pct": 81.5,
+   "heading_deg": 259.0,
+   "zone": "front_door",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 8,
+  "timestamp": "2026-11-25T00:40:00",
+  "description": "Frame 8: Garage door closed, no vehicles outside",
+  "telemetry": {
+   "timestamp": "2026-11-25T00:40:00",
+   "lat": 18.520809,
+   "lon": 73.856991,
+   "altitude_m": 47,
+   "battery_pct": 80.3,
+   "heading_deg": 296.0,
+   "zone": "garage",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 9,
+  "timestamp": "2026-11-25T00:50:00",
+  "description": "Frame 9: Parking lot quiet, no movement",
+  "telemetry": {
+   "timestamp": "2026-11-25T00:50:00",
+   "lat": 18.521004,
+   "lon": 73.856496,
+   "altitude_m": 60,
+   "battery_pct": 79.1,
+   "heading_deg": 333.0,
+   "zone": "parking_lot",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 10,
+  "timestamp": "2026-11-25T01:00:00",
+  "description": "Frame 10: Warehouse loading bay shut, no movement",
+  "telemetry": {
+   "timestamp": "2026-11-25T01:00:00",
+   "lat": 18.52129,
+   "lon": 73.85631,
+   "altitude_m": 71,
+   "battery_pct": 77.9,
+   "heading_deg": 10.0,
+   "zone": "warehouse",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 11,
+  "timestamp": "2026-11-25T01:10:00",
+  "description": "Frame 11: Backyard clear",
+  "telemetry": {
+   "timestamp": "2026-11-25T01:10:00",
+   "lat": 18.521199,
+   "lon": 73.857301,
+   "altitude_m": 52,
+   "battery_pct": 76.7,
+   "heading_deg": 47.0,
+   "zone": "backyard",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 12,
+  "timestamp": "2026-11-25T01:20:00",
+  "description": "Frame 12: Perimeter fence intact, no activity",
+  "telemetry": {
+   "timestamp": "2026-11-25T01:20:00",
+   "lat": 18.52151,
+   "lon": 73.85749,
+   "altitude_m": 55,
+   "battery_pct": 75.5,
+   "heading_deg": 84.0,
+   "zone": "perimeter_fence",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 13,
+  "timestamp": "2026-11-25T01:30:00",
+  "description": "Frame 13: Main gate closed, no activity",
+  "telemetry": {
+   "timestamp": "2026-11-25T01:30:00",
+   "lat": 18.520399,
+   "lon": 73.856701,
+   "altitude_m": 41,
+   "battery_pct": 74.3,
+   "heading_deg": 121.0,
+   "zone": "main_gate",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 14,
+  "timestamp": "2026-11-25T01:40:00",
+  "description": "Frame 14: Driveway empty",
+  "telemetry": {
+   "timestamp": "2026-11-25T01:40:00",
+   "lat": 18.52059,
+   "lon": 73.85681,
+   "altitude_m": 47,
+   "battery_pct": 73.1,
+   "heading_deg": 158.0,
+   "zone": "driveway",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 15,
+  "timestamp": "2026-11-25T01:50:00",
+  "description": "Frame 15: Front door closed, porch clear",
+  "telemetry": {
+   "timestamp": "2026-11-25T01:50:00",
+   "lat": 18.520704,
+   "lon": 73.856896,
+   "altitude_m": 35,
+   "battery_pct": 71.9,
+   "heading_deg": 195.0,
+   "zone": "front_door",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 16,
+  "timestamp": "2026-11-25T02:00:00",
+  "description": "Frame 16: Garage door closed, no vehicles outside",
+  "telemetry": {
+   "timestamp": "2026-11-25T02:00:00",
+   "lat": 18.520809,
+   "lon": 73.856991,
+   "altitude_m": 46,
+   "battery_pct": 70.7,
+   "heading_deg": 232.0,
+   "zone": "garage",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 17,
+  "timestamp": "2026-11-25T02:10:00",
+  "description": "Frame 17: Parking lot quiet, no movement",
+  "telemetry": {
+   "timestamp": "2026-11-25T02:10:00",
+   "lat": 18.520994,
+   "lon": 73.856506,
+   "altitude_m": 62,
+   "battery_pct": 69.5,
+   "heading_deg": 269.0,
+   "zone": "parking_lot",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 18,
+  "timestamp": "2026-11-25T02:20:00",
+  "description": "Frame 18: Warehouse loading bay shut, no movement",
+  "telemetry": {
+   "timestamp": "2026-11-25T02:20:00",
+   "lat": 18.521293,
+   "lon": 73.856307,
+   "altitude_m": 70,
+   "battery_pct": 68.3,
+   "heading_deg": 306.0,
+   "zone": "warehouse",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 19,
+  "timestamp": "2026-11-25T02:30:00",
+  "description": "Frame 19: Person climbing perimeter fence near the backyard",
+  "telemetry": {
+   "timestamp": "2026-11-25T02:30:00",
+   "lat": 18.521508,
+   "lon": 73.857492,
+   "altitude_m": 56,
+   "battery_pct": 67.1,
+   "heading_deg": 343.0,
+   "zone": "perimeter_fence",
+   "status": "investigating",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 20,
+  "timestamp": "2026-11-25T02:31:00",
+  "description": "Frame 20: Person crouching near backyard shed",
+  "telemetry": {
+   "timestamp": "2026-11-25T02:31:00",
+   "lat": 18.521205,
+   "lon": 73.857295,
+   "altitude_m": 52,
+   "battery_pct": 67.0,
+   "heading_deg": 20.0,
+   "zone": "backyard",
+   "status": "investigating",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 21,
+  "timestamp": "2026-11-25T02:33:00",
+  "description": "Frame 21: Person running from backyard shed toward perimeter fence",
+  "telemetry": {
+   "timestamp": "2026-11-25T02:33:00",
+   "lat": 18.521191,
+   "lon": 73.857309,
+   "altitude_m": 50,
+   "battery_pct": 66.8,
+   "heading_deg": 57.0,
+   "zone": "backyard",
+   "status": "investigating",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 22,
+  "timestamp": "2026-11-25T02:40:00",
+  "description": "Frame 22: Backyard clear",
+  "telemetry": {
+   "timestamp": "2026-11-25T02:40:00",
+   "lat": 18.521197,
+   "lon": 73.857303,
+   "altitude_m": 51,
+   "battery_pct": 65.9,
+   "heading_deg": 94.0,
+   "zone": "backyard",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 23,
+  "timestamp": "2026-11-25T02:50:00",
+  "description": "Frame 23: Perimeter fence intact, no activity",
+  "telemetry": {
+   "timestamp": "2026-11-25T02:50:00",
+   "lat": 18.52151,
+   "lon": 73.85749,
+   "altitude_m": 57,
+   "battery_pct": 64.7,
+   "heading_deg": 131.0,
+   "zone": "perimeter_fence",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 24,
+  "timestamp": "2026-11-25T03:00:00",
+  "description": "Frame 24: Main gate closed, no activity",
+  "telemetry": {
+   "timestamp": "2026-11-25T03:00:00",
+   "lat": 18.5204,
+   "lon": 73.8567,
+   "altitude_m": 40,
+   "battery_pct": 63.5,
+   "heading_deg": 168.0,
+   "zone": "main_gate",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 25,
+  "timestamp": "2026-11-25T03:10:00",
+  "description": "Frame 25: Driveway empty",
+  "telemetry": {
+   "timestamp": "2026-11-25T03:10:00",
+   "lat": 18.52059,
+   "lon": 73.85681,
+   "altitude_m": 46,
+   "battery_pct": 62.3,
+   "heading_deg": 205.0,
+   "zone": "driveway",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 26,
+  "timestamp": "2026-11-25T03:20:00",
+  "description": "Frame 26: Front door closed, porch clear",
+  "telemetry": {
+   "timestamp": "2026-11-25T03:20:00",
+   "lat": 18.520702,
+   "lon": 73.856898,
+   "altitude_m": 37,
+   "battery_pct": 61.1,
+   "heading_deg": 242.0,
+   "zone": "front_door",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 27,
+  "timestamp": "2026-11-25T03:30:00",
+  "description": "Frame 27: Garage door closed, no vehicles outside",
+  "telemetry": {
+   "timestamp": "2026-11-25T03:30:00",
+   "lat": 18.520809,
+   "lon": 73.856991,
+   "altitude_m": 45,
+   "battery_pct": 59.9,
+   "heading_deg": 279.0,
+   "zone": "garage",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 28,
+  "timestamp": "2026-11-25T03:40:00",
+  "description": "Frame 28: Parking lot quiet, no movement",
+  "telemetry": {
+   "timestamp": "2026-11-25T03:40:00",
+   "lat": 18.520995,
+   "lon": 73.856505,
+   "altitude_m": 61,
+   "battery_pct": 58.7,
+   "heading_deg": 316.0,
+   "zone": "parking_lot",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 29,
+  "timestamp": "2026-11-25T03:50:00",
+  "description": "Frame 29: Warehouse loading bay shut, no movement",
+  "telemetry": {
+   "timestamp": "2026-11-25T03:50:00",
+   "lat": 18.521292,
+   "lon": 73.856308,
+   "altitude_m": 72,
+   "battery_pct": 57.5,
+   "heading_deg": 353.0,
+   "zone": "warehouse",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 30,
+  "timestamp": "2026-11-25T04:00:00",
+  "description": "Frame 30: Backyard clear",
+  "telemetry": {
+   "timestamp": "2026-11-25T04:00:00",
+   "lat": 18.521207,
+   "lon": 73.857293,
+   "altitude_m": 50,
+   "battery_pct": 56.3,
+   "heading_deg": 30.0,
+   "zone": "backyard",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 31,
+  "timestamp": "2026-11-25T04:10:00",
+  "description": "Frame 31: Perimeter fence intact, no activity",
+  "telemetry": {
+   "timestamp": "2026-11-25T04:10:00",
+   "lat": 18.521506,
+   "lon": 73.857494,
+   "altitude_m": 56,
+   "battery_pct": 55.1,
+   "heading_deg": 67.0,
+   "zone": "perimeter_fence",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 32,
+  "timestamp": "2026-11-25T04:20:00",
+  "description": "Frame 32: Main gate closed, no activity",
+  "telemetry": {
+   "timestamp": "2026-11-25T04:20:00",
+   "lat": 18.520392,
+   "lon": 73.856708,
+   "altitude_m": 42,
+   "battery_pct": 53.9,
+   "heading_deg": 104.0,
+   "zone": "main_gate",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 33,
+  "timestamp": "2026-11-25T04:30:00",
+  "description": "Frame 33: Driveway empty",
+  "telemetry": {
+   "timestamp": "2026-11-25T04:30:00",
+   "lat": 18.520596,
+   "lon": 73.856804,
+   "altitude_m": 45,
+   "battery_pct": 52.7,
+   "heading_deg": 141.0,
+   "zone": "driveway",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 34,
+  "timestamp": "2026-11-25T04:40:00",
+  "description": "Frame 34: Front door closed, porch clear",
+  "telemetry": {
+   "timestamp": "2026-11-25T04:40:00",
+   "lat": 18.520709,
+   "lon": 73.856891,
+   "altitude_m": 36,
+   "battery_pct": 51.5,
+   "heading_deg": 178.0,
+   "zone": "front_door",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 35,
+  "timestamp": "2026-11-25T04:50:00",
+  "description": "Frame 35: Garage door closed, no vehicles outside",
+  "telemetry": {
+   "timestamp": "2026-11-25T04:50:00",
+   "lat": 18.520802,
+   "lon": 73.856998,
+   "altitude_m": 47,
+   "battery_pct": 50.3,
+   "heading_deg": 215.0,
+   "zone": "garage",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 36,
+  "timestamp": "2026-11-25T05:00:00",
+  "description": "Frame 36: Parking lot quiet, no movement",
+  "telemetry": {
+   "timestamp": "2026-11-25T05:00:00",
+   "lat": 18.52099,
+   "lon": 73.85651,
+   "altitude_m": 60,
+   "battery_pct": 49.1,
+   "heading_deg": 252.0,
+   "zone": "parking_lot",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 37,
+  "timestamp": "2026-11-25T05:10:00",
+  "description": "Frame 37: Warehouse loading bay shut, no movement",
+  "telemetry": {
+   "timestamp": "2026-11-25T05:10:00",
+   "lat": 18.521301,
+   "lon": 73.856299,
+   "altitude_m": 71,
+   "battery_pct": 47.9,
+   "heading_deg": 289.0,
+   "zone": "warehouse",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 38,
+  "timestamp": "2026-11-25T05:20:00",
+  "description": "Frame 38: Backyard clear",
+  "telemetry": {
+   "timestamp": "2026-11-25T05:20:00",
+   "lat": 18.52121,
+   "lon": 73.85729,
+   "altitude_m": 52,
+   "battery_pct": 46.7,
+   "heading_deg": 326.0,
+   "zone": "backyard",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 39,
+  "timestamp": "2026-11-25T05:30:00",
+  "description": "Frame 39: Perimeter fence intact, no activity",
+  "telemetry": {
+   "timestamp": "2026-11-25T05:30:00",
+   "lat": 18.521497,
+   "lon": 73.857503,
+   "altitude_m": 55,
+   "battery_pct": 45.5,
+   "heading_deg": 3.0,
+   "zone": "perimeter_fence",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 40,
+  "timestamp": "2026-11-25T05:40:00",
+  "description": "Frame 40: Main gate closed, no activity",
+  "telemetry": {
+   "timestamp": "2026-11-25T05:40:00",
+   "lat": 18.520391,
+   "lon": 73.856709,
+   "altitude_m": 41,
+   "battery_pct": 44.3,
+   "heading_deg": 40.0,
+   "zone": "main_gate",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 41,
+  "timestamp": "2026-11-25T05:50:00",
+  "description": "Frame 41: Driveway empty",
+  "telemetry": {
+   "timestamp": "2026-11-25T05:50:00",
+   "lat": 18.520606,
+   "lon": 73.856794,
+   "altitude_m": 47,
+   "battery_pct": 43.1,
+   "heading_deg": 77.0,
+   "zone": "driveway",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 42,
+  "timestamp": "2026-11-25T06:00:00",
+  "description": "Frame 42: Front door closed, porch clear",
+  "telemetry": {
+   "timestamp": "2026-11-25T06:00:00",
+   "lat": 18.520708,
+   "lon": 73.856892,
+   "altitude_m": 35,
+   "battery_pct": 41.9,
+   "heading_deg": 114.0,
+   "zone": "front_door",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 43,
+  "timestamp": "2026-11-25T06:10:00",
+  "description": "Frame 43: Garage door closed, no vehicles outside",
+  "telemetry": {
+   "timestamp": "2026-11-25T06:10:00",
+   "lat": 18.520793,
+   "lon": 73.857007,
+   "altitude_m": 46,
+   "battery_pct": 40.7,
+   "heading_deg": 151.0,
+   "zone": "garage",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 44,
+  "timestamp": "2026-11-25T06:20:00",
+  "description": "Frame 44: Parking lot quiet, no movement",
+  "telemetry": {
+   "timestamp": "2026-11-25T06:20:00",
+   "lat": 18.520994,
+   "lon": 73.856506,
+   "altitude_m": 62,
+   "battery_pct": 39.5,
+   "heading_deg": 188.0,
+   "zone": "parking_lot",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 45,
+  "timestamp": "2026-11-25T06:30:00",
+  "description": "Frame 45: Warehouse loading bay shut, no movement",
+  "telemetry": {
+   "timestamp": "2026-11-25T06:30:00",
+   "lat": 18.521309,
+   "lon": 73.856291,
+   "altitude_m": 70,
+   "battery_pct": 38.3,
+   "heading_deg": 225.0,
+   "zone": "warehouse",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 46,
+  "timestamp": "2026-11-25T06:40:00",
+  "description": "Frame 46: Backyard clear",
+  "telemetry": {
+   "timestamp": "2026-11-25T06:40:00",
+   "lat": 18.521203,
+   "lon": 73.857297,
+   "altitude_m": 51,
+   "battery_pct": 37.1,
+   "heading_deg": 262.0,
+   "zone": "backyard",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 47,
+  "timestamp": "2026-11-25T06:45:00",
+  "description": "Frame 47: White Toyota Camry exiting through main gate",
+  "telemetry": {
+   "timestamp": "2026-11-25T06:45:00",
+   "lat": 18.52039,
+   "lon": 73.85671,
+   "altitude_m": 42,
+   "battery_pct": 36.5,
+   "heading_deg": 299.0,
+   "zone": "main_gate",
+   "status": "investigating",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 48,
+  "timestamp": "2026-11-25T06:50:00",
+  "description": "Frame 48: Perimeter fence intact, no activity",
+  "telemetry": {
+   "timestamp": "2026-11-25T06:50:00",
+   "lat": 18.521499,
+   "lon": 73.857501,
+   "altitude_m": 55,
+   "battery_pct": 35.9,
+   "heading_deg": 336.0,
+   "zone": "perimeter_fence",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 49,
+  "timestamp": "2026-11-25T07:00:00",
+  "description": "Frame 49: Main gate closed, no activity",
+  "telemetry": {
+   "timestamp": "2026-11-25T07:00:00",
+   "lat": 18.52041,
+   "lon": 73.85669,
+   "altitude_m": 41,
+   "battery_pct": 34.7,
+   "heading_deg": 13.0,
+   "zone": "main_gate",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 50,
+  "timestamp": "2026-11-25T07:10:00",
+  "description": "Frame 50: Driveway empty",
+  "telemetry": {
+   "timestamp": "2026-11-25T07:10:00",
+   "lat": 18.520598,
+   "lon": 73.856802,
+   "altitude_m": 47,
+   "battery_pct": 33.5,
+   "heading_deg": 50.0,
+   "zone": "driveway",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 51,
+  "timestamp": "2026-11-25T07:20:00",
+  "description": "Frame 51: Front door closed, porch clear",
+  "telemetry": {
+   "timestamp": "2026-11-25T07:20:00",
+   "lat": 18.52069,
+   "lon": 73.85691,
+   "altitude_m": 35,
+   "battery_pct": 32.3,
+   "heading_deg": 87.0,
+   "zone": "front_door",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 52,
+  "timestamp": "2026-11-25T07:30:00",
+  "description": "Frame 52: Garage door closed, no vehicles outside",
+  "telemetry": {
+   "timestamp": "2026-11-25T07:30:00",
+   "lat": 18.520804,
+   "lon": 73.856996,
+   "altitude_m": 46,
+   "battery_pct": 31.1,
+   "heading_deg": 124.0,
+   "zone": "garage",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 53,
+  "timestamp": "2026-11-25T07:40:00",
+  "description": "Frame 53: Parking lot quiet, no movement",
+  "telemetry": {
+   "timestamp": "2026-11-25T07:40:00",
+   "lat": 18.521008,
+   "lon": 73.856492,
+   "altitude_m": 62,
+   "battery_pct": 29.9,
+   "heading_deg": 161.0,
+   "zone": "parking_lot",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 54,
+  "timestamp": "2026-11-25T07:50:00",
+  "description": "Frame 54: Warehouse loading bay shut, no movement",
+  "telemetry": {
+   "timestamp": "2026-11-25T07:50:00",
+   "lat": 18.521294,
+   "lon": 73.856306,
+   "altitude_m": 70,
+   "battery_pct": 28.7,
+   "heading_deg": 198.0,
+   "zone": "warehouse",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 55,
+  "timestamp": "2026-11-25T08:00:00",
+  "description": "Frame 55: Backyard clear",
+  "telemetry": {
+   "timestamp": "2026-11-25T08:00:00",
+   "lat": 18.521193,
+   "lon": 73.857307,
+   "altitude_m": 51,
+   "battery_pct": 27.5,
+   "heading_deg": 235.0,
+   "zone": "backyard",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 56,
+  "timestamp": "2026-11-25T08:10:00",
+  "description": "Frame 56: Perimeter fence intact, no activity",
+  "telemetry": {
+   "timestamp": "2026-11-25T08:10:00",
+   "lat": 18.521508,
+   "lon": 73.857492,
+   "altitude_m": 57,
+   "battery_pct": 26.3,
+   "heading_deg": 272.0,
+   "zone": "perimeter_fence",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 57,
+  "timestamp": "2026-11-25T08:15:00",
+  "description": "Frame 57: White delivery van stopped at main gate; courier carrying package",
+  "telemetry": {
+   "timestamp": "2026-11-25T08:15:00",
+   "lat": 18.520405,
+   "lon": 73.856695,
+   "altitude_m": 40,
+   "battery_pct": 25.7,
+   "heading_deg": 309.0,
+   "zone": "main_gate",
+   "status": "investigating",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 58,
+  "timestamp": "2026-11-25T08:17:00",
+  "description": "Frame 58: Courier left package at front door",
+  "telemetry": {
+   "timestamp": "2026-11-25T08:17:00",
+   "lat": 18.520691,
+   "lon": 73.856909,
+   "altitude_m": 36,
+   "battery_pct": 25.5,
+   "heading_deg": 346.0,
+   "zone": "front_door",
+   "status": "investigating",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 59,
+  "timestamp": "2026-11-25T08:19:00",
+  "description": "Frame 59: White delivery van exiting through main gate",
+  "telemetry": {
+   "timestamp": "2026-11-25T08:19:00",
+   "lat": 18.520398,
+   "lon": 73.856702,
+   "altitude_m": 42,
+   "battery_pct": 25.2,
+   "heading_deg": 23.0,
+   "zone": "main_gate",
+   "status": "investigating",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 60,
+  "timestamp": "2026-11-25T08:30:00",
+  "description": "Frame 60: Main gate closed, no activity",
+  "telemetry": {
+   "timestamp": "2026-11-25T08:30:00",
+   "lat": 18.52041,
+   "lon": 73.85669,
+   "altitude_m": 40,
+   "battery_pct": 23.9,
+   "heading_deg": 60.0,
+   "zone": "main_gate",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 61,
+  "timestamp": "2026-11-25T08:40:00",
+  "description": "Frame 61: Driveway empty",
+  "telemetry": {
+   "timestamp": "2026-11-25T08:40:00",
+   "lat": 18.5206,
+   "lon": 73.8568,
+   "altitude_m": 46,
+   "battery_pct": 22.7,
+   "heading_deg": 97.0,
+   "zone": "driveway",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 62,
+  "timestamp": "2026-11-25T08:50:00",
+  "description": "Frame 62: Front door closed, porch clear",
+  "telemetry": {
+   "timestamp": "2026-11-25T08:50:00",
+   "lat": 18.52069,
+   "lon": 73.85691,
+   "altitude_m": 37,
+   "battery_pct": 21.5,
+   "heading_deg": 134.0,
+   "zone": "front_door",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 63,
+  "timestamp": "2026-11-25T09:00:00",
+  "description": "Frame 63: Garage door closed, no vehicles outside",
+  "telemetry": {
+   "timestamp": "2026-11-25T09:00:00",
+   "lat": 18.520803,
+   "lon": 73.856997,
+   "altitude_m": 45,
+   "battery_pct": 20.3,
+   "heading_deg": 171.0,
+   "zone": "garage",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 64,
+  "timestamp": "2026-11-25T09:10:00",
+  "description": "Frame 64: Parking lot quiet, no movement. Drone returning to dock (low battery)",
+  "telemetry": {
+   "timestamp": "2026-11-25T09:10:00",
+   "lat": 18.521009,
+   "lon": 73.856491,
+   "altitude_m": 61,
+   "battery_pct": 19.1,
+   "heading_deg": 208.0,
+   "zone": "parking_lot",
+   "status": "returning",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 65,
+  "timestamp": "2026-11-25T09:50:00",
+  "description": "Frame 65: Warehouse loading bay shut, no movement",
+  "telemetry": {
+   "timestamp": "2026-11-25T09:50:00",
+   "lat": 18.521295,
+   "lon": 73.856305,
+   "altitude_m": 72,
+   "battery_pct": 100.0,
+   "heading_deg": 245.0,
+   "zone": "warehouse",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 66,
+  "timestamp": "2026-11-25T10:00:00",
+  "description": "Frame 66: Backyard clear",
+  "telemetry": {
+   "timestamp": "2026-11-25T10:00:00",
+   "lat": 18.521192,
+   "lon": 73.857308,
+   "altitude_m": 50,
+   "battery_pct": 98.8,
+   "heading_deg": 282.0,
+   "zone": "backyard",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 67,
+  "timestamp": "2026-11-25T10:10:00",
+  "description": "Frame 67: Dog crossing backyard lawn",
+  "telemetry": {
+   "timestamp": "2026-11-25T10:10:00",
+   "lat": 18.521207,
+   "lon": 73.857293,
+   "altitude_m": 51,
+   "battery_pct": 97.6,
+   "heading_deg": 319.0,
+   "zone": "backyard",
+   "status": "investigating",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 68,
+  "timestamp": "2026-11-25T10:20:00",
+  "description": "Frame 68: Perimeter fence intact, no activity",
+  "telemetry": {
+   "timestamp": "2026-11-25T10:20:00",
+   "lat": 18.521506,
+   "lon": 73.857494,
+   "altitude_m": 57,
+   "battery_pct": 96.4,
+   "heading_deg": 356.0,
+   "zone": "perimeter_fence",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 69,
+  "timestamp": "2026-11-25T10:30:00",
+  "description": "Frame 69: Main gate closed, no activity",
+  "telemetry": {
+   "timestamp": "2026-11-25T10:30:00",
+   "lat": 18.520391,
+   "lon": 73.856709,
+   "altitude_m": 40,
+   "battery_pct": 95.2,
+   "heading_deg": 33.0,
+   "zone": "main_gate",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 70,
+  "timestamp": "2026-11-25T10:40:00",
+  "description": "Frame 70: Driveway empty",
+  "telemetry": {
+   "timestamp": "2026-11-25T10:40:00",
+   "lat": 18.520596,
+   "lon": 73.856804,
+   "altitude_m": 46,
+   "battery_pct": 94.0,
+   "heading_deg": 70.0,
+   "zone": "driveway",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 71,
+  "timestamp": "2026-11-25T10:50:00",
+  "description": "Frame 71: Front door closed, porch clear",
+  "telemetry": {
+   "timestamp": "2026-11-25T10:50:00",
+   "lat": 18.52071,
+   "lon": 73.85689,
+   "altitude_m": 37,
+   "battery_pct": 92.8,
+   "heading_deg": 107.0,
+   "zone": "front_door",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 72,
+  "timestamp": "2026-11-25T11:00:00",
+  "description": "Frame 72: Garage door closed, no vehicles outside",
+  "telemetry": {
+   "timestamp": "2026-11-25T11:00:00",
+   "lat": 18.520801,
+   "lon": 73.856999,
+   "altitude_m": 45,
+   "battery_pct": 91.6,
+   "heading_deg": 144.0,
+   "zone": "garage",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 73,
+  "timestamp": "2026-11-25T11:10:00",
+  "description": "Frame 73: Parking lot quiet, no movement",
+  "telemetry": {
+   "timestamp": "2026-11-25T11:10:00",
+   "lat": 18.52099,
+   "lon": 73.85651,
+   "altitude_m": 61,
+   "battery_pct": 90.4,
+   "heading_deg": 181.0,
+   "zone": "parking_lot",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 74,
+  "timestamp": "2026-11-25T11:20:00",
+  "description": "Frame 74: Warehouse loading bay shut, no movement",
+  "telemetry": {
+   "timestamp": "2026-11-25T11:20:00",
+   "lat": 18.521301,
+   "lon": 73.856299,
+   "altitude_m": 72,
+   "battery_pct": 89.2,
+   "heading_deg": 218.0,
+   "zone": "warehouse",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 75,
+  "timestamp": "2026-11-25T11:30:00",
+  "description": "Frame 75: Backyard clear",
+  "telemetry": {
+   "timestamp": "2026-11-25T11:30:00",
+   "lat": 18.52121,
+   "lon": 73.85729,
+   "altitude_m": 50,
+   "battery_pct": 88.0,
+   "heading_deg": 255.0,
+   "zone": "backyard",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 76,
+  "timestamp": "2026-11-25T11:40:00",
+  "description": "Frame 76: Perimeter fence intact, no activity",
+  "telemetry": {
+   "timestamp": "2026-11-25T11:40:00",
+   "lat": 18.521496,
+   "lon": 73.857504,
+   "altitude_m": 56,
+   "battery_pct": 86.8,
+   "heading_deg": 292.0,
+   "zone": "perimeter_fence",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 77,
+  "timestamp": "2026-11-25T11:50:00",
+  "description": "Frame 77: Main gate closed, no activity",
+  "telemetry": {
+   "timestamp": "2026-11-25T11:50:00",
+   "lat": 18.520391,
+   "lon": 73.856709,
+   "altitude_m": 42,
+   "battery_pct": 85.6,
+   "heading_deg": 329.0,
+   "zone": "main_gate",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 78,
+  "timestamp": "2026-11-25T11:58:00",
+  "description": "Frame 78: Blue Ford F150 pickup truck entering through main gate",
+  "telemetry": {
+   "timestamp": "2026-11-25T11:58:00",
+   "lat": 18.520406,
+   "lon": 73.856694,
+   "altitude_m": 40,
+   "battery_pct": 84.6,
+   "heading_deg": 6.0,
+   "zone": "main_gate",
+   "status": "investigating",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 79,
+  "timestamp": "2026-11-25T12:00:00",
+  "description": "Frame 79: Blue Ford F150 parked at garage",
+  "telemetry": {
+   "timestamp": "2026-11-25T12:00:00",
+   "lat": 18.520807,
+   "lon": 73.856993,
+   "altitude_m": 46,
+   "battery_pct": 84.4,
+   "heading_deg": 43.0,
+   "zone": "garage",
+   "status": "investigating",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 80,
+  "timestamp": "2026-11-25T12:10:00",
+  "description": "Frame 80: Driveway empty",
+  "telemetry": {
+   "timestamp": "2026-11-25T12:10:00",
+   "lat": 18.520592,
+   "lon": 73.856808,
+   "altitude_m": 47,
+   "battery_pct": 83.2,
+   "heading_deg": 80.0,
+   "zone": "driveway",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 81,
+  "timestamp": "2026-11-25T12:20:00",
+  "description": "Frame 81: Front door closed, porch clear",
+  "telemetry": {
+   "timestamp": "2026-11-25T12:20:00",
+   "lat": 18.520695,
+   "lon": 73.856905,
+   "altitude_m": 35,
+   "battery_pct": 82.0,
+   "heading_deg": 117.0,
+   "zone": "front_door",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 82,
+  "timestamp": "2026-11-25T12:30:00",
+  "description": "Frame 82: Garage door closed, no vehicles outside",
+  "telemetry": {
+   "timestamp": "2026-11-25T12:30:00",
+   "lat": 18.520809,
+   "lon": 73.856991,
+   "altitude_m": 46,
+   "battery_pct": 80.8,
+   "heading_deg": 154.0,
+   "zone": "garage",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 83,
+  "timestamp": "2026-11-25T12:40:00",
+  "description": "Frame 83: Parking lot quiet, no movement",
+  "telemetry": {
+   "timestamp": "2026-11-25T12:40:00",
+   "lat": 18.521003,
+   "lon": 73.856497,
+   "altitude_m": 62,
+   "battery_pct": 79.6,
+   "heading_deg": 191.0,
+   "zone": "parking_lot",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 84,
+  "timestamp": "2026-11-25T12:50:00",
+  "description": "Frame 84: Warehouse loading bay shut, no movement",
+  "telemetry": {
+   "timestamp": "2026-11-25T12:50:00",
+   "lat": 18.52129,
+   "lon": 73.85631,
+   "altitude_m": 70,
+   "battery_pct": 78.4,
+   "heading_deg": 228.0,
+   "zone": "warehouse",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 85,
+  "timestamp": "2026-11-25T13:00:00",
+  "description": "Frame 85: Backyard clear",
+  "telemetry": {
+   "timestamp": "2026-11-25T13:00:00",
+   "lat": 18.5212,
+   "lon": 73.8573,
+   "altitude_m": 51,
+   "battery_pct": 77.2,
+   "heading_deg": 265.0,
+   "zone": "backyard",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 86,
+  "timestamp": "2026-11-25T13:10:00",
+  "description": "Frame 86: Blue Ford F150 exiting through main gate",
+  "telemetry": {
+   "timestamp": "2026-11-25T13:10:00",
+   "lat": 18.52041,
+   "lon": 73.85669,
+   "altitude_m": 42,
+   "battery_pct": 76.0,
+   "heading_deg": 302.0,
+   "zone": "main_gate",
+   "status": "investigating",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 87,
+  "timestamp": "2026-11-25T13:20:00",
+  "description": "Frame 87: Perimeter fence intact, no activity",
+  "telemetry": {
+   "timestamp": "2026-11-25T13:20:00",
+   "lat": 18.521498,
+   "lon": 73.857502,
+   "altitude_m": 55,
+   "battery_pct": 74.8,
+   "heading_deg": 339.0,
+   "zone": "perimeter_fence",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 88,
+  "timestamp": "2026-11-25T13:30:00",
+  "description": "Frame 88: Main gate closed, no activity",
+  "telemetry": {
+   "timestamp": "2026-11-25T13:30:00",
+   "lat": 18.520391,
+   "lon": 73.856709,
+   "altitude_m": 41,
+   "battery_pct": 73.6,
+   "heading_deg": 16.0,
+   "zone": "main_gate",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 89,
+  "timestamp": "2026-11-25T13:40:00",
+  "description": "Frame 89: Driveway empty",
+  "telemetry": {
+   "timestamp": "2026-11-25T13:40:00",
+   "lat": 18.520605,
+   "lon": 73.856795,
+   "altitude_m": 47,
+   "battery_pct": 72.4,
+   "heading_deg": 53.0,
+   "zone": "driveway",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 90,
+  "timestamp": "2026-11-25T13:50:00",
+  "description": "Frame 90: Front door closed, porch clear",
+  "telemetry": {
+   "timestamp": "2026-11-25T13:50:00",
+   "lat": 18.520708,
+   "lon": 73.856892,
+   "altitude_m": 35,
+   "battery_pct": 71.2,
+   "heading_deg": 90.0,
+   "zone": "front_door",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 91,
+  "timestamp": "2026-11-25T14:00:00",
+  "description": "Frame 91: Garage door closed, no vehicles outside",
+  "telemetry": {
+   "timestamp": "2026-11-25T14:00:00",
+   "lat": 18.520793,
+   "lon": 73.857007,
+   "altitude_m": 46,
+   "battery_pct": 70.0,
+   "heading_deg": 127.0,
+   "zone": "garage",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 92,
+  "timestamp": "2026-11-25T14:10:00",
+  "description": "Frame 92: Parking lot quiet, no movement",
+  "telemetry": {
+   "timestamp": "2026-11-25T14:10:00",
+   "lat": 18.520994,
+   "lon": 73.856506,
+   "altitude_m": 62,
+   "battery_pct": 68.8,
+   "heading_deg": 164.0,
+   "zone": "parking_lot",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 93,
+  "timestamp": "2026-11-25T14:20:00",
+  "description": "Frame 93: Red Honda Civic parked in parking lot, two people walking toward warehouse",
+  "telemetry": {
+   "timestamp": "2026-11-25T14:20:00",
+   "lat": 18.521009,
+   "lon": 73.856491,
+   "altitude_m": 60,
+   "battery_pct": 67.6,
+   "heading_deg": 201.0,
+   "zone": "parking_lot",
+   "status": "investigating",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 94,
+  "timestamp": "2026-11-25T14:25:00",
+  "description": "Frame 94: Two people standing at warehouse door",
+  "telemetry": {
+   "timestamp": "2026-11-25T14:25:00",
+   "lat": 18.521304,
+   "lon": 73.856296,
+   "altitude_m": 71,
+   "battery_pct": 67.0,
+   "heading_deg": 238.0,
+   "zone": "warehouse",
+   "status": "investigating",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 95,
+  "timestamp": "2026-11-25T14:30:00",
+  "description": "Frame 95: Warehouse loading bay shut, no movement",
+  "telemetry": {
+   "timestamp": "2026-11-25T14:30:00",
+   "lat": 18.52129,
+   "lon": 73.85631,
+   "altitude_m": 72,
+   "battery_pct": 66.4,
+   "heading_deg": 275.0,
+   "zone": "warehouse",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 96,
+  "timestamp": "2026-11-25T14:40:00",
+  "description": "Frame 96: Backyard clear",
+  "telemetry": {
+   "timestamp": "2026-11-25T14:40:00",
+   "lat": 18.521198,
+   "lon": 73.857302,
+   "altitude_m": 50,
+   "battery_pct": 65.2,
+   "heading_deg": 312.0,
+   "zone": "backyard",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 97,
+  "timestamp": "2026-11-25T14:50:00",
+  "description": "Frame 97: Perimeter fence intact, no activity",
+  "telemetry": {
+   "timestamp": "2026-11-25T14:50:00",
+   "lat": 18.52151,
+   "lon": 73.85749,
+   "altitude_m": 56,
+   "battery_pct": 64.0,
+   "heading_deg": 349.0,
+   "zone": "perimeter_fence",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 98,
+  "timestamp": "2026-11-25T15:00:00",
+  "description": "Frame 98: Main gate closed, no activity",
+  "telemetry": {
+   "timestamp": "2026-11-25T15:00:00",
+   "lat": 18.520399,
+   "lon": 73.856701,
+   "altitude_m": 42,
+   "battery_pct": 62.8,
+   "heading_deg": 26.0,
+   "zone": "main_gate",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 99,
+  "timestamp": "2026-11-25T15:10:00",
+  "description": "Frame 99: Driveway empty",
+  "telemetry": {
+   "timestamp": "2026-11-25T15:10:00",
+   "lat": 18.52059,
+   "lon": 73.85681,
+   "altitude_m": 45,
+   "battery_pct": 61.6,
+   "heading_deg": 63.0,
+   "zone": "driveway",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 100,
+  "timestamp": "2026-11-25T15:20:00",
+  "description": "Frame 100: Front door closed, porch clear",
+  "telemetry": {
+   "timestamp": "2026-11-25T15:20:00",
+   "lat": 18.520703,
+   "lon": 73.856897,
+   "altitude_m": 36,
+   "battery_pct": 60.4,
+   "heading_deg": 100.0,
+   "zone": "front_door",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 101,
+  "timestamp": "2026-11-25T15:30:00",
+  "description": "Frame 101: Garage door closed, no vehicles outside",
+  "telemetry": {
+   "timestamp": "2026-11-25T15:30:00",
+   "lat": 18.520809,
+   "lon": 73.856991,
+   "altitude_m": 47,
+   "battery_pct": 59.2,
+   "heading_deg": 137.0,
+   "zone": "garage",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 102,
+  "timestamp": "2026-11-25T15:40:00",
+  "description": "Frame 102: Parking lot quiet, no movement",
+  "telemetry": {
+   "timestamp": "2026-11-25T15:40:00",
+   "lat": 18.520994,
+   "lon": 73.856506,
+   "altitude_m": 60,
+   "battery_pct": 58.0,
+   "heading_deg": 174.0,
+   "zone": "parking_lot",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 103,
+  "timestamp": "2026-11-25T15:50:00",
+  "description": "Frame 103: Warehouse loading bay shut, no movement",
+  "telemetry": {
+   "timestamp": "2026-11-25T15:50:00",
+   "lat": 18.521293,
+   "lon": 73.856307,
+   "altitude_m": 71,
+   "battery_pct": 56.8,
+   "heading_deg": 211.0,
+   "zone": "warehouse",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 104,
+  "timestamp": "2026-11-25T16:00:00",
+  "description": "Frame 104: Backyard clear",
+  "telemetry": {
+   "timestamp": "2026-11-25T16:00:00",
+   "lat": 18.521208,
+   "lon": 73.857292,
+   "altitude_m": 52,
+   "battery_pct": 55.6,
+   "heading_deg": 248.0,
+   "zone": "backyard",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 105,
+  "timestamp": "2026-11-25T16:10:00",
+  "description": "Frame 105: Perimeter fence intact, no activity",
+  "telemetry": {
+   "timestamp": "2026-11-25T16:10:00",
+   "lat": 18.521505,
+   "lon": 73.857495,
+   "altitude_m": 55,
+   "battery_pct": 54.4,
+   "heading_deg": 285.0,
+   "zone": "perimeter_fence",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 106,
+  "timestamp": "2026-11-25T16:20:00",
+  "description": "Frame 106: Main gate closed, no activity",
+  "telemetry": {
+   "timestamp": "2026-11-25T16:20:00",
+   "lat": 18.520391,
+   "lon": 73.856709,
+   "altitude_m": 41,
+   "battery_pct": 53.2,
+   "heading_deg": 322.0,
+   "zone": "main_gate",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 107,
+  "timestamp": "2026-11-25T16:30:00",
+  "description": "Frame 107: Driveway empty",
+  "telemetry": {
+   "timestamp": "2026-11-25T16:30:00",
+   "lat": 18.520597,
+   "lon": 73.856803,
+   "altitude_m": 47,
+   "battery_pct": 52.0,
+   "heading_deg": 359.0,
+   "zone": "driveway",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 108,
+  "timestamp": "2026-11-25T16:40:00",
+  "description": "Frame 108: Front door closed, porch clear",
+  "telemetry": {
+   "timestamp": "2026-11-25T16:40:00",
+   "lat": 18.52071,
+   "lon": 73.85689,
+   "altitude_m": 35,
+   "battery_pct": 50.8,
+   "heading_deg": 36.0,
+   "zone": "front_door",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 109,
+  "timestamp": "2026-11-25T16:50:00",
+  "description": "Frame 109: Garage door closed, no vehicles outside",
+  "telemetry": {
+   "timestamp": "2026-11-25T16:50:00",
+   "lat": 18.520801,
+   "lon": 73.856999,
+   "altitude_m": 46,
+   "battery_pct": 49.6,
+   "heading_deg": 73.0,
+   "zone": "garage",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 110,
+  "timestamp": "2026-11-25T17:00:00",
+  "description": "Frame 110: Parking lot quiet, no movement",
+  "telemetry": {
+   "timestamp": "2026-11-25T17:00:00",
+   "lat": 18.52099,
+   "lon": 73.85651,
+   "altitude_m": 62,
+   "battery_pct": 48.4,
+   "heading_deg": 110.0,
+   "zone": "parking_lot",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 111,
+  "timestamp": "2026-11-25T17:10:00",
+  "description": "Frame 111: Warehouse loading bay shut, no movement",
+  "telemetry": {
+   "timestamp": "2026-11-25T17:10:00",
+   "lat": 18.521302,
+   "lon": 73.856298,
+   "altitude_m": 126.0,
+   "battery_pct": 47.2,
+   "heading_deg": 147.0,
+   "zone": "warehouse",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 112,
+  "timestamp": "2026-11-25T17:20:00",
+  "description": "Frame 112: Backyard clear",
+  "telemetry": {
+   "timestamp": "2026-11-25T17:20:00",
+   "lat": 18.521209,
+   "lon": 73.857291,
+   "altitude_m": 51,
+   "battery_pct": 46.0,
+   "heading_deg": 184.0,
+   "zone": "backyard",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 113,
+  "timestamp": "2026-11-25T17:30:00",
+  "description": "Frame 113: Perimeter fence intact, no activity",
+  "telemetry": {
+   "timestamp": "2026-11-25T17:30:00",
+   "lat": 18.521496,
+   "lon": 73.857504,
+   "altitude_m": 57,
+   "battery_pct": 44.8,
+   "heading_deg": 221.0,
+   "zone": "perimeter_fence",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 114,
+  "timestamp": "2026-11-25T17:40:00",
+  "description": "Frame 114: Main gate closed, no activity",
+  "telemetry": {
+   "timestamp": "2026-11-25T17:40:00",
+   "lat": 18.520392,
+   "lon": 73.856708,
+   "altitude_m": 40,
+   "battery_pct": 43.6,
+   "heading_deg": 258.0,
+   "zone": "main_gate",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 115,
+  "timestamp": "2026-11-25T17:50:00",
+  "description": "Frame 115: Driveway empty",
+  "telemetry": {
+   "timestamp": "2026-11-25T17:50:00",
+   "lat": 18.520607,
+   "lon": 73.856793,
+   "altitude_m": 46,
+   "battery_pct": 42.4,
+   "heading_deg": 295.0,
+   "zone": "driveway",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 116,
+  "timestamp": "2026-11-25T18:00:00",
+  "description": "Frame 116: Front door closed, porch clear",
+  "telemetry": {
+   "timestamp": "2026-11-25T18:00:00",
+   "lat": 18.520707,
+   "lon": 73.856893,
+   "altitude_m": 37,
+   "battery_pct": 41.2,
+   "heading_deg": 332.0,
+   "zone": "front_door",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 117,
+  "timestamp": "2026-11-25T18:10:00",
+  "description": "Frame 117: Garage door closed, no vehicles outside",
+  "telemetry": {
+   "timestamp": "2026-11-25T18:10:00",
+   "lat": 18.520792,
+   "lon": 73.857008,
+   "altitude_m": 45,
+   "battery_pct": 40.0,
+   "heading_deg": 9.0,
+   "zone": "garage",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 118,
+  "timestamp": "2026-11-25T18:20:00",
+  "description": "Frame 118: Parking lot quiet, no movement",
+  "telemetry": {
+   "timestamp": "2026-11-25T18:20:00",
+   "lat": 18.520996,
+   "lon": 73.856504,
+   "altitude_m": 61,
+   "battery_pct": 38.8,
+   "heading_deg": 46.0,
+   "zone": "parking_lot",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 119,
+  "timestamp": "2026-11-25T18:30:00",
+  "description": "Frame 119: Blue Ford F150 entering through main gate",
+  "telemetry": {
+   "timestamp": "2026-11-25T18:30:00",
+   "lat": 18.520409,
+   "lon": 73.856691,
+   "altitude_m": 42,
+   "battery_pct": 37.6,
+   "heading_deg": 83.0,
+   "zone": "main_gate",
+   "status": "investigating",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 120,
+  "timestamp": "2026-11-25T18:32:00",
+  "description": "Frame 120: Blue Ford F150 parked at garage",
+  "telemetry": {
+   "timestamp": "2026-11-25T18:32:00",
+   "lat": 18.520802,
+   "lon": 73.856998,
+   "altitude_m": 45,
+   "battery_pct": 37.4,
+   "heading_deg": 120.0,
+   "zone": "garage",
+   "status": "investigating",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 121,
+  "timestamp": "2026-11-25T18:40:00",
+  "description": "Frame 121: Warehouse loading bay shut, no movement",
+  "telemetry": {
+   "timestamp": "2026-11-25T18:40:00",
+   "lat": 18.52129,
+   "lon": 73.85631,
+   "altitude_m": 71,
+   "battery_pct": 36.4,
+   "heading_deg": 157.0,
+   "zone": "warehouse",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 122,
+  "timestamp": "2026-11-25T18:50:00",
+  "description": "Frame 122: Backyard clear",
+  "telemetry": {
+   "timestamp": "2026-11-25T18:50:00",
+   "lat": 18.521201,
+   "lon": 73.857299,
+   "altitude_m": 52,
+   "battery_pct": 35.2,
+   "heading_deg": 194.0,
+   "zone": "backyard",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 123,
+  "timestamp": "2026-11-25T19:00:00",
+  "description": "Frame 123: Perimeter fence intact, no activity",
+  "telemetry": {
+   "timestamp": "2026-11-25T19:00:00",
+   "lat": 18.52151,
+   "lon": 73.85749,
+   "altitude_m": 55,
+   "battery_pct": 34.0,
+   "heading_deg": 231.0,
+   "zone": "perimeter_fence",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 124,
+  "timestamp": "2026-11-25T19:05:00",
+  "description": "Frame 124: White Toyota Camry entering through main gate",
+  "telemetry": {
+   "timestamp": "2026-11-25T19:05:00",
+   "lat": 18.520397,
+   "lon": 73.856703,
+   "altitude_m": 41,
+   "battery_pct": 33.4,
+   "heading_deg": 268.0,
+   "zone": "main_gate",
+   "status": "investigating",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 125,
+  "timestamp": "2026-11-25T19:07:00",
+  "description": "Frame 125: White Toyota Camry parked at garage",
+  "telemetry": {
+   "timestamp": "2026-11-25T19:07:00",
+   "lat": 18.520791,
+   "lon": 73.857009,
+   "altitude_m": 47,
+   "battery_pct": 33.2,
+   "heading_deg": 305.0,
+   "zone": "garage",
+   "status": "investigating",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 126,
+  "timestamp": "2026-11-25T19:10:00",
+  "description": "Frame 126: Main gate closed, no activity",
+  "telemetry": {
+   "timestamp": "2026-11-25T19:10:00",
+   "lat": 18.520405,
+   "lon": 73.856695,
+   "altitude_m": 40,
+   "battery_pct": 32.8,
+   "heading_deg": 342.0,
+   "zone": "main_gate",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 127,
+  "timestamp": "2026-11-25T19:20:00",
+  "description": "Frame 127: Driveway empty",
+  "telemetry": {
+   "timestamp": "2026-11-25T19:20:00",
+   "lat": 18.520608,
+   "lon": 73.856792,
+   "altitude_m": 46,
+   "battery_pct": 31.6,
+   "heading_deg": 19.0,
+   "zone": "driveway",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 128,
+  "timestamp": "2026-11-25T19:30:00",
+  "description": "Frame 128: Front door closed, porch clear",
+  "telemetry": {
+   "timestamp": "2026-11-25T19:30:00",
+   "lat": 18.520693,
+   "lon": 73.856907,
+   "altitude_m": 37,
+   "battery_pct": 30.4,
+   "heading_deg": 56.0,
+   "zone": "front_door",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 129,
+  "timestamp": "2026-11-25T19:40:00",
+  "description": "Frame 129: Garage door closed, no vehicles outside",
+  "telemetry": {
+   "timestamp": "2026-11-25T19:40:00",
+   "lat": 18.520794,
+   "lon": 73.857006,
+   "altitude_m": 45,
+   "battery_pct": 29.2,
+   "heading_deg": 93.0,
+   "zone": "garage",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 130,
+  "timestamp": "2026-11-25T19:50:00",
+  "description": "Frame 130: Parking lot quiet, no movement",
+  "telemetry": {
+   "timestamp": "2026-11-25T19:50:00",
+   "lat": 18.521009,
+   "lon": 73.856491,
+   "altitude_m": 61,
+   "battery_pct": 28.0,
+   "heading_deg": 130.0,
+   "zone": "parking_lot",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 131,
+  "timestamp": "2026-11-25T20:00:00",
+  "description": "Frame 131: Warehouse loading bay shut, no movement",
+  "telemetry": {
+   "timestamp": "2026-11-25T20:00:00",
+   "lat": 18.521303,
+   "lon": 73.856297,
+   "altitude_m": 72,
+   "battery_pct": 26.8,
+   "heading_deg": 167.0,
+   "zone": "warehouse",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 132,
+  "timestamp": "2026-11-25T20:10:00",
+  "description": "Frame 132: Backyard clear",
+  "telemetry": {
+   "timestamp": "2026-11-25T20:10:00",
+   "lat": 18.52119,
+   "lon": 73.85731,
+   "altitude_m": 50,
+   "battery_pct": 25.6,
+   "heading_deg": 204.0,
+   "zone": "backyard",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 133,
+  "timestamp": "2026-11-25T20:20:00",
+  "description": "Frame 133: Perimeter fence intact, no activity",
+  "telemetry": {
+   "timestamp": "2026-11-25T20:20:00",
+   "lat": 18.521499,
+   "lon": 73.857501,
+   "altitude_m": 56,
+   "battery_pct": 24.4,
+   "heading_deg": 241.0,
+   "zone": "perimeter_fence",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 134,
+  "timestamp": "2026-11-25T20:30:00",
+  "description": "Frame 134: Main gate closed, no activity",
+  "telemetry": {
+   "timestamp": "2026-11-25T20:30:00",
+   "lat": 18.52041,
+   "lon": 73.85669,
+   "altitude_m": 42,
+   "battery_pct": 23.2,
+   "heading_deg": 278.0,
+   "zone": "main_gate",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 135,
+  "timestamp": "2026-11-25T20:40:00",
+  "description": "Frame 135: Driveway empty",
+  "telemetry": {
+   "timestamp": "2026-11-25T20:40:00",
+   "lat": 18.520598,
+   "lon": 73.856802,
+   "altitude_m": 45,
+   "battery_pct": 22.0,
+   "heading_deg": 315.0,
+   "zone": "driveway",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 136,
+  "timestamp": "2026-11-25T20:50:00",
+  "description": "Frame 136: Front door closed, porch clear",
+  "telemetry": {
+   "timestamp": "2026-11-25T20:50:00",
+   "lat": 18.52069,
+   "lon": 73.85691,
+   "altitude_m": 36,
+   "battery_pct": 20.8,
+   "heading_deg": 352.0,
+   "zone": "front_door",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 137,
+  "timestamp": "2026-11-25T21:00:00",
+  "description": "Frame 137: Garage door closed, no vehicles outside. Drone returning to dock (low battery)",
+  "telemetry": {
+   "timestamp": "2026-11-25T21:00:00",
+   "lat": 18.520804,
+   "lon": 73.856996,
+   "altitude_m": 47,
+   "battery_pct": 19.6,
+   "heading_deg": 29.0,
+   "zone": "garage",
+   "status": "returning",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 138,
+  "timestamp": "2026-11-25T21:40:00",
+  "description": "Frame 138: Parking lot quiet, no movement",
+  "telemetry": {
+   "timestamp": "2026-11-25T21:40:00",
+   "lat": 18.521009,
+   "lon": 73.856491,
+   "altitude_m": 60,
+   "battery_pct": 100.0,
+   "heading_deg": 66.0,
+   "zone": "parking_lot",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 139,
+  "timestamp": "2026-11-25T21:50:00",
+  "description": "Frame 139: Warehouse loading bay shut, no movement",
+  "telemetry": {
+   "timestamp": "2026-11-25T21:50:00",
+   "lat": 18.521294,
+   "lon": 73.856306,
+   "altitude_m": 71,
+   "battery_pct": 98.8,
+   "heading_deg": 103.0,
+   "zone": "warehouse",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 140,
+  "timestamp": "2026-11-25T22:00:00",
+  "description": "Frame 140: Backyard clear",
+  "telemetry": {
+   "timestamp": "2026-11-25T22:00:00",
+   "lat": 18.521193,
+   "lon": 73.857307,
+   "altitude_m": 52,
+   "battery_pct": 97.6,
+   "heading_deg": 140.0,
+   "zone": "backyard",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 141,
+  "timestamp": "2026-11-25T22:10:00",
+  "description": "Frame 141: Perimeter fence intact, no activity",
+  "telemetry": {
+   "timestamp": "2026-11-25T22:10:00",
+   "lat": 18.521508,
+   "lon": 73.857492,
+   "altitude_m": 55,
+   "battery_pct": 96.4,
+   "heading_deg": 177.0,
+   "zone": "perimeter_fence",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 142,
+  "timestamp": "2026-11-25T22:20:00",
+  "description": "Frame 142: Main gate closed, no activity",
+  "telemetry": {
+   "timestamp": "2026-11-25T22:20:00",
+   "lat": 18.520405,
+   "lon": 73.856695,
+   "altitude_m": 41,
+   "battery_pct": 95.2,
+   "heading_deg": 214.0,
+   "zone": "main_gate",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 143,
+  "timestamp": "2026-11-25T22:30:00",
+  "description": "Frame 143: Driveway empty",
+  "telemetry": {
+   "timestamp": "2026-11-25T22:30:00",
+   "lat": 18.520591,
+   "lon": 73.856809,
+   "altitude_m": 47,
+   "battery_pct": 94.0,
+   "heading_deg": 251.0,
+   "zone": "driveway",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 144,
+  "timestamp": "2026-11-25T22:40:00",
+  "description": "Frame 144: Black SUV with no visible plates idling at main gate, headlights off",
+  "telemetry": {
+   "timestamp": "2026-11-25T22:40:00",
+   "lat": 18.520398,
+   "lon": 73.856702,
+   "altitude_m": 40,
+   "battery_pct": 92.8,
+   "heading_deg": 288.0,
+   "zone": "main_gate",
+   "status": "investigating",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 145,
+  "timestamp": "2026-11-25T22:44:00",
+  "description": "Frame 145: Black SUV still idling at main gate",
+  "telemetry": {
+   "timestamp": "2026-11-25T22:44:00",
+   "lat": 18.52041,
+   "lon": 73.85669,
+   "altitude_m": 41,
+   "battery_pct": 92.3,
+   "heading_deg": 325.0,
+   "zone": "main_gate",
+   "status": "investigating",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 146,
+  "timestamp": "2026-11-25T22:47:00",
+  "description": "Frame 146: Black SUV leaving main gate",
+  "telemetry": {
+   "timestamp": "2026-11-25T22:47:00",
+   "lat": 18.5204,
+   "lon": 73.8567,
+   "altitude_m": 42,
+   "battery_pct": 92.0,
+   "heading_deg": 2.0,
+   "zone": "main_gate",
+   "status": "investigating",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 147,
+  "timestamp": "2026-11-25T22:50:00",
+  "description": "Frame 147: Front door closed, porch clear",
+  "telemetry": {
+   "timestamp": "2026-11-25T22:50:00",
+   "lat": 18.52069,
+   "lon": 73.85691,
+   "altitude_m": 35,
+   "battery_pct": 91.6,
+   "heading_deg": 39.0,
+   "zone": "front_door",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 148,
+  "timestamp": "2026-11-25T23:00:00",
+  "description": "Frame 148: Garage door closed, no vehicles outside",
+  "telemetry": {
+   "timestamp": "2026-11-25T23:00:00",
+   "lat": 18.520803,
+   "lon": 73.856997,
+   "altitude_m": 46,
+   "battery_pct": 90.4,
+   "heading_deg": 76.0,
+   "zone": "garage",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 149,
+  "timestamp": "2026-11-25T23:10:00",
+  "description": "Frame 149: Parking lot quiet, no movement",
+  "telemetry": {
+   "timestamp": "2026-11-25T23:10:00",
+   "lat": 18.521009,
+   "lon": 73.856491,
+   "altitude_m": 62,
+   "battery_pct": 89.2,
+   "heading_deg": 113.0,
+   "zone": "parking_lot",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 150,
+  "timestamp": "2026-11-25T23:20:00",
+  "description": "Frame 150: Warehouse loading bay shut, no movement",
+  "telemetry": {
+   "timestamp": "2026-11-25T23:20:00",
+   "lat": 18.521295,
+   "lon": 73.856305,
+   "altitude_m": 70,
+   "battery_pct": 88.0,
+   "heading_deg": 150.0,
+   "zone": "warehouse",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 151,
+  "timestamp": "2026-11-25T23:30:00",
+  "description": "Frame 151: Backyard clear",
+  "telemetry": {
+   "timestamp": "2026-11-25T23:30:00",
+   "lat": 18.521192,
+   "lon": 73.857308,
+   "altitude_m": 51,
+   "battery_pct": 86.8,
+   "heading_deg": 187.0,
+   "zone": "backyard",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 152,
+  "timestamp": "2026-11-25T23:40:00",
+  "description": "Frame 152: Perimeter fence intact, no activity",
+  "telemetry": {
+   "timestamp": "2026-11-25T23:40:00",
+   "lat": 18.521507,
+   "lon": 73.857493,
+   "altitude_m": 57,
+   "battery_pct": 85.6,
+   "heading_deg": 224.0,
+   "zone": "perimeter_fence",
+   "status": "patrol",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ },
+ {
+  "frame_id": 153,
+  "timestamp": "2026-11-25T23:50:00",
+  "description": "Frame 153: Deer grazing near perimeter fence",
+  "telemetry": {
+   "timestamp": "2026-11-25T23:50:00",
+   "lat": 18.521506,
+   "lon": 73.857494,
+   "altitude_m": 55,
+   "battery_pct": 84.4,
+   "heading_deg": 261.0,
+   "zone": "perimeter_fence",
+   "status": "investigating",
+   "drone_id": "dock-01"
+  },
+  "image_path": null,
+  "source": "simulated"
+ }
+]

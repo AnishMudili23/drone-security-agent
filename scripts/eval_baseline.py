@@ -1,0 +1,219 @@
+"""Evaluate the learned-normality baseline -> docs/EVAL_BASELINE.md.
+
+    python scripts/eval_baseline.py
+
+All data is simulated (the property has no real multi-day footage), which the report states plainly.
+1. False positives: unusual visits per day on held-out routine days (a different random seed from training).
+2. Scripted test day: which visits are flagged, against a hand-labelled list of anomalous vs routine visits.
+3. Rule-blind anomalies: anomalies injected into held-out routine days; detected by the baseline? by any rule?
+4. Sensitivity to history length (5 / 7 / 14 / 28 days).
+5. Lead time on the scripted day and computational cost.
+"""
+from __future__ import annotations
+
+import sys
+import time
+from datetime import timedelta
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT))
+
+from drone_agent.baseline import ActivityBaseline  # noqa: E402
+from drone_agent.config import PropertyConfig  # noqa: E402
+from drone_agent.index import FrameIndex  # noqa: E402
+from drone_agent.models import Frame  # noqa: E402
+from drone_agent.pipeline import SecurityPipeline  # noqa: E402
+from drone_agent.simulator import DAY, _telemetry, build_day_scenario, history_days  # noqa: E402
+
+TRAIN_SEED, HELDOUT_SEED, HELDOUT_DAYS = 11, 99, 14
+
+# Hand-labelled visits on the scripted day: (start HH:MM, label, anomalous?)
+SCRIPTED_VISITS = [
+    ("00:01", "Person in dark hoodie", True), ("02:30", "Person", True), ("06:45", "White Toyota Camry", False),
+    ("08:15", "White Delivery Van", False), ("08:15", "Courier", False), ("10:10", "Dog", False),
+    ("11:58", "Blue Ford F150", True), ("14:20", "Red Honda Civic", False), ("14:20", "2 people", False),
+    ("14:25", "2 people", False), ("18:30", "Blue Ford F150", True), ("19:05", "White Toyota Camry", False),
+    ("22:40", "Black SUV", True), ("23:50", "Deer", False),
+]
+
+# Injected anomalies: (HH:MM, zone, caption, label the parser gives it)
+INJECTED = [
+    ("03:10", "warehouse", "Person carrying boxes at warehouse loading bay", "Person"),
+    ("11:30", "backyard", "Silver Hyundai Creta parked in backyard", "Silver Hyundai Creta"),
+    ("13:00", "garage", "Person standing at garage door", "Person"),
+    ("15:45", "perimeter_fence", "Person walking along perimeter fence", "Person"),
+    ("10:20", "main_gate", "Grey Tata Nexon entering through main gate", "Grey Tata Nexon"),
+    ("21:30", "driveway", "Person walking on driveway", "Person"),
+]
+
+
+def run_day(cfg, baseline, frames):
+    p = SecurityPipeline(cfg, index=FrameIndex(), baseline=baseline)
+    res = p.run(frames)
+    return p, res
+
+
+def heldout(cfg, n=HELDOUT_DAYS):
+    # held-out routine days AFTER the scripted day, from a different seed
+    return history_days(cfg, n, seed=HELDOUT_SEED, end=DAY + timedelta(days=n + 1))
+
+
+def false_positives(cfg, baseline, days, details=None):
+    per_day = []
+    for frames in days:
+        p, _ = run_day(cfg, baseline, frames)
+        recs = p.anomaly_records()
+        per_day.append(len(recs))
+        if details is not None:
+            details += [(frames[0].timestamp.strftime("%a %d %b"), r) for r in recs]
+    return per_day
+
+
+def scripted(cfg, baseline):
+    p, res = run_day(cfg, baseline, build_day_scenario(cfg))
+    recs = p.anomaly_records()
+    flagged = {(r["ts"][11:16], r["label"]) for r in recs}
+    tp = sum(1 for t, l, a in SCRIPTED_VISITS if a and (t, l) in flagged)
+    fn = sum(1 for t, l, a in SCRIPTED_VISITS if a and (t, l) not in flagged)
+    fp = sum(1 for t, l, a in SCRIPTED_VISITS if not a and (t, l) in flagged)
+    extra = [r for r in recs if (r["ts"][11:16], r["label"]) not in {(t, l) for t, l, _ in SCRIPTED_VISITS}]
+    first_rule = {}
+    for r in res:
+        for a in r.alerts:
+            if a.entity_id and a.entity_id not in first_rule:
+                first_rule[a.entity_id] = a.timestamp
+    return p, res, recs, tp, fn, fp, extra, first_rule
+
+
+def injected(cfg, baseline, days):
+    rows = []
+    for i, (hhmm, zone, desc, label) in enumerate(INJECTED):
+        base = days[i % len(days)]
+        day = base[0].timestamp.date() if base else DAY
+        h, m = map(int, hhmm.split(":"))
+        from datetime import datetime
+        ts = datetime(day.year, day.month, day.day, h, m)
+        inj = Frame(9999, ts, f"Frame 9999: {desc}", _telemetry(cfg, ts, zone, 80.0, 1, "patrol"))
+        frames = sorted(base + [inj], key=lambda f: f.timestamp)
+        for n, f in enumerate(frames, start=1):
+            f.frame_id = n
+        p, res = run_day(cfg, baseline, frames)
+        hit = [r for r in p.anomaly_records() if r["ts"][11:16] == hhmm and r["label"] == label]
+        rule = [a.rule_id for r in res if r.frame.timestamp == ts for a in r.alerts]
+        rows.append((hhmm, zone, desc, bool(hit), rule, hit[0]["summary"] if hit else ""))
+    return rows
+
+
+def main():
+    cfg = PropertyConfig.load()
+    lines = ["# Learned normality: evaluation", "",
+             "Generated by `python scripts/eval_baseline.py`. All data is simulated (see the method in "
+             "`drone_agent/baseline.py`): the baseline learns from routine days produced by "
+             "`simulator.history_days` (seed {}), and is tested on days it never saw.".format(TRAIN_SEED), ""]
+
+    t0 = time.perf_counter()
+    train = history_days(cfg, 14, seed=TRAIN_SEED)
+    baseline = ActivityBaseline.learn(cfg, train)
+    learn_s = time.perf_counter() - t0
+    days = heldout(cfg)
+
+    # 1. false positives
+    fp_details: list = []
+    fp_days = false_positives(cfg, baseline, days, fp_details)
+    n_frames = sum(len(d) for d in days)
+    lines += ["## 1. False positives on held-out routine days", "",
+              f"{HELDOUT_DAYS} routine days from a different seed ({HELDOUT_SEED}), {n_frames} event frames. "
+              "Every flag here is a false positive, because these days contain only routine activity.", "",
+              "| Days | Unusual visits flagged | Per day | Days with any flag |", "|---|---|---|---|",
+              f"| {len(fp_days)} | {sum(fp_days)} | {sum(fp_days) / len(fp_days):.2f} | "
+              f"{sum(1 for x in fp_days if x)} of {len(fp_days)} |", ""]
+    if fp_details:
+        lines += ["Every false positive:", ""] + [
+            f"- {day} {r['ts'][11:16]} {r['label']}: {r['summary']}" for day, r in fp_details] + [
+            "", "Why: these are all the occasional passer-by on the driveway (about 40% of days, at a random time "
+            "08:00-18:00). In the 14 training days it happened only once in the morning, so a routine but rare "
+            "event with random timing still looks unusual. More history or a per-zone threshold would fix this; "
+            "it is left visible instead of tuned away.", ""]
+
+    # 2. scripted day
+    p, res, recs, tp, fn, fp, extra, first_rule = scripted(cfg, baseline)
+    n_anom = sum(1 for *_, a in SCRIPTED_VISITS if a)
+    n_norm = len(SCRIPTED_VISITS) - n_anom
+    lines += ["## 2. Scripted test day", "",
+              f"Hand-labelled visits: {n_anom} anomalous, {n_norm} routine.", "",
+              "| Anomalous visits flagged (recall) | Routine visits flagged (false positives) | Unlabelled flags |",
+              "|---|---|---|",
+              f"| {tp} of {n_anom} | {fp} of {n_norm} | {len(extra)} |", "",
+              "| Visit | Flagged | Rule alerts for that entity | Summary |", "|---|---|---|---|"]
+    for r in recs:
+        lines.append(f"| {r['ts'][11:16]}-{r['last_seen'][11:16]} {r['label']} | yes | "
+                     f"{', '.join(r['alert_ids']) or '**none: baseline only**'} | {r['summary']} |")
+    lines.append("")
+    alerts_with = sum(len(r.alerts) for r in res)
+    plain = SecurityPipeline(cfg, index=FrameIndex()).run(build_day_scenario(cfg))
+    alerts_without = sum(len(r.alerts) for r in plain)
+    lines += [f"Rule alerts with the baseline: {alerts_with}; without: {alerts_without} "
+              "(the baseline never creates or removes alerts).", ""]
+
+    # 5a. lead time
+    leads = []
+    for r in recs:
+        if not r["caught_by_rules"] and r["entity_id"] in first_rule:
+            from datetime import datetime
+            lead = first_rule[r["entity_id"]] - datetime.fromisoformat(r["ts"])
+            leads.append((r["label"], r["ts"][11:16], first_rule[r["entity_id"]].strftime("%H:%M"), lead))
+    if leads:
+        lines += ["**Earlier warning.** " + "; ".join(
+            f"{l}: unusual at {t}, first rule alert at {fr} ({int(d.total_seconds() // 3600)} h "
+            f"{int(d.total_seconds() % 3600 // 60)} min earlier)" for l, t, fr, d in leads) + ".", ""]
+
+    # 3. injected
+    inj = injected(cfg, baseline, days)
+    lines += ["## 3. Injected anomalies (rule-blind cases)", "",
+              "One anomaly inserted into each of the first held-out routine days.", "",
+              "| Injected | Baseline flags it | Rule alerts on that frame | Baseline summary |", "|---|---|---|---|"]
+    for hhmm, zone, desc, hit, rule, summ in inj:
+        lines.append(f"| {hhmm} {desc} | {'yes' if hit else '**no**'} | {', '.join(rule) or 'none'} | {summ} |")
+    detected = sum(1 for r in inj if r[3])
+    blind = [r for r in inj if not r[4]]
+    lines += ["", f"Detected {detected} of {len(inj)}; {sum(1 for r in blind if r[3])} of {len(blind)} that no rule "
+              "alerts on.", ""]
+
+    # 4. history length
+    lines += ["## 4. Sensitivity to history length", "",
+              "| History days | False-positive visits per held-out day | Scripted-day recall | Scripted-day routine flagged |",
+              "|---|---|---|---|"]
+    for n in (5, 7, 14, 28):
+        b = ActivityBaseline.learn(cfg, history_days(cfg, n, seed=TRAIN_SEED))
+        fpd = false_positives(cfg, b, days)
+        _, _, _, tp_n, _, fp_n, _, _ = scripted(cfg, b)
+        lines.append(f"| {n} | {sum(fpd) / len(fpd):.2f} | {tp_n} of {n_anom} | {fp_n} of {n_norm} |")
+    lines.append("")
+
+    # 5b. cost
+    t0 = time.perf_counter()
+    plain2 = SecurityPipeline(cfg, index=FrameIndex()); plain2.run(build_day_scenario(cfg))
+    t_plain = time.perf_counter() - t0
+    t0 = time.perf_counter()
+    withb = SecurityPipeline(cfg, index=FrameIndex(), baseline=baseline); withb.run(build_day_scenario(cfg))
+    t_with = time.perf_counter() - t0
+    lines += ["## 5. Cost", "",
+              f"- Learning 14 days ({sum(len(d) for d in train)} event frames): {learn_s * 1000:.0f} ms.",
+              f"- Scripted day (153 frames): {t_plain * 1000:.0f} ms without the baseline, {t_with * 1000:.0f} ms "
+              "with it (single run on the dev laptop; timings vary with load).", "",
+              "## Limits", "",
+              "- Simulated history. Real deployments would learn from the drone's own past patrols, and need "
+              "weeks of data before the model is trustworthy (it abstains below 5 days).",
+              "- Counts by zone, hour and object kind only: no appearance, speed or direction.",
+              "- One threshold for all zones. A busy gate and a quiet fence may need different ones.",
+              "- Context, not alerts, by design: it never pages anyone on its own.", ""]
+
+    out = ROOT / "docs" / "EVAL_BASELINE.md"
+    out.write_text("\n".join(lines), encoding="utf-8")
+    print("\n".join(lines))
+    print(f"\nwrote {out}")
+
+
+if __name__ == "__main__":
+    main()

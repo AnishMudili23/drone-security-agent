@@ -1,0 +1,18 @@
+# docker compose up --build   ->  API on http://localhost:8000/docs
+# Uses the Ollama already running on the host (GPU). To run Ollama in Docker instead, add an
+# `ollama/ollama` service and set OLLAMA_URL=http://ollama:11434.
+services:
+  api:
+    build: .
+    ports: ["8000:8000"]
+    environment:
+      OLLAMA_URL: http://host.docker.internal:11434
+      LLM_MODEL: qwen2.5:7b-instruct
+      VLM_MODEL: qwen2.5vl:3b
+    extra_hosts: ["host.docker.internal:host-gateway"]
+    restart: unless-stopped
+    # incidents awaiting human approval survive container restarts
+    volumes: ["incidents:/app/runtime/incidents"]
+
+volumes:
+  incidents:

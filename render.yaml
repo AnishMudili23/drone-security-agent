@@ -1,0 +1,9 @@
+# Render blueprint for the hosted demo (free tier). Render -> New -> Blueprint -> this repo.
+services:
+  - type: web
+    name: drone-security-agent
+    runtime: docker
+    dockerfilePath: ./Dockerfile.demo
+    plan: free
+    healthCheckPath: /ready
+    autoDeploy: false

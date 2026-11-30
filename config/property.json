@@ -1,0 +1,28 @@
+{
+  "property_name": "Maple Ridge Residence & Warehouse",
+  "timezone": "Asia/Kolkata",
+  "center": {"lat": 18.5204, "lon": 73.8567},
+  "geofence_radius_m": 400,
+  "max_altitude_m": 120,
+  "battery_low_pct": 20,
+  "night_hours": {"start": "22:00", "end": "05:00"},
+  "loiter_minutes": 3,
+  "vehicle_visit_gap_minutes": 45,
+  "alert_cooldown_minutes": 10,
+  "zones": {
+    "main_gate":       {"display": "main gate",       "restricted": "never",  "aliases": ["main gate", "front gate", "gate", "keypad", "entrance"], "offset": [0.0, 0.0],      "adjacent": ["driveway", "front_door"]},
+    "driveway":        {"display": "driveway",        "restricted": "never",  "aliases": ["driveway"],                                              "offset": [0.0002, 0.0001], "adjacent": ["main_gate", "garage", "front_door"]},
+    "front_door":      {"display": "front door",      "restricted": "never",  "aliases": ["front door", "porch", "doorstep"],                       "offset": [0.0003, 0.0002], "adjacent": ["driveway", "main_gate"]},
+    "garage":          {"display": "garage",          "restricted": "night",  "aliases": ["garage"],                                                "offset": [0.0004, 0.0003], "adjacent": ["driveway", "backyard"]},
+    "parking_lot":     {"display": "parking lot",     "restricted": "never",  "aliases": ["parking lot", "parking", "car park", "carpark"],         "offset": [0.0006, -0.0002],"adjacent": ["warehouse", "main_gate"], "night_parking": true},
+    "warehouse":       {"display": "warehouse",       "restricted": "always", "aliases": ["warehouse", "loading bay", "storage unit"],               "offset": [0.0009, -0.0004],"adjacent": ["parking_lot", "perimeter_fence"]},
+    "backyard":        {"display": "backyard",        "restricted": "night",  "aliases": ["backyard", "back yard", "shed", "lawn", "pool"],          "offset": [0.0008, 0.0006], "adjacent": ["garage", "perimeter_fence"]},
+    "perimeter_fence": {"display": "perimeter fence", "restricted": "night",  "aliases": ["perimeter fence", "fence", "perimeter", "boundary wall"],  "offset": [0.0011, 0.0008], "adjacent": ["backyard", "warehouse"]},
+    "dock":            {"display": "drone dock",      "restricted": "never",  "aliases": ["dock", "docking station"],                               "offset": [0.0001, -0.0001],"adjacent": []}
+  },
+  "patrol_route": ["main_gate", "driveway", "front_door", "garage", "parking_lot", "warehouse", "backyard", "perimeter_fence"],
+  "known_vehicles": [
+    {"label": "white toyota camry", "owner": "Resident (Mr. Rao)"},
+    {"label": "grey honda activa", "owner": "Housekeeper"}
+  ]
+}

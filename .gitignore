@@ -1,0 +1,22 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+.env
+runtime/
+*.db
+*.mp4
+!data/samples/videos/*.mp4
+*.mov
+*.avi
+!data/samples/*.jpg
+
+# local AI-tool caches (not project files)
+.opencode/
+
+# local design references cloned from third-party sites (never submitted)
+reference/
+
+# personal notes
+docs/INTERVIEW_PREP.md

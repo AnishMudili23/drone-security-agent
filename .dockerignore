@@ -1,0 +1,12 @@
+.git
+.venv
+venv
+runtime
+__pycache__
+*.pyc
+.pytest_cache
+*.pdf
+.env
+.opencode
+frontend/node_modules
+frontend/dist

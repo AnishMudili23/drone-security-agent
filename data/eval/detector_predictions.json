@@ -1,0 +1,2091 @@
+{
+ "data/eval/frames/person_walking_night_01.jpg": {
+  "objects": [
+   {
+    "cls": "person",
+    "raw": "person",
+    "conf": 0.796,
+    "box": [
+     586,
+     95,
+     639,
+     356
+    ]
+   }
+  ],
+  "counts": {
+   "person": 1
+  },
+  "latency_s": 2.621
+ },
+ "data/eval/frames/person_walking_night_02.jpg": {
+  "objects": [
+   {
+    "cls": "person",
+    "raw": "person",
+    "conf": 0.91,
+    "box": [
+     417,
+     65,
+     584,
+     356
+    ]
+   }
+  ],
+  "counts": {
+   "person": 1
+  },
+  "latency_s": 0.088
+ },
+ "data/eval/frames/person_walking_night_03.jpg": {
+  "objects": [
+   {
+    "cls": "person",
+    "raw": "person",
+    "conf": 0.913,
+    "box": [
+     361,
+     100,
+     488,
+     357
+    ]
+   }
+  ],
+  "counts": {
+   "person": 1
+  },
+  "latency_s": 0.084
+ },
+ "data/eval/frames/person_walking_night_04.jpg": {
+  "objects": [
+   {
+    "cls": "person",
+    "raw": "person",
+    "conf": 0.918,
+    "box": [
+     336,
+     121,
+     437,
+     357
+    ]
+   }
+  ],
+  "counts": {
+   "person": 1
+  },
+  "latency_s": 0.08
+ },
+ "data/eval/frames/person_walking_night_05.jpg": {
+  "objects": [
+   {
+    "cls": "person",
+    "raw": "person",
+    "conf": 0.889,
+    "box": [
+     325,
+     145,
+     407,
+     344
+    ]
+   }
+  ],
+  "counts": {
+   "person": 1
+  },
+  "latency_s": 0.07
+ },
+ "data/eval/frames/person_walking_night_06.jpg": {
+  "objects": [
+   {
+    "cls": "person",
+    "raw": "person",
+    "conf": 0.893,
+    "box": [
+     338,
+     152,
+     405,
+     323
+    ]
+   }
+  ],
+  "counts": {
+   "person": 1
+  },
+  "latency_s": 0.08
+ },
+ "data/eval/frames/person_walking_night_07.jpg": {
+  "objects": [
+   {
+    "cls": "person",
+    "raw": "person",
+    "conf": 0.924,
+    "box": [
+     343,
+     161,
+     403,
+     310
+    ]
+   }
+  ],
+  "counts": {
+   "person": 1
+  },
+  "latency_s": 0.064
+ },
+ "data/eval/frames/person_walking_night_08.jpg": {
+  "objects": [
+   {
+    "cls": "person",
+    "raw": "person",
+    "conf": 0.898,
+    "box": [
+     348,
+     168,
+     401,
+     300
+    ]
+   }
+  ],
+  "counts": {
+   "person": 1
+  },
+  "latency_s": 0.064
+ },
+ "data/eval/frames/truck_parking_lot_01.jpg": {
+  "objects": [
+   {
+    "cls": "vehicle",
+    "raw": "car",
+    "conf": 0.481,
+    "box": [
+     85,
+     183,
+     130,
+     217
+    ]
+   },
+   {
+    "cls": "vehicle",
+    "raw": "car",
+    "conf": 0.46,
+    "box": [
+     309,
+     223,
+     340,
+     247
+    ]
+   },
+   {
+    "cls": "vehicle",
+    "raw": "car",
+    "conf": 0.455,
+    "box": [
+     540,
+     218,
+     583,
+     246
+    ]
+   },
+   {
+    "cls": "vehicle",
+    "raw": "bus",
+    "conf": 0.426,
+    "box": [
+     343,
+     175,
+     361,
+     225
+    ]
+   },
+   {
+    "cls": "vehicle",
+    "raw": "car",
+    "conf": 0.414,
+    "box": [
+     558,
+     255,
+     611,
+     287
+    ]
+   },
+   {
+    "cls": "vehicle",
+    "raw": "bus",
+    "conf": 0.381,
+    "box": [
+     163,
+     274,
+     228,
+     360
+    ]
+   }
+  ],
+  "counts": {
+   "vehicle": 6
+  },
+  "latency_s": 0.261
+ },
+ "data/eval/frames/truck_parking_lot_02.jpg": {
+  "objects": [
+   {
+    "cls": "vehicle",
+    "raw": "bus",
+    "conf": 0.599,
+    "box": [
+     117,
+     264,
+     175,
+     326
+    ]
+   },
+   {
+    "cls": "vehicle",
+    "raw": "truck",
+    "conf": 0.546,
+    "box": [
+     393,
+     154,
+     426,
+     216
+    ]
+   },
+   {
+    "cls": "vehicle",
+    "raw": "car",
+    "conf": 0.501,
+    "box": [
+     297,
+     212,
+     325,
+     236
+    ]
+   },
+   {
+    "cls": "vehicle",
+    "raw": "car",
+    "conf": 0.498,
+    "box": [
+     557,
+     244,
+     613,
+     277
+    ]
+   },
+   {
+    "cls": "vehicle",
+    "raw": "bus",
+    "conf": 0.493,
+    "box": [
+     153,
+     259,
+     228,
+     360
+    ]
+   },
+   {
+    "cls": "vehicle",
+    "raw": "truck",
+    "conf": 0.455,
+    "box": [
+     376,
+     153,
+     404,
+     215
+    ]
+   },
+   {
+    "cls": "vehicle",
+    "raw": "bus",
+    "conf": 0.453,
+    "box": [
+     305,
+     151,
+     324,
+     212
+    ]
+   },
+   {
+    "cls": "vehicle",
+    "raw": "truck",
+    "conf": 0.437,
+    "box": [
+     410,
+     154,
+     448,
+     216
+    ]
+   },
+   {
+    "cls": "vehicle",
+    "raw": "truck",
+    "conf": 0.419,
+    "box": [
+     83,
+     148,
+     160,
+     209
+    ]
+   },
+   {
+    "cls": "vehicle",
+    "raw": "truck",
+    "conf": 0.405,
+    "box": [
+     0,
+     144,
+     63,
+     202
+    ]
+   },
+   {
+    "cls": "vehicle",
+    "raw": "car",
+    "conf": 0.368,
+    "box": [
+     472,
+     195,
+     495,
+     219
+    ]
+   },
+   {
+    "cls": "vehicle",
+    "raw": "truck",
+    "conf": 0.362,
+    "box": [
+     360,
+     153,
+     382,
+     215
+    ]
+   }
+  ],
+  "counts": {
+   "vehicle": 12
+  },
+  "latency_s": 0.534
+ },
+ "data/eval/frames/truck_parking_lot_03.jpg": {
+  "objects": [
+   {
+    "cls": "vehicle",
+    "raw": "bus",
+    "conf": 0.642,
+    "box": [
+     148,
+     244,
+     231,
+     360
+    ]
+   },
+   {
+    "cls": "vehicle",
+    "raw": "car",
+    "conf": 0.606,
+    "box": [
+     276,
+     201,
+     308,
+     226
+    ]
+   },
+   {
+    "cls": "vehicle",
+    "raw": "car",
+    "conf": 0.438,
+    "box": [
+     560,
+     235,
+     613,
+     267
+    ]
+   },
+   {
+    "cls": "vehicle",
+    "raw": "bus",
+    "conf": 0.421,
+    "box": [
+     303,
+     144,
+     324,
+     203
+    ]
+   },
+   {
+    "cls": "vehicle",
+    "raw": "car",
+    "conf": 0.357,
+    "box": [
+     578,
+     248,
+     639,
+     286
+    ]
+   }
+  ],
+  "counts": {
+   "vehicle": 5
+  },
+  "latency_s": 0.262
+ },
+ "data/eval/frames/truck_parking_lot_04.jpg": {
+  "objects": [
+   {
+    "cls": "vehicle",
+    "raw": "truck",
+    "conf": 0.541,
+    "box": [
+     80,
+     135,
+     159,
+     194
+    ]
+   },
+   {
+    "cls": "vehicle",
+    "raw": "bus",
+    "conf": 0.519,
+    "box": [
+     147,
+     237,
+     226,
+     359
+    ]
+   },
+   {
+    "cls": "vehicle",
+    "raw": "car",
+    "conf": 0.437,
+    "box": [
+     561,
+     225,
+     615,
+     257
+    ]
+   },
+   {
+    "cls": "vehicle",
+    "raw": "car",
+    "conf": 0.436,
+    "box": [
+     579,
+     239,
+     639,
+     276
+    ]
+   },
+   {
+    "cls": "vehicle",
+    "raw": "bus",
+    "conf": 0.431,
+    "box": [
+     303,
+     139,
+     323,
+     196
+    ]
+   },
+   {
+    "cls": "vehicle",
+    "raw": "car",
+    "conf": 0.402,
+    "box": [
+     0,
+     15,
+     33,
+     32
+    ]
+   },
+   {
+    "cls": "vehicle",
+    "raw": "car",
+    "conf": 0.391,
+    "box": [
+     540,
+     192,
+     586,
+     219
+    ]
+   },
+   {
+    "cls": "vehicle",
+    "raw": "truck",
+    "conf": 0.374,
+    "box": [
+     393,
+     141,
+     426,
+     199
+    ]
+   },
+   {
+    "cls": "vehicle",
+    "raw": "truck",
+    "conf": 0.369,
+    "box": [
+     376,
+     140,
+     403,
+     199
+    ]
+   },
+   {
+    "cls": "vehicle",
+    "raw": "car",
+    "conf": 0.366,
+    "box": [
+     472,
+     178,
+     496,
+     205
+    ]
+   },
+   {
+    "cls": "vehicle",
+    "raw": "car",
+    "conf": 0.364,
+    "box": [
+     542,
+     215,
+     591,
+     242
+    ]
+   },
+   {
+    "cls": "vehicle",
+    "raw": "car",
+    "conf": 0.36,
+    "box": [
+     260,
+     193,
+     293,
+     218
+    ]
+   },
+   {
+    "cls": "vehicle",
+    "raw": "car",
+    "conf": 0.351,
+    "box": [
+     156,
+     164,
+     181,
+     195
+    ]
+   }
+  ],
+  "counts": {
+   "vehicle": 13
+  },
+  "latency_s": 0.545
+ },
+ "data/eval/frames/truck_parking_lot_05.jpg": {
+  "objects": [
+   {
+    "cls": "vehicle",
+    "raw": "bus",
+    "conf": 0.597,
+    "box": [
+     145,
+     230,
+     224,
+     352
+    ]
+   },
+   {
+    "cls": "vehicle",
+    "raw": "car",
+    "conf": 0.584,
+    "box": [
+     563,
+     214,
+     617,
+     248
+    ]
+   },
+   {
+    "cls": "vehicle",
+    "raw": "truck",
+    "conf": 0.509,
+    "box": [
+     111,
+     234,
+     169,
+     297
+    ]
+   },
+   {
+    "cls": "vehicle",
+    "raw": "truck",
+    "conf": 0.449,
+    "box": [
+     581,
+     230,
+     639,
+     265
+    ]
+   },
+   {
+    "cls": "vehicle",
+    "raw": "truck",
+    "conf": 0.442,
+    "box": [
+     78,
+     154,
+     124,
+     187
+    ]
+   },
+   {
+    "cls": "vehicle",
+    "raw": "bus",
+    "conf": 0.408,
+    "box": [
+     342,
+     149,
+     361,
+     195
+    ]
+   },
+   {
+    "cls": "vehicle",
+    "raw": "bus",
+    "conf": 0.381,
+    "box": [
+     302,
+     133,
+     322,
+     190
+    ]
+   },
+   {
+    "cls": "vehicle",
+    "raw": "truck",
+    "conf": 0.373,
+    "box": [
+     410,
+     136,
+     447,
+     194
+    ]
+   },
+   {
+    "cls": "vehicle",
+    "raw": "car",
+    "conf": 0.365,
+    "box": [
+     582,
+     230,
+     639,
+     266
+    ]
+   }
+  ],
+  "counts": {
+   "vehicle": 9
+  },
+  "latency_s": 0.384
+ },
+ "data/eval/frames/truck_parking_lot_06.jpg": {
+  "objects": [
+   {
+    "cls": "vehicle",
+    "raw": "bus",
+    "conf": 0.705,
+    "box": [
+     145,
+     225,
+     225,
+     346
+    ]
+   },
+   {
+    "cls": "vehicle",
+    "raw": "car",
+    "conf": 0.607,
+    "box": [
+     227,
+     177,
+     260,
+     203
+    ]
+   },
+   {
+    "cls": "vehicle",
+    "raw": "car",
+    "conf": 0.453,
+    "box": [
+     583,
+     225,
+     639,
+     261
+    ]
+   },
+   {
+    "cls": "vehicle",
+    "raw": "car",
+    "conf": 0.421,
+    "box": [
+     562,
+     211,
+     618,
+     243
+    ]
+   },
+   {
+    "cls": "vehicle",
+    "raw": "truck",
+    "conf": 0.411,
+    "box": [
+     77,
+     126,
+     157,
+     182
+    ]
+   },
+   {
+    "cls": "vehicle",
+    "raw": "bus",
+    "conf": 0.389,
+    "box": [
+     302,
+     129,
+     323,
+     185
+    ]
+   },
+   {
+    "cls": "vehicle",
+    "raw": "truck",
+    "conf": 0.364,
+    "box": [
+     109,
+     227,
+     169,
+     290
+    ]
+   },
+   {
+    "cls": "vehicle",
+    "raw": "truck",
+    "conf": 0.354,
+    "box": [
+     582,
+     224,
+     639,
+     261
+    ]
+   }
+  ],
+  "counts": {
+   "vehicle": 8
+  },
+  "latency_s": 0.34
+ },
+ "data/eval/frames/truck_parking_lot_07.jpg": {
+  "objects": [
+   {
+    "cls": "vehicle",
+    "raw": "bus",
+    "conf": 0.878,
+    "box": [
+     140,
+     220,
+     227,
+     345
+    ]
+   },
+   {
+    "cls": "vehicle",
+    "raw": "car",
+    "conf": 0.621,
+    "box": [
+     207,
+     177,
+     238,
+     202
+    ]
+   },
+   {
+    "cls": "vehicle",
+    "raw": "car",
+    "conf": 0.579,
+    "box": [
+     561,
+     211,
+     616,
+     243
+    ]
+   },
+   {
+    "cls": "vehicle",
+    "raw": "bus",
+    "conf": 0.473,
+    "box": [
+     76,
+     126,
+     156,
+     183
+    ]
+   },
+   {
+    "cls": "vehicle",
+    "raw": "car",
+    "conf": 0.46,
+    "box": [
+     544,
+     202,
+     596,
+     230
+    ]
+   },
+   {
+    "cls": "vehicle",
+    "raw": "car",
+    "conf": 0.394,
+    "box": [
+     581,
+     224,
+     639,
+     260
+    ]
+   },
+   {
+    "cls": "vehicle",
+    "raw": "bus",
+    "conf": 0.391,
+    "box": [
+     342,
+     146,
+     360,
+     190
+    ]
+   },
+   {
+    "cls": "vehicle",
+    "raw": "bus",
+    "conf": 0.352,
+    "box": [
+     107,
+     227,
+     166,
+     289
+    ]
+   }
+  ],
+  "counts": {
+   "vehicle": 8
+  },
+  "latency_s": 0.34
+ },
+ "data/eval/frames/truck_parking_lot_08.jpg": {
+  "objects": [
+   {
+    "cls": "vehicle",
+    "raw": "bus",
+    "conf": 0.7,
+    "box": [
+     136,
+     222,
+     223,
+     343
+    ]
+   },
+   {
+    "cls": "vehicle",
+    "raw": "car",
+    "conf": 0.558,
+    "box": [
+     186,
+     176,
+     219,
+     201
+    ]
+   },
+   {
+    "cls": "vehicle",
+    "raw": "car",
+    "conf": 0.54,
+    "box": [
+     557,
+     211,
+     611,
+     243
+    ]
+   },
+   {
+    "cls": "vehicle",
+    "raw": "truck",
+    "conf": 0.478,
+    "box": [
+     103,
+     226,
+     164,
+     289
+    ]
+   },
+   {
+    "cls": "vehicle",
+    "raw": "car",
+    "conf": 0.446,
+    "box": [
+     540,
+     200,
+     590,
+     229
+    ]
+   },
+   {
+    "cls": "vehicle",
+    "raw": "truck",
+    "conf": 0.392,
+    "box": [
+     249,
+     237,
+     274,
+     272
+    ]
+   }
+  ],
+  "counts": {
+   "vehicle": 6
+  },
+  "latency_s": 0.241
+ },
+ "data/eval/frames/carpark_busy_aerial_01.jpg": {
+  "objects": [],
+  "counts": {},
+  "latency_s": 0.042
+ },
+ "data/eval/frames/carpark_busy_aerial_02.jpg": {
+  "objects": [],
+  "counts": {},
+  "latency_s": 0.04
+ },
+ "data/eval/frames/carpark_busy_aerial_03.jpg": {
+  "objects": [],
+  "counts": {},
+  "latency_s": 0.041
+ },
+ "data/eval/frames/carpark_busy_aerial_04.jpg": {
+  "objects": [],
+  "counts": {},
+  "latency_s": 0.041
+ },
+ "data/eval/frames/carpark_busy_aerial_05.jpg": {
+  "objects": [],
+  "counts": {},
+  "latency_s": 0.041
+ },
+ "data/eval/frames/carpark_busy_aerial_06.jpg": {
+  "objects": [
+   {
+    "cls": "vehicle",
+    "raw": "car",
+    "conf": 0.481,
+    "box": [
+     295,
+     9,
+     315,
+     21
+    ]
+   }
+  ],
+  "counts": {
+   "vehicle": 1
+  },
+  "latency_s": 0.066
+ },
+ "data/eval/frames/carpark_busy_aerial_07.jpg": {
+  "objects": [],
+  "counts": {},
+  "latency_s": 0.039
+ },
+ "data/eval/frames/carpark_busy_aerial_08.jpg": {
+  "objects": [],
+  "counts": {},
+  "latency_s": 0.039
+ },
+ "data/eval/frames/carpark_night_aerial_01.jpg": {
+  "objects": [],
+  "counts": {},
+  "latency_s": 0.041
+ },
+ "data/eval/frames/carpark_night_aerial_02.jpg": {
+  "objects": [],
+  "counts": {},
+  "latency_s": 0.04
+ },
+ "data/eval/frames/carpark_night_aerial_03.jpg": {
+  "objects": [],
+  "counts": {},
+  "latency_s": 0.064
+ },
+ "data/eval/frames/carpark_night_aerial_04.jpg": {
+  "objects": [],
+  "counts": {},
+  "latency_s": 0.04
+ },
+ "data/eval/frames/carpark_night_aerial_05.jpg": {
+  "objects": [],
+  "counts": {},
+  "latency_s": 0.039
+ },
+ "data/eval/frames/carpark_night_aerial_06.jpg": {
+  "objects": [],
+  "counts": {},
+  "latency_s": 0.04
+ },
+ "data/eval/frames/carpark_night_aerial_07.jpg": {
+  "objects": [],
+  "counts": {},
+  "latency_s": 0.041
+ },
+ "data/eval/frames/carpark_night_aerial_08.jpg": {
+  "objects": [],
+  "counts": {},
+  "latency_s": 0.039
+ },
+ "data/eval/frames/people_parking_day_01.jpg": {
+  "objects": [
+   {
+    "cls": "person",
+    "raw": "person",
+    "conf": 0.899,
+    "box": [
+     252,
+     92,
+     414,
+     357
+    ]
+   },
+   {
+    "cls": "vehicle",
+    "raw": "car",
+    "conf": 0.892,
+    "box": [
+     0,
+     103,
+     265,
+     356
+    ]
+   },
+   {
+    "cls": "vehicle",
+    "raw": "car",
+    "conf": 0.796,
+    "box": [
+     536,
+     228,
+     639,
+     358
+    ]
+   },
+   {
+    "cls": "person",
+    "raw": "person",
+    "conf": 0.789,
+    "box": [
+     369,
+     164,
+     423,
+     358
+    ]
+   },
+   {
+    "cls": "vehicle",
+    "raw": "motorcycle",
+    "conf": 0.732,
+    "box": [
+     426,
+     169,
+     497,
+     208
+    ]
+   },
+   {
+    "cls": "person",
+    "raw": "person",
+    "conf": 0.649,
+    "box": [
+     576,
+     161,
+     639,
+     244
+    ]
+   },
+   {
+    "cls": "person",
+    "raw": "person",
+    "conf": 0.565,
+    "box": [
+     456,
+     156,
+     477,
+     203
+    ]
+   },
+   {
+    "cls": "vehicle",
+    "raw": "car",
+    "conf": 0.522,
+    "box": [
+     522,
+     164,
+     639,
+     235
+    ]
+   },
+   {
+    "cls": "vehicle",
+    "raw": "car",
+    "conf": 0.477,
+    "box": [
+     521,
+     178,
+     594,
+     232
+    ]
+   }
+  ],
+  "counts": {
+   "person": 4,
+   "vehicle": 5
+  },
+  "latency_s": 7.687
+ },
+ "data/eval/frames/people_parking_day_02.jpg": {
+  "objects": [
+   {
+    "cls": "person",
+    "raw": "person",
+    "conf": 0.941,
+    "box": [
+     293,
+     92,
+     498,
+     356
+    ]
+   },
+   {
+    "cls": "vehicle",
+    "raw": "car",
+    "conf": 0.909,
+    "box": [
+     0,
+     94,
+     250,
+     356
+    ]
+   },
+   {
+    "cls": "vehicle",
+    "raw": "car",
+    "conf": 0.807,
+    "box": [
+     498,
+     211,
+     639,
+     358
+    ]
+   },
+   {
+    "cls": "person",
+    "raw": "person",
+    "conf": 0.601,
+    "box": [
+     541,
+     152,
+     601,
+     229
+    ]
+   },
+   {
+    "cls": "vehicle",
+    "raw": "car",
+    "conf": 0.487,
+    "box": [
+     490,
+     150,
+     640,
+     223
+    ]
+   }
+  ],
+  "counts": {
+   "person": 2,
+   "vehicle": 3
+  },
+  "latency_s": 0.443
+ },
+ "data/eval/frames/people_parking_day_03.jpg": {
+  "objects": [
+   {
+    "cls": "person",
+    "raw": "person",
+    "conf": 0.935,
+    "box": [
+     285,
+     94,
+     433,
+     356
+    ]
+   },
+   {
+    "cls": "vehicle",
+    "raw": "car",
+    "conf": 0.866,
+    "box": [
+     457,
+     195,
+     639,
+     356
+    ]
+   },
+   {
+    "cls": "vehicle",
+    "raw": "car",
+    "conf": 0.866,
+    "box": [
+     0,
+     77,
+     214,
+     356
+    ]
+   },
+   {
+    "cls": "person",
+    "raw": "person",
+    "conf": 0.691,
+    "box": [
+     500,
+     140,
+     549,
+     216
+    ]
+   },
+   {
+    "cls": "vehicle",
+    "raw": "car",
+    "conf": 0.603,
+    "box": [
+     448,
+     140,
+     639,
+     212
+    ]
+   },
+   {
+    "cls": "person",
+    "raw": "person",
+    "conf": 0.527,
+    "box": [
+     389,
+     136,
+     409,
+     164
+    ]
+   },
+   {
+    "cls": "vehicle",
+    "raw": "car",
+    "conf": 0.399,
+    "box": [
+     448,
+     157,
+     553,
+     211
+    ]
+   }
+  ],
+  "counts": {
+   "person": 3,
+   "vehicle": 4
+  },
+  "latency_s": 0.635
+ },
+ "data/eval/frames/people_parking_day_04.jpg": {
+  "objects": [
+   {
+    "cls": "vehicle",
+    "raw": "car",
+    "conf": 0.929,
+    "box": [
+     426,
+     178,
+     639,
+     357
+    ]
+   },
+   {
+    "cls": "vehicle",
+    "raw": "car",
+    "conf": 0.913,
+    "box": [
+     0,
+     70,
+     185,
+     356
+    ]
+   },
+   {
+    "cls": "person",
+    "raw": "person",
+    "conf": 0.906,
+    "box": [
+     307,
+     96,
+     417,
+     357
+    ]
+   },
+   {
+    "cls": "person",
+    "raw": "person",
+    "conf": 0.838,
+    "box": [
+     259,
+     126,
+     327,
+     357
+    ]
+   },
+   {
+    "cls": "vehicle",
+    "raw": "car",
+    "conf": 0.751,
+    "box": [
+     494,
+     131,
+     639,
+     195
+    ]
+   },
+   {
+    "cls": "person",
+    "raw": "person",
+    "conf": 0.68,
+    "box": [
+     466,
+     133,
+     510,
+     208
+    ]
+   }
+  ],
+  "counts": {
+   "vehicle": 3,
+   "person": 3
+  },
+  "latency_s": 0.507
+ },
+ "data/eval/frames/people_parking_day_05.jpg": {
+  "objects": [
+   {
+    "cls": "vehicle",
+    "raw": "car",
+    "conf": 0.922,
+    "box": [
+     394,
+     173,
+     639,
+     356
+    ]
+   },
+   {
+    "cls": "person",
+    "raw": "person",
+    "conf": 0.918,
+    "box": [
+     303,
+     99,
+     396,
+     359
+    ]
+   },
+   {
+    "cls": "vehicle",
+    "raw": "car",
+    "conf": 0.896,
+    "box": [
+     0,
+     76,
+     152,
+     356
+    ]
+   },
+   {
+    "cls": "person",
+    "raw": "person",
+    "conf": 0.783,
+    "box": [
+     238,
+     123,
+     290,
+     356
+    ]
+   },
+   {
+    "cls": "person",
+    "raw": "person",
+    "conf": 0.721,
+    "box": [
+     440,
+     132,
+     479,
+     202
+    ]
+   },
+   {
+    "cls": "vehicle",
+    "raw": "car",
+    "conf": 0.687,
+    "box": [
+     467,
+     130,
+     598,
+     190
+    ]
+   }
+  ],
+  "counts": {
+   "vehicle": 3,
+   "person": 3
+  },
+  "latency_s": 0.473
+ },
+ "data/eval/frames/people_parking_day_06.jpg": {
+  "objects": [
+   {
+    "cls": "person",
+    "raw": "person",
+    "conf": 0.907,
+    "box": [
+     313,
+     99,
+     389,
+     346
+    ]
+   },
+   {
+    "cls": "vehicle",
+    "raw": "car",
+    "conf": 0.891,
+    "box": [
+     373,
+     160,
+     639,
+     356
+    ]
+   },
+   {
+    "cls": "person",
+    "raw": "person",
+    "conf": 0.888,
+    "box": [
+     240,
+     121,
+     319,
+     333
+    ]
+   },
+   {
+    "cls": "vehicle",
+    "raw": "car",
+    "conf": 0.872,
+    "box": [
+     0,
+     76,
+     132,
+     356
+    ]
+   },
+   {
+    "cls": "vehicle",
+    "raw": "car",
+    "conf": 0.717,
+    "box": [
+     385,
+     127,
+     570,
+     193
+    ]
+   },
+   {
+    "cls": "person",
+    "raw": "person",
+    "conf": 0.546,
+    "box": [
+     306,
+     123,
+     327,
+     174
+    ]
+   },
+   {
+    "cls": "vehicle",
+    "raw": "car",
+    "conf": 0.403,
+    "box": [
+     589,
+     142,
+     639,
+     164
+    ]
+   }
+  ],
+  "counts": {
+   "person": 3,
+   "vehicle": 4
+  },
+  "latency_s": 0.574
+ },
+ "data/eval/frames/people_parking_day_07.jpg": {
+  "objects": [
+   {
+    "cls": "vehicle",
+    "raw": "car",
+    "conf": 0.913,
+    "box": [
+     0,
+     73,
+     114,
+     356
+    ]
+   },
+   {
+    "cls": "vehicle",
+    "raw": "car",
+    "conf": 0.908,
+    "box": [
+     355,
+     159,
+     639,
+     356
+    ]
+   },
+   {
+    "cls": "person",
+    "raw": "person",
+    "conf": 0.883,
+    "box": [
+     315,
+     100,
+     398,
+     316
+    ]
+   },
+   {
+    "cls": "person",
+    "raw": "person",
+    "conf": 0.773,
+    "box": [
+     273,
+     117,
+     323,
+     298
+    ]
+   },
+   {
+    "cls": "vehicle",
+    "raw": "car",
+    "conf": 0.608,
+    "box": [
+     393,
+     121,
+     551,
+     185
+    ]
+   },
+   {
+    "cls": "person",
+    "raw": "person",
+    "conf": 0.48,
+    "box": [
+     439,
+     127,
+     482,
+     167
+    ]
+   }
+  ],
+  "counts": {
+   "vehicle": 3,
+   "person": 3
+  },
+  "latency_s": 0.43
+ },
+ "data/eval/frames/people_parking_day_08.jpg": {
+  "objects": [
+   {
+    "cls": "vehicle",
+    "raw": "car",
+    "conf": 0.905,
+    "box": [
+     348,
+     155,
+     639,
+     356
+    ]
+   },
+   {
+    "cls": "vehicle",
+    "raw": "car",
+    "conf": 0.901,
+    "box": [
+     0,
+     77,
+     103,
+     356
+    ]
+   },
+   {
+    "cls": "person",
+    "raw": "person",
+    "conf": 0.826,
+    "box": [
+     293,
+     116,
+     359,
+     278
+    ]
+   },
+   {
+    "cls": "person",
+    "raw": "person",
+    "conf": 0.797,
+    "box": [
+     344,
+     100,
+     417,
+     227
+    ]
+   },
+   {
+    "cls": "vehicle",
+    "raw": "car",
+    "conf": 0.692,
+    "box": [
+     402,
+     119,
+     539,
+     177
+    ]
+   },
+   {
+    "cls": "person",
+    "raw": "person",
+    "conf": 0.484,
+    "box": [
+     417,
+     124,
+     470,
+     177
+    ]
+   },
+   {
+    "cls": "person",
+    "raw": "person",
+    "conf": 0.436,
+    "box": [
+     280,
+     115,
+     300,
+     163
+    ]
+   }
+  ],
+  "counts": {
+   "vehicle": 3,
+   "person": 4
+  },
+  "latency_s": 0.575
+ },
+ "data/eval/frames/person_garage_dim_01.jpg": {
+  "objects": [
+   {
+    "cls": "person",
+    "raw": "person",
+    "conf": 0.805,
+    "box": [
+     301,
+     2,
+     628,
+     354
+    ]
+   },
+   {
+    "cls": "vehicle",
+    "raw": "car",
+    "conf": 0.734,
+    "box": [
+     250,
+     144,
+     580,
+     322
+    ]
+   },
+   {
+    "cls": "vehicle",
+    "raw": "car",
+    "conf": 0.628,
+    "box": [
+     213,
+     211,
+     270,
+     257
+    ]
+   },
+   {
+    "cls": "vehicle",
+    "raw": "car",
+    "conf": 0.529,
+    "box": [
+     577,
+     126,
+     639,
+     334
+    ]
+   },
+   {
+    "cls": "vehicle",
+    "raw": "car",
+    "conf": 0.464,
+    "box": [
+     119,
+     206,
+     216,
+     263
+    ]
+   },
+   {
+    "cls": "vehicle",
+    "raw": "car",
+    "conf": 0.454,
+    "box": [
+     250,
+     143,
+     362,
+     301
+    ]
+   }
+  ],
+  "counts": {
+   "person": 1,
+   "vehicle": 5
+  },
+  "latency_s": 0.452
+ },
+ "data/eval/frames/person_garage_dim_02.jpg": {
+  "objects": [
+   {
+    "cls": "person",
+    "raw": "person",
+    "conf": 0.813,
+    "box": [
+     277,
+     0,
+     625,
+     355
+    ]
+   },
+   {
+    "cls": "vehicle",
+    "raw": "car",
+    "conf": 0.625,
+    "box": [
+     253,
+     155,
+     640,
+     308
+    ]
+   },
+   {
+    "cls": "vehicle",
+    "raw": "car",
+    "conf": 0.547,
+    "box": [
+     254,
+     159,
+     358,
+     301
+    ]
+   },
+   {
+    "cls": "vehicle",
+    "raw": "car",
+    "conf": 0.528,
+    "box": [
+     213,
+     212,
+     273,
+     257
+    ]
+   },
+   {
+    "cls": "vehicle",
+    "raw": "car",
+    "conf": 0.397,
+    "box": [
+     118,
+     205,
+     217,
+     262
+    ]
+   }
+  ],
+  "counts": {
+   "person": 1,
+   "vehicle": 4
+  },
+  "latency_s": 0.4
+ },
+ "data/eval/frames/person_garage_dim_03.jpg": {
+  "objects": [
+   {
+    "cls": "person",
+    "raw": "person",
+    "conf": 0.833,
+    "box": [
+     221,
+     1,
+     573,
+     360
+    ]
+   },
+   {
+    "cls": "vehicle",
+    "raw": "car",
+    "conf": 0.422,
+    "box": [
+     259,
+     153,
+     365,
+     303
+    ]
+   }
+  ],
+  "counts": {
+   "person": 1,
+   "vehicle": 1
+  },
+  "latency_s": 0.245
+ },
+ "data/eval/frames/person_garage_dim_04.jpg": {
+  "objects": [
+   {
+    "cls": "person",
+    "raw": "person",
+    "conf": 0.853,
+    "box": [
+     231,
+     0,
+     591,
+     358
+    ]
+   },
+   {
+    "cls": "vehicle",
+    "raw": "car",
+    "conf": 0.499,
+    "box": [
+     446,
+     107,
+     639,
+     352
+    ]
+   },
+   {
+    "cls": "vehicle",
+    "raw": "car",
+    "conf": 0.459,
+    "box": [
+     260,
+     86,
+     639,
+     351
+    ]
+   },
+   {
+    "cls": "vehicle",
+    "raw": "car",
+    "conf": 0.379,
+    "box": [
+     257,
+     155,
+     377,
+     305
+    ]
+   }
+  ],
+  "counts": {
+   "person": 1,
+   "vehicle": 3
+  },
+  "latency_s": 0.35
+ },
+ "data/eval/frames/person_garage_dim_05.jpg": {
+  "objects": [
+   {
+    "cls": "person",
+    "raw": "person",
+    "conf": 0.773,
+    "box": [
+     239,
+     0,
+     541,
+     355
+    ]
+   },
+   {
+    "cls": "vehicle",
+    "raw": "car",
+    "conf": 0.382,
+    "box": [
+     425,
+     76,
+     639,
+     354
+    ]
+   }
+  ],
+  "counts": {
+   "person": 1,
+   "vehicle": 1
+  },
+  "latency_s": 0.223
+ },
+ "data/eval/frames/person_garage_dim_06.jpg": {
+  "objects": [
+   {
+    "cls": "person",
+    "raw": "person",
+    "conf": 0.863,
+    "box": [
+     246,
+     0,
+     507,
+     354
+    ]
+   },
+   {
+    "cls": "vehicle",
+    "raw": "car",
+    "conf": 0.434,
+    "box": [
+     211,
+     23,
+     638,
+     355
+    ]
+   }
+  ],
+  "counts": {
+   "person": 1,
+   "vehicle": 1
+  },
+  "latency_s": 0.215
+ },
+ "data/eval/frames/person_garage_dim_07.jpg": {
+  "objects": [
+   {
+    "cls": "person",
+    "raw": "person",
+    "conf": 0.88,
+    "box": [
+     219,
+     0,
+     497,
+     356
+    ]
+   },
+   {
+    "cls": "vehicle",
+    "raw": "car",
+    "conf": 0.458,
+    "box": [
+     58,
+     57,
+     639,
+     356
+    ]
+   }
+  ],
+  "counts": {
+   "person": 1,
+   "vehicle": 1
+  },
+  "latency_s": 0.233
+ },
+ "data/eval/frames/person_garage_dim_08.jpg": {
+  "objects": [
+   {
+    "cls": "person",
+    "raw": "person",
+    "conf": 0.863,
+    "box": [
+     174,
+     1,
+     496,
+     353
+    ]
+   },
+   {
+    "cls": "vehicle",
+    "raw": "car",
+    "conf": 0.581,
+    "box": [
+     118,
+     48,
+     638,
+     354
+    ]
+   }
+  ],
+  "counts": {
+   "person": 1,
+   "vehicle": 1
+  },
+  "latency_s": 0.2
+ },
+ "data/eval/frames/empty_road_night_aerial_01.jpg": {
+  "objects": [],
+  "counts": {},
+  "latency_s": 0.072
+ },
+ "data/eval/frames/empty_road_night_aerial_02.jpg": {
+  "objects": [],
+  "counts": {},
+  "latency_s": 0.071
+ },
+ "data/eval/frames/empty_road_night_aerial_03.jpg": {
+  "objects": [],
+  "counts": {},
+  "latency_s": 0.072
+ },
+ "data/eval/frames/empty_road_night_aerial_04.jpg": {
+  "objects": [],
+  "counts": {},
+  "latency_s": 0.072
+ },
+ "data/eval/frames/empty_road_night_aerial_05.jpg": {
+  "objects": [],
+  "counts": {},
+  "latency_s": 0.072
+ },
+ "data/eval/frames/empty_road_night_aerial_06.jpg": {
+  "objects": [],
+  "counts": {},
+  "latency_s": 0.074
+ },
+ "data/eval/frames/empty_road_night_aerial_07.jpg": {
+  "objects": [],
+  "counts": {},
+  "latency_s": 0.072
+ },
+ "data/eval/frames/empty_road_night_aerial_08.jpg": {
+  "objects": [],
+  "counts": {},
+  "latency_s": 0.071
+ }
+}

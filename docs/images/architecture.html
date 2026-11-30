@@ -1,0 +1,98 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Architecture</title>
+<style>
+  html,body{margin:0;background:#fff}
+  svg{display:block;font-family:"Segoe UI",Arial,sans-serif}
+  .t{font-size:15px;font-weight:700;fill:#1a1a1a}
+  .s{font-size:12px;fill:#444}
+  .g{font-size:12px;font-weight:700;letter-spacing:.12em;fill:#b84a1e}
+  .box{fill:#fff;stroke:#1a1a1a;stroke-width:1.6}
+  .hot{fill:#fdf0e9;stroke:#b84a1e;stroke-width:1.8}
+  .safe{fill:#eef6f2;stroke:#2f7d5b;stroke-width:1.8}
+  .grp{fill:#f7f7f8;stroke:#d5d5da;stroke-width:1;stroke-dasharray:4 4}
+  .a{stroke:#1a1a1a;stroke-width:1.6;fill:none;marker-end:url(#ar)}
+  .ah{stroke:#b84a1e;stroke-width:2;fill:none;marker-end:url(#arh)}
+  .al{font-size:11.5px;fill:#b84a1e;font-weight:600}
+</style></head><body>
+<svg width="1400" height="880" viewBox="0 0 1400 880" xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1a1a1a"/></marker>
+  <marker id="arh" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b84a1e"/></marker>
+</defs>
+<text x="30" y="38" style="font-size:22px;font-weight:700;fill:#1a1a1a">Drone Security Analyst Agent: system architecture</text>
+<text x="30" y="60" class="s">Rules decide alerts; models describe and annotate; nothing flies without three safety checks and a human.</text>
+
+<!-- column 1: inputs -->
+<rect class="grp" x="20" y="85" width="250" height="330" rx="6"/>
+<text x="36" y="108" class="g">1 · INPUTS</text>
+<rect class="box" x="40" y="122" width="210" height="70" rx="4"/>
+<text x="54" y="148" class="t">Simulated patrol day</text><text x="54" y="168" class="s">153 text frames + telemetry</text><text x="54" y="184" class="s">(GPS, altitude, battery, zone)</text>
+<rect class="box" x="40" y="208" width="210" height="70" rx="4"/>
+<text x="54" y="234" class="t">Real video clips</text><text x="54" y="254" class="s">OpenCV samples a frame</text><text x="54" y="270" class="s">every 1–6 s</text>
+<rect class="box" x="40" y="294" width="210" height="100" rx="4"/>
+<text x="54" y="320" class="t">Perception (real video)</text><text x="54" y="340" class="s">Qwen2.5-VL 3B: free-text caption</text><text x="54" y="356" class="s">YOLOv8n: boxes, second opinion</text><text x="54" y="372" class="s">local, Ollama, 6 GB GPU</text>
+<path class="a" d="M145,278 L145,292"/>
+
+<!-- column 2: understanding -->
+<rect class="grp" x="300" y="85" width="300" height="330" rx="6"/>
+<text x="316" y="108" class="g">2 · UNDERSTAND</text>
+<rect class="box" x="320" y="122" width="260" height="60" rx="4"/>
+<text x="334" y="147" class="t">CaptionParser</text><text x="334" y="167" class="s">words → objects, colour, action, zone</text>
+<rect class="box" x="320" y="196" width="260" height="60" rx="4"/>
+<text x="334" y="221" class="t">Fusion</text><text x="334" y="241" class="s">VLM × YOLO: verify / keep / add person</text>
+<rect class="box" x="320" y="270" width="260" height="60" rx="4"/>
+<text x="334" y="295" class="t">EntityTracker (memory)</text><text x="334" y="315" class="s">ids, visits, dwell, soft re-ID links</text>
+<rect class="hot" x="320" y="344" width="260" height="60" rx="4"/>
+<text x="334" y="369" class="t">RuleEngine: 10 deterministic rules</text><text x="334" y="389" class="s">evidence per alert, supersede, cooldown</text>
+<path class="a" d="M450,182 L450,194"/><path class="a" d="M450,256 L450,268"/><path class="a" d="M450,330 L450,342"/>
+<path class="a" d="M250,157 L318,152"/><path class="a" d="M250,344 L318,226"/>
+
+<!-- column 3: memory -->
+<rect class="grp" x="630" y="85" width="330" height="330" rx="6"/>
+<text x="646" y="108" class="g">3 · REMEMBER</text>
+<rect class="box" x="650" y="122" width="290" height="86" rx="4"/>
+<text x="664" y="147" class="t">FrameIndex</text><text x="664" y="167" class="s">SQLite: frames, detections, alerts + evidence</text><text x="664" y="183" class="s">FTS5 keywords · Chroma (MiniLM) meaning</text><text x="664" y="199" class="s">"show all truck events" → every F150 event</text>
+<rect class="box" x="650" y="222" width="290" height="70" rx="4"/>
+<text x="664" y="247" class="t">Learned normality</text><text x="664" y="267" class="s">zone × hour profile from 14 past days</text><text x="664" y="283" class="s">context only: never decides alerts</text>
+<rect class="box" x="650" y="306" width="290" height="98" rx="4"/>
+<text x="664" y="331" class="t">Q&amp;A agent (LangChain)</text><text x="664" y="351" class="s">Qwen2.5 7B with 10 tools; offline router</text><text x="664" y="367" class="s">hierarchical context in a 7B budget</text><text x="664" y="383" class="s">explain.py: "why was this flagged?"</text>
+<path class="a" d="M580,300 L648,170"/><path class="a" d="M580,374 L648,180"/><path class="a" d="M795,208 L795,220"/><path class="a" d="M795,292 L795,304"/>
+
+<!-- column 4: service -->
+<rect class="grp" x="990" y="85" width="390" height="330" rx="6"/>
+<text x="1006" y="108" class="g">4 · OPERATE</text>
+<rect class="box" x="1010" y="122" width="350" height="78" rx="4"/>
+<text x="1024" y="147" class="t">FastAPI service</text><text x="1024" y="167" class="s">REST + /ws event stream · OpenAPI-typed</text><text x="1024" y="183" class="s">video jobs, health, API key, retention</text>
+<rect class="box" x="1010" y="214" width="350" height="98" rx="4"/>
+<text x="1024" y="239" class="t">React operations console</text><text x="1024" y="259" class="s">operations · live footage + boxes · incidents</text><text x="1024" y="275" class="s">approvals · agents · history · assistant</text><text x="1024" y="291" class="s">only shows what the backend produced</text>
+<rect class="box" x="1010" y="326" width="350" height="78" rx="4"/>
+<text x="1024" y="351" class="t">Operator (human)</text><text x="1024" y="371" class="s">asks questions · approves or rejects</text><text x="1024" y="387" class="s">every proposed drone action</text>
+<path class="a" d="M940,170 L1008,160"/><path class="a" d="M940,355 L1008,170"/><path class="a" d="M1185,200 L1185,212"/><path class="a" d="M1185,312 L1185,324"/>
+
+<!-- incident team -->
+<rect class="grp" x="20" y="450" width="1360" height="300" rx="6"/>
+<text x="36" y="474" class="g">5 · RESPOND: LANGGRAPH INCIDENT TEAM</text>
+<path class="ah" d="M450,404 L450,488"/><text x="460" y="440" class="al">HIGH / CRITICAL alert</text>
+<rect class="hot" x="370" y="490" width="160" height="56" rx="4"/><text x="384" y="514" class="t">Supervisor</text><text x="384" y="533" class="s">routes, shared state</text>
+<rect class="box" x="40" y="580" width="150" height="56" rx="4"/><text x="54" y="604" class="t">Perception</text><text x="54" y="622" class="s">evidence quality</text>
+<rect class="box" x="200" y="580" width="150" height="56" rx="4"/><text x="214" y="604" class="t">Tracking</text><text x="214" y="622" class="s">history, repeats</text>
+<rect class="box" x="360" y="580" width="150" height="56" rx="4"/><text x="374" y="604" class="t">Telemetry</text><text x="374" y="622" class="s">where, ETA</text>
+<text x="40" y="660" class="s">in parallel (one graph step)</text>
+<path class="a" d="M430,546 L115,578"/><path class="a" d="M440,546 L275,578"/><path class="a" d="M450,546 L435,578"/>
+<rect class="box" x="560" y="580" width="150" height="56" rx="4"/><text x="574" y="604" class="t">Security analyst</text><text x="574" y="622" class="s">threat level</text>
+<path class="a" d="M510,608 L558,608"/>
+<rect class="safe" x="740" y="560" width="160" height="96" rx="4"/><text x="754" y="584" class="t">Safety ×3</text><text x="754" y="604" class="s">1 capability</text><text x="754" y="620" class="s">2 whole-plan check</text><text x="754" y="636" class="s">3 pre-flight re-check</text>
+<path class="a" d="M710,608 L738,608"/>
+<rect class="box" x="930" y="580" width="140" height="56" rx="4"/><text x="944" y="604" class="t">Response</text><text x="944" y="622" class="s">plan; re-plan on veto</text>
+<path class="a" d="M900,600 L928,600"/>
+<rect class="hot" x="1100" y="572" width="120" height="72" rx="4"/><text x="1114" y="597" class="t">Human gate</text><text x="1114" y="616" class="s">durable interrupt</text><text x="1114" y="632" class="s">survives restart</text>
+<path class="a" d="M1070,608 L1098,608"/>
+<rect class="box" x="1240" y="580" width="120" height="56" rx="4"/><text x="1254" y="604" class="t">Executor</text><text x="1254" y="622" class="s">drone API</text>
+<path class="a" d="M1220,608 L1238,608"/>
+<path class="ah" d="M1160,572 L1160,410"/><text x="1170" y="500" class="al">asks the operator</text>
+<text x="40" y="700" class="s">A veto at any checkpoint → ground response (guard + notify). Approval can arrive hours later, so the drone is re-checked right before flight.</text>
+<text x="40" y="720" class="s">Outcomes: executed · ground_response · rejected_by_human · logged_only · partially_failed. Every step is stored and shown in the console.</text>
+
+<text x="30" y="790" class="s">Storage maps to Postgres/TimescaleDB + pgvector for production · pending approvals use LangGraph's SQLite checkpointer · tracing via LangSmith (optional).</text>
+<text x="30" y="810" class="s">Hosted demo: the same image without a GPU replays the recorded VLM and YOLO outputs; every box after them runs live.</text>
+</svg></body></html>

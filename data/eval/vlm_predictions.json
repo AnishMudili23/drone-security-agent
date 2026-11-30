@@ -1,0 +1,226 @@
+{
+ "data/eval/frames/person_walking_night_01.jpg": {
+  "caption": "A snowy, foggy night scene with a streetlamp illuminating the area. There are no vehicles visible in the image. The scene appears to be a road or driveway, as there are snow-covered areas and a pathway leading into the distance. The surroundings are dark and misty, making it difficult to discern any specific details or activities.",
+  "latency_s": 11.68
+ },
+ "data/eval/frames/person_walking_night_02.jpg": {
+  "caption": "In the image, there is a person standing on a snowy platform, facing away from the camera. The person is wearing a dark coat and appears to be walking along the platform. The platform is illuminated by streetlights, and there is a snow-covered area to the left. The scene appears to be set at night, and the person is the only visible individual.",
+  "latency_s": 5.82
+ },
+ "data/eval/frames/person_walking_night_03.jpg": {
+  "caption": "In the image, there is a single person walking on a snowy road at night. The person is wearing dark clothing and appears to be moving away from the camera. The road is illuminated by streetlights, and there are no other vehicles visible. The surroundings are dark and misty, suggesting it is either late at night or early morning. The person is walking alone, and there are no other people or vehicles in the scene.",
+  "latency_s": 5.89
+ },
+ "data/eval/frames/person_walking_night_04.jpg": {
+  "caption": "In the image, there is one person walking on a snowy road at night. The person is wearing a dark coat and appears to be moving forward. The road is illuminated by streetlights, and there are no other vehicles visible. The setting appears to be a residential area with snow-covered ground and a fence on the right side. The person is walking away from the camera.",
+  "latency_s": 5.48
+ },
+ "data/eval/frames/person_walking_night_05.jpg": {
+  "caption": "In the image, there is a single person walking on a snowy road at night. The person is wearing dark clothing and appears to be moving forward. The road is illuminated by streetlights, and there is snow on the ground and along the sides of the road. The person is walking alone, and there are no other vehicles or people visible in the image. The setting appears to be a residential area with snow-covered surroundings.",
+  "latency_s": 5.62
+ },
+ "data/eval/frames/person_walking_night_06.jpg": {
+  "caption": "In the image, there is one person walking on a snowy path at night. The person is wearing a dark coat and appears to be moving forward. The path is illuminated by streetlights, and there is snow on both sides of the path. The surroundings are dark, and the sky is obscured by fog. There are no vehicles visible in the image. The place appears to be a snowy, possibly residential area.",
+  "latency_s": 5.69
+ },
+ "data/eval/frames/person_walking_night_07.jpg": {
+  "caption": "In the image, there is a single person walking on a snowy path at night. The person is wearing a jacket and appears to be moving forward. The path is illuminated by streetlights, and there is a pile of snow on the left side of the path. The surroundings are dark and foggy, creating a somewhat eerie atmosphere. The person is the only visible individual in the scene.",
+  "latency_s": 5.58
+ },
+ "data/eval/frames/person_walking_night_08.jpg": {
+  "caption": "In the image, there is a person walking alone on a snowy, foggy road at night. The person is wearing a light-colored jacket and dark pants. The road is illuminated by streetlights, and there are snowbanks on both sides. The person appears to be walking away from the camera. The surroundings suggest a residential area, possibly a street or a driveway. There are no vehicles visible in the image.",
+  "latency_s": 5.56
+ },
+ "data/eval/frames/truck_parking_lot_01.jpg": {
+  "caption": "In the image, there are multiple vehicles parked in a lot. The vehicles include various types of trucks and vans. The lot appears to be a parking area for trucks and vans, with no people visible in the image. The vehicles are parked and stationary. The place is a parking lot.",
+  "latency_s": 5.19
+ },
+ "data/eval/frames/truck_parking_lot_02.jpg": {
+  "caption": "An aerial view of a parking lot with various vehicles. There are multiple trucks and trailers parked in rows. The vehicles are primarily white and red, and they appear to be parked. There are no people visible in the image. The place is a parking lot.",
+  "latency_s": 5.16
+ },
+ "data/eval/frames/truck_parking_lot_03.jpg": {
+  "caption": "In the image, there are multiple vehicles parked in a lot. The vehicles include trucks and vans, both of which are parked. There are no people visible in the image. The place appears to be a parking lot.",
+  "latency_s": 4.96
+ },
+ "data/eval/frames/truck_parking_lot_04.jpg": {
+  "caption": "In the image, there are multiple trucks and vans parked in a lot. The vehicles are of various types, including trucks and vans, and they are parked in rows. There are no people visible in the image. The place appears to be a parking lot.",
+  "latency_s": 5.09
+ },
+ "data/eval/frames/truck_parking_lot_05.jpg": {
+  "caption": "In the image, there are multiple trucks and trailers parked in a lot. The vehicles are of various types, including semi-trucks and vans. There are no people visible in the image. The place appears to be a parking lot.",
+  "latency_s": 5.04
+ },
+ "data/eval/frames/truck_parking_lot_06.jpg": {
+  "caption": "An aerial view of a parking lot with various vehicles. There are multiple trucks and trailers parked in rows. The vehicles are of different types, including trucks and trailers, and are parked in a structured manner. There are no people visible in the image. The place appears to be a parking lot or a similar open area.",
+  "latency_s": 5.4
+ },
+ "data/eval/frames/truck_parking_lot_07.jpg": {
+  "caption": "An aerial view of a parking lot with various vehicles. There are multiple trucks and trailers parked in rows. The vehicles are of different colors and types, including trucks, vans, and trailers. The lot appears to be a commercial or industrial area, possibly a truck stop or a storage facility. There are no people visible in the image. The place is a parking lot.",
+  "latency_s": 5.55
+ },
+ "data/eval/frames/truck_parking_lot_08.jpg": {
+  "caption": "A parking lot with various types of vehicles, including trucks and vans. The vehicles are parked in rows and appear to be stationary. There are no people visible in the image. The place is a parking lot.",
+  "latency_s": 5.0
+ },
+ "data/eval/frames/carpark_busy_aerial_01.jpg": {
+  "caption": "An aerial view of a parking lot with several rows of cars parked in designated spaces. The vehicles are of various types, including cars and trucks. There are no people visible in the image. The parking lot appears to be empty, with no vehicles entering or leaving. The place is a parking lot.",
+  "latency_s": 5.27
+ },
+ "data/eval/frames/carpark_busy_aerial_02.jpg": {
+  "caption": "An aerial view of a parking lot with several rows of cars parked in designated spaces. The vehicles are of various types, including cars and trucks. There are no people visible in the image. The parking lot appears to be empty, with no vehicles entering or leaving. The place is a parking lot.",
+  "latency_s": 5.32
+ },
+ "data/eval/frames/carpark_busy_aerial_03.jpg": {
+  "caption": "An aerial view of a parking lot with several rows of cars parked in designated spaces. The vehicles are of various types, including cars and trucks. There are no people visible in the image. The parking lot appears to be empty, with no vehicles entering or leaving. The place is a parking lot.",
+  "latency_s": 5.29
+ },
+ "data/eval/frames/carpark_busy_aerial_04.jpg": {
+  "caption": "An aerial view of a parking lot with several rows of parked cars. The vehicles are mostly cars, and there are no people visible in the image. The parking lot appears to be empty, with no vehicles entering or leaving. The place is a parking lot.",
+  "latency_s": 5.22
+ },
+ "data/eval/frames/carpark_busy_aerial_05.jpg": {
+  "caption": "An aerial view of a parking lot with several rows of cars parked in designated spaces. The vehicles are of various types, including cars and trucks. There are no people visible in the image. The parking lot appears to be empty, with no vehicles entering or leaving. The place is a parking lot.",
+  "latency_s": 5.27
+ },
+ "data/eval/frames/carpark_busy_aerial_06.jpg": {
+  "caption": "An aerial view of a parking lot with several rows of cars parked in designated spaces. The vehicles are of various types, including cars and trucks. There are no people visible in the image. The parking lot appears to be empty, with no vehicles entering or leaving. The place is a parking lot.",
+  "latency_s": 5.31
+ },
+ "data/eval/frames/carpark_busy_aerial_07.jpg": {
+  "caption": "An aerial view of a parking lot with several rows of cars parked in designated spaces. The vehicles are of various types, including cars and trucks. There are no people visible in the image. The parking lot appears to be empty, with no vehicles entering or leaving. The place is a parking lot.",
+  "latency_s": 5.31
+ },
+ "data/eval/frames/carpark_busy_aerial_08.jpg": {
+  "caption": "An aerial view of a parking lot with several vehicles parked in rows. The vehicles include cars and trucks, and they are parked in designated spaces. There are no people visible in the image. The parking lot appears to be empty, and the vehicles are stationary. The place is a parking lot.",
+  "latency_s": 5.27
+ },
+ "data/eval/frames/carpark_night_aerial_01.jpg": {
+  "caption": "An aerial view of a parking lot with several vehicles parked in rows. There are no people visible in the image. The vehicles are mostly cars, and they appear to be stationary. The parking lot is surrounded by buildings, and there is a large open area in the center. The place is a parking lot.",
+  "latency_s": 5.38
+ },
+ "data/eval/frames/carpark_night_aerial_02.jpg": {
+  "caption": "An aerial view of a parking lot with several vehicles parked in rows. The vehicles include cars and trucks. There are no people visible in the image. The place is a parking lot.",
+  "latency_s": 4.91
+ },
+ "data/eval/frames/carpark_night_aerial_03.jpg": {
+  "caption": "A parking lot with several vehicles parked in rows. The vehicles include cars and trucks. There are no people visible in the image. The place is a parking lot.",
+  "latency_s": 4.88
+ },
+ "data/eval/frames/carpark_night_aerial_04.jpg": {
+  "caption": "An aerial view of a parking lot with several vehicles parked in designated spaces. There are no people visible in the image. The vehicles appear to be parked, and there is no indication of movement or activity. The place is a parking lot.",
+  "latency_s": 5.15
+ },
+ "data/eval/frames/carpark_night_aerial_05.jpg": {
+  "caption": "In the image, there are several vehicles parked in a parking lot. The vehicles include cars and trucks. There are no people visible in the image. The place is a parking lot.",
+  "latency_s": 4.87
+ },
+ "data/eval/frames/carpark_night_aerial_06.jpg": {
+  "caption": "An aerial view of a parking lot with several vehicles parked in rows. The vehicles include cars and trucks. There are no people visible in the image. The place is a parking lot.",
+  "latency_s": 4.92
+ },
+ "data/eval/frames/carpark_night_aerial_07.jpg": {
+  "caption": "An aerial view of a parking lot with several vehicles parked in designated spaces. The vehicles include cars and trucks. There are no people visible in the image. The parking lot appears to be empty, and the vehicles are stationary. The place is a parking lot.",
+  "latency_s": 5.17
+ },
+ "data/eval/frames/carpark_night_aerial_08.jpg": {
+  "caption": "In the image, there are several vehicles parked in a parking lot. The vehicles include cars and trucks. There are no people visible in the image. The place appears to be a parking lot.",
+  "latency_s": 4.91
+ },
+ "data/eval/frames/people_parking_day_01.jpg": {
+  "caption": "In the image, there are two vehicles a white car and a blue car. The white car is parked, and the blue car is also parked. There are three people visible: one person is standing next to the white car, another person is standing next to the blue car, and a third person is standing in the background near the T-Mobile store. The person next to the white car is wearing a red shirt and appears to be taking a selfie.",
+  "latency_s": 5.51
+ },
+ "data/eval/frames/people_parking_day_02.jpg": {
+  "caption": "In the image, there are two vehicles a white van on the left and a blue car on the right. The white van is parked, and the blue car is also parked. There are three people visible: a man in a red shirt walking towards the white van, a woman in a black jacket standing near the blue car, and another person in a blue shirt standing in the background near the white van. The setting appears to be a parking lot.",
+  "latency_s": 4.46
+ },
+ "data/eval/frames/people_parking_day_03.jpg": {
+  "caption": "In the image, there are three vehicles a white van on the left, a blue car on the right, and a black SUV in the background. There are three people a man in a red shirt standing in the middle, a woman in a black top and jeans standing to the right, and another person in the background.",
+  "latency_s": 5.29
+ },
+ "data/eval/frames/people_parking_day_04.jpg": {
+  "caption": "In the image, there are three vehicles 1. A white van on the left side. 2. A blue car on the right side. 3. A dark-colored SUV in the background. There are three people 1. A woman in a blue top and black pants, standing and smiling. 2. A man in a red t-shirt and dark shorts, standing and facing the woman. 3. A woman in a black top and black pants, standing and smiling. The vehicles are parked.",
+  "latency_s": 5.28
+ },
+ "data/eval/frames/people_parking_day_05.jpg": {
+  "caption": "In the image, there are three vehicles a white SUV on the left, a blue car in the center, and a blue SUV on the right. The blue car is parked, and the blue SUV is also parked. The white SUV is parked, and the blue car is parked. The blue SUV is parked, and the blue car is parked. The blue SUV is parked, and the blue car is parked. The blue SUV is parked, and the blue car is parked.",
+  "latency_s": 7.56
+ },
+ "data/eval/frames/people_parking_day_06.jpg": {
+  "caption": "In the image, there are two vehicles a white SUV on the left and a blue car on the right. The white SUV is parked, and the blue car is also parked. There are three people visible: two individuals standing close to each other in the center of the image, and one person walking towards the blue car on the right. The people are dressed in casual clothing.",
+  "latency_s": 4.86
+ },
+ "data/eval/frames/people_parking_day_07.jpg": {
+  "caption": "In the image, there are two vehicles a white van on the left and a blue car on the right. The white van is parked, and the blue car is also parked. There are two people in the image: a woman in a black jacket and jeans walking towards the blue car, and a man in a red shirt and shorts walking towards the white van. The woman is carrying a black bag. The location appears to be a parking lot.",
+  "latency_s": 4.68
+ },
+ "data/eval/frames/people_parking_day_08.jpg": {
+  "caption": "In the image, there are three vehicles a white SUV on the left, a blue car in the foreground, and a black SUV in the background. The blue car is parked, and the white SUV is also parked. The black SUV is parked further back in the lot. There are three people visible. Two individuals are walking towards the blue car, while the third person is standing near the black SUV. The individuals are dressed in casual clothing.",
+  "latency_s": 6.12
+ },
+ "data/eval/frames/person_garage_dim_01.jpg": {
+  "caption": "In the image, there are two vehicles parked in a dimly lit underground parking garage. One vehicle is a red sports car, and the other is a black sedan. The person in the foreground is standing and appears to be holding a smartphone. The person is wearing dark clothing. The vehicles are stationary, and there are no people visible in the image. The place is an underground parking garage.",
+  "latency_s": 4.25
+ },
+ "data/eval/frames/person_garage_dim_02.jpg": {
+  "caption": "In the image, there are two vehicles parked in a garage. One is a red sports car, and the other is a white sedan. The person in the image is standing and appears to be holding a device, possibly a key or a remote. The garage is dimly lit with fluorescent lights. The person is wearing dark clothing. The vehicles are stationary, and there are no other people visible in the image. The place is a garage.",
+  "latency_s": 4.65
+ },
+ "data/eval/frames/person_garage_dim_03.jpg": {
+  "caption": "In the image, there are two people standing in a dimly lit parking garage. One person is wearing a dark jacket and jeans, while the other is partially visible. The person in the dark jacket is holding hands with the other person. The vehicles in the background include a red sports car and a black sedan. The scene appears to be stationary, with no movement or activity visible. The place is a parking garage.",
+  "latency_s": 4.5
+ },
+ "data/eval/frames/person_garage_dim_04.jpg": {
+  "caption": "In the image, there are two vehicles parked in a parking garage. One is a red sports car, and the other is a white sedan. The person in the image is standing next to the red sports car, wearing a black jacket and dark pants. The person appears to be standing still, possibly observing the surroundings. The parking garage is dimly lit, and the floor is concrete.",
+  "latency_s": 4.87
+ },
+ "data/eval/frames/person_garage_dim_05.jpg": {
+  "caption": "- 1 red car (parked) 1 white car (parked) - 1 person (standing near the red car) - Person standing near the red car, possibly interacting with it. - Parking garage - Vehicles parked, person standing near the red car.",
+  "latency_s": 4.69
+ },
+ "data/eval/frames/person_garage_dim_06.jpg": {
+  "caption": "In the image, there are two vehicles parked in an underground parking garage. One is a red sports car, and the other is a white sedan. The red car is closer to the foreground, and the white sedan is further back. There is one person standing near the red car, wearing a dark jacket and dark pants. The person appears to be standing still, possibly observing the surroundings. The place is an underground parking garage.",
+  "latency_s": 4.31
+ },
+ "data/eval/frames/person_garage_dim_07.jpg": {
+  "caption": "In the image, there is one person standing next to a red sports car in a parking garage. The person is wearing a black jacket and dark pants. The car is parked, and the person appears to be standing still. The parking garage is dimly lit, and there are other cars parked in the background. The person is not moving, and there are no other people visible in the image. The place is a parking garage.",
+  "latency_s": 4.33
+ },
+ "data/eval/frames/person_garage_dim_08.jpg": {
+  "caption": "In the image, there is one person standing in a dark, indoor parking garage. The person is wearing a dark jacket and jeans. The person appears to be standing still, with their hands by their sides. The person is not moving. The parking garage is dimly lit with fluorescent lights. There are no other people visible in the image.",
+  "latency_s": 4.62
+ },
+ "data/eval/frames/empty_road_night_aerial_01.jpg": {
+  "caption": "A long, dark road at night with streetlights illuminating the center. There are no vehicles or people visible in the image. The road appears to be empty and there are no signs of movement or activity. The place is a road.",
+  "latency_s": 3.59
+ },
+ "data/eval/frames/empty_road_night_aerial_02.jpg": {
+  "caption": "A long, illuminated road at night. There are no vehicles or people visible in the image. The road appears to be empty and there are no signs of movement or activity. The surroundings are dark, indicating it is nighttime.",
+  "latency_s": 3.51
+ },
+ "data/eval/frames/empty_road_night_aerial_03.jpg": {
+  "caption": "A long, dark road at night with no visible vehicles or people. The road is illuminated by streetlights, and there are no signs of movement or activity. The surroundings are dark, and no other structures or landmarks are visible. The road appears to be a straight, empty stretch of pavement.",
+  "latency_s": 3.77
+ },
+ "data/eval/frames/empty_road_night_aerial_04.jpg": {
+  "caption": "A long, straight road at night with streetlights illuminating the road. There are no vehicles or people visible in the image. The road appears to be empty and there are no signs of movement or activity. The place is a road.",
+  "latency_s": 3.56
+ },
+ "data/eval/frames/empty_road_night_aerial_05.jpg": {
+  "caption": "A long, straight road at night with no visible vehicles or people. The road is illuminated by streetlights, and the surrounding area is dark, indicating it is nighttime. There are no signs of movement or activity on the road. The place appears to be a road or highway.",
+  "latency_s": 4.11
+ },
+ "data/eval/frames/empty_road_night_aerial_06.jpg": {
+  "caption": "A long, dark road at night with no visible vehicles or people. The road is illuminated by streetlights, and there are no signs of movement or activity. The surroundings are dark, and no specific place or landmark is identifiable.",
+  "latency_s": 3.5
+ },
+ "data/eval/frames/empty_road_night_aerial_07.jpg": {
+  "caption": "A long, dark road at night with no visible vehicles or people. The road is illuminated by streetlights, and there are no signs of movement or activity. The surroundings are dark, and no other structures or landmarks are visible. The road appears to be a straight, open stretch of road with no visible gates, driveways, parking lots, or buildings.",
+  "latency_s": 4.64
+ },
+ "data/eval/frames/empty_road_night_aerial_08.jpg": {
+  "caption": "A long, dark road at night with no visible vehicles or people. The road is illuminated by streetlights, and there are trees on both sides. The scene appears to be a road or highway, but the specific location is not identifiable.",
+  "latency_s": 3.48
+ }
+}

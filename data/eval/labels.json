@@ -1,0 +1,565 @@
+{
+ "definition": "person/vehicle = clearly discernible in the frame (hand-labelled by viewing each frame). Pedestrians that cannot be resolved in 100 m top-down shots are labelled 0.",
+ "labels": [
+  {
+   "frame": "data/eval/frames/person_walking_night_01.jpg",
+   "clip": "person_walking_night",
+   "person": 1,
+   "vehicle": 0,
+   "vehicle_type": null,
+   "night": true,
+   "zone": "main_gate",
+   "note": "hard: person only partially visible at right edge"
+  },
+  {
+   "frame": "data/eval/frames/person_walking_night_02.jpg",
+   "clip": "person_walking_night",
+   "person": 1,
+   "vehicle": 0,
+   "vehicle_type": null,
+   "night": true,
+   "zone": "main_gate",
+   "note": ""
+  },
+  {
+   "frame": "data/eval/frames/person_walking_night_03.jpg",
+   "clip": "person_walking_night",
+   "person": 1,
+   "vehicle": 0,
+   "vehicle_type": null,
+   "night": true,
+   "zone": "main_gate",
+   "note": ""
+  },
+  {
+   "frame": "data/eval/frames/person_walking_night_04.jpg",
+   "clip": "person_walking_night",
+   "person": 1,
+   "vehicle": 0,
+   "vehicle_type": null,
+   "night": true,
+   "zone": "main_gate",
+   "note": ""
+  },
+  {
+   "frame": "data/eval/frames/person_walking_night_05.jpg",
+   "clip": "person_walking_night",
+   "person": 1,
+   "vehicle": 0,
+   "vehicle_type": null,
+   "night": true,
+   "zone": "main_gate",
+   "note": ""
+  },
+  {
+   "frame": "data/eval/frames/person_walking_night_06.jpg",
+   "clip": "person_walking_night",
+   "person": 1,
+   "vehicle": 0,
+   "vehicle_type": null,
+   "night": true,
+   "zone": "main_gate",
+   "note": ""
+  },
+  {
+   "frame": "data/eval/frames/person_walking_night_07.jpg",
+   "clip": "person_walking_night",
+   "person": 1,
+   "vehicle": 0,
+   "vehicle_type": null,
+   "night": true,
+   "zone": "main_gate",
+   "note": ""
+  },
+  {
+   "frame": "data/eval/frames/person_walking_night_08.jpg",
+   "clip": "person_walking_night",
+   "person": 1,
+   "vehicle": 0,
+   "vehicle_type": null,
+   "night": true,
+   "zone": "main_gate",
+   "note": ""
+  },
+  {
+   "frame": "data/eval/frames/truck_parking_lot_01.jpg",
+   "clip": "truck_parking_lot",
+   "person": 0,
+   "vehicle": 1,
+   "vehicle_type": "truck",
+   "night": false,
+   "zone": "parking_lot",
+   "note": ""
+  },
+  {
+   "frame": "data/eval/frames/truck_parking_lot_02.jpg",
+   "clip": "truck_parking_lot",
+   "person": 0,
+   "vehicle": 1,
+   "vehicle_type": "truck",
+   "night": false,
+   "zone": "parking_lot",
+   "note": ""
+  },
+  {
+   "frame": "data/eval/frames/truck_parking_lot_03.jpg",
+   "clip": "truck_parking_lot",
+   "person": 0,
+   "vehicle": 1,
+   "vehicle_type": "truck",
+   "night": false,
+   "zone": "parking_lot",
+   "note": ""
+  },
+  {
+   "frame": "data/eval/frames/truck_parking_lot_04.jpg",
+   "clip": "truck_parking_lot",
+   "person": 0,
+   "vehicle": 1,
+   "vehicle_type": "truck",
+   "night": false,
+   "zone": "parking_lot",
+   "note": ""
+  },
+  {
+   "frame": "data/eval/frames/truck_parking_lot_05.jpg",
+   "clip": "truck_parking_lot",
+   "person": 0,
+   "vehicle": 1,
+   "vehicle_type": "truck",
+   "night": false,
+   "zone": "parking_lot",
+   "note": ""
+  },
+  {
+   "frame": "data/eval/frames/truck_parking_lot_06.jpg",
+   "clip": "truck_parking_lot",
+   "person": 0,
+   "vehicle": 1,
+   "vehicle_type": "truck",
+   "night": false,
+   "zone": "parking_lot",
+   "note": ""
+  },
+  {
+   "frame": "data/eval/frames/truck_parking_lot_07.jpg",
+   "clip": "truck_parking_lot",
+   "person": 0,
+   "vehicle": 1,
+   "vehicle_type": "truck",
+   "night": false,
+   "zone": "parking_lot",
+   "note": ""
+  },
+  {
+   "frame": "data/eval/frames/truck_parking_lot_08.jpg",
+   "clip": "truck_parking_lot",
+   "person": 0,
+   "vehicle": 1,
+   "vehicle_type": "truck",
+   "night": false,
+   "zone": "parking_lot",
+   "note": ""
+  },
+  {
+   "frame": "data/eval/frames/carpark_busy_aerial_01.jpg",
+   "clip": "carpark_busy_aerial",
+   "person": 0,
+   "vehicle": 1,
+   "vehicle_type": "car",
+   "night": false,
+   "zone": "parking_lot",
+   "note": ""
+  },
+  {
+   "frame": "data/eval/frames/carpark_busy_aerial_02.jpg",
+   "clip": "carpark_busy_aerial",
+   "person": 0,
+   "vehicle": 1,
+   "vehicle_type": "car",
+   "night": false,
+   "zone": "parking_lot",
+   "note": ""
+  },
+  {
+   "frame": "data/eval/frames/carpark_busy_aerial_03.jpg",
+   "clip": "carpark_busy_aerial",
+   "person": 0,
+   "vehicle": 1,
+   "vehicle_type": "car",
+   "night": false,
+   "zone": "parking_lot",
+   "note": ""
+  },
+  {
+   "frame": "data/eval/frames/carpark_busy_aerial_04.jpg",
+   "clip": "carpark_busy_aerial",
+   "person": 0,
+   "vehicle": 1,
+   "vehicle_type": "car",
+   "night": false,
+   "zone": "parking_lot",
+   "note": ""
+  },
+  {
+   "frame": "data/eval/frames/carpark_busy_aerial_05.jpg",
+   "clip": "carpark_busy_aerial",
+   "person": 0,
+   "vehicle": 1,
+   "vehicle_type": "car",
+   "night": false,
+   "zone": "parking_lot",
+   "note": ""
+  },
+  {
+   "frame": "data/eval/frames/carpark_busy_aerial_06.jpg",
+   "clip": "carpark_busy_aerial",
+   "person": 0,
+   "vehicle": 1,
+   "vehicle_type": "car",
+   "night": false,
+   "zone": "parking_lot",
+   "note": ""
+  },
+  {
+   "frame": "data/eval/frames/carpark_busy_aerial_07.jpg",
+   "clip": "carpark_busy_aerial",
+   "person": 0,
+   "vehicle": 1,
+   "vehicle_type": "car",
+   "night": false,
+   "zone": "parking_lot",
+   "note": ""
+  },
+  {
+   "frame": "data/eval/frames/carpark_busy_aerial_08.jpg",
+   "clip": "carpark_busy_aerial",
+   "person": 0,
+   "vehicle": 1,
+   "vehicle_type": "car",
+   "night": false,
+   "zone": "parking_lot",
+   "note": ""
+  },
+  {
+   "frame": "data/eval/frames/carpark_night_aerial_01.jpg",
+   "clip": "carpark_night_aerial",
+   "person": 0,
+   "vehicle": 1,
+   "vehicle_type": "car",
+   "night": true,
+   "zone": "parking_lot",
+   "note": ""
+  },
+  {
+   "frame": "data/eval/frames/carpark_night_aerial_02.jpg",
+   "clip": "carpark_night_aerial",
+   "person": 0,
+   "vehicle": 1,
+   "vehicle_type": "car",
+   "night": true,
+   "zone": "parking_lot",
+   "note": ""
+  },
+  {
+   "frame": "data/eval/frames/carpark_night_aerial_03.jpg",
+   "clip": "carpark_night_aerial",
+   "person": 0,
+   "vehicle": 1,
+   "vehicle_type": "car",
+   "night": true,
+   "zone": "parking_lot",
+   "note": ""
+  },
+  {
+   "frame": "data/eval/frames/carpark_night_aerial_04.jpg",
+   "clip": "carpark_night_aerial",
+   "person": 0,
+   "vehicle": 1,
+   "vehicle_type": "car",
+   "night": true,
+   "zone": "parking_lot",
+   "note": ""
+  },
+  {
+   "frame": "data/eval/frames/carpark_night_aerial_05.jpg",
+   "clip": "carpark_night_aerial",
+   "person": 0,
+   "vehicle": 1,
+   "vehicle_type": "car",
+   "night": true,
+   "zone": "parking_lot",
+   "note": ""
+  },
+  {
+   "frame": "data/eval/frames/carpark_night_aerial_06.jpg",
+   "clip": "carpark_night_aerial",
+   "person": 0,
+   "vehicle": 1,
+   "vehicle_type": "car",
+   "night": true,
+   "zone": "parking_lot",
+   "note": ""
+  },
+  {
+   "frame": "data/eval/frames/carpark_night_aerial_07.jpg",
+   "clip": "carpark_night_aerial",
+   "person": 0,
+   "vehicle": 1,
+   "vehicle_type": "car",
+   "night": true,
+   "zone": "parking_lot",
+   "note": ""
+  },
+  {
+   "frame": "data/eval/frames/carpark_night_aerial_08.jpg",
+   "clip": "carpark_night_aerial",
+   "person": 0,
+   "vehicle": 1,
+   "vehicle_type": "car",
+   "night": true,
+   "zone": "parking_lot",
+   "note": ""
+  },
+  {
+   "frame": "data/eval/frames/people_parking_day_01.jpg",
+   "clip": "people_parking_day",
+   "person": 1,
+   "vehicle": 1,
+   "vehicle_type": "car",
+   "night": false,
+   "zone": "parking_lot",
+   "note": "daylight, 2-3 people at close range among parked cars"
+  },
+  {
+   "frame": "data/eval/frames/people_parking_day_02.jpg",
+   "clip": "people_parking_day",
+   "person": 1,
+   "vehicle": 1,
+   "vehicle_type": "car",
+   "night": false,
+   "zone": "parking_lot",
+   "note": "daylight, 2-3 people at close range among parked cars"
+  },
+  {
+   "frame": "data/eval/frames/people_parking_day_03.jpg",
+   "clip": "people_parking_day",
+   "person": 1,
+   "vehicle": 1,
+   "vehicle_type": "car",
+   "night": false,
+   "zone": "parking_lot",
+   "note": "daylight, 2-3 people at close range among parked cars"
+  },
+  {
+   "frame": "data/eval/frames/people_parking_day_04.jpg",
+   "clip": "people_parking_day",
+   "person": 1,
+   "vehicle": 1,
+   "vehicle_type": "car",
+   "night": false,
+   "zone": "parking_lot",
+   "note": "daylight, 2-3 people at close range among parked cars"
+  },
+  {
+   "frame": "data/eval/frames/people_parking_day_05.jpg",
+   "clip": "people_parking_day",
+   "person": 1,
+   "vehicle": 1,
+   "vehicle_type": "car",
+   "night": false,
+   "zone": "parking_lot",
+   "note": "daylight, 2-3 people at close range among parked cars"
+  },
+  {
+   "frame": "data/eval/frames/people_parking_day_06.jpg",
+   "clip": "people_parking_day",
+   "person": 1,
+   "vehicle": 1,
+   "vehicle_type": "car",
+   "night": false,
+   "zone": "parking_lot",
+   "note": "daylight, 2-3 people at close range among parked cars"
+  },
+  {
+   "frame": "data/eval/frames/people_parking_day_07.jpg",
+   "clip": "people_parking_day",
+   "person": 1,
+   "vehicle": 1,
+   "vehicle_type": "car",
+   "night": false,
+   "zone": "parking_lot",
+   "note": "daylight, 2-3 people at close range among parked cars"
+  },
+  {
+   "frame": "data/eval/frames/people_parking_day_08.jpg",
+   "clip": "people_parking_day",
+   "person": 1,
+   "vehicle": 1,
+   "vehicle_type": "car",
+   "night": false,
+   "zone": "parking_lot",
+   "note": "daylight, 2-3 people at close range among parked cars"
+  },
+  {
+   "frame": "data/eval/frames/person_garage_dim_01.jpg",
+   "clip": "person_garage_dim",
+   "person": 1,
+   "vehicle": 1,
+   "vehicle_type": "car",
+   "night": true,
+   "zone": "garage",
+   "note": "hard: dim garage, person seen only as torso/legs at close range"
+  },
+  {
+   "frame": "data/eval/frames/person_garage_dim_02.jpg",
+   "clip": "person_garage_dim",
+   "person": 1,
+   "vehicle": 1,
+   "vehicle_type": "car",
+   "night": true,
+   "zone": "garage",
+   "note": "hard: dim garage, person seen only as torso/legs at close range"
+  },
+  {
+   "frame": "data/eval/frames/person_garage_dim_03.jpg",
+   "clip": "person_garage_dim",
+   "person": 1,
+   "vehicle": 1,
+   "vehicle_type": "car",
+   "night": true,
+   "zone": "garage",
+   "note": "hard: dim garage, person seen only as torso/legs at close range"
+  },
+  {
+   "frame": "data/eval/frames/person_garage_dim_04.jpg",
+   "clip": "person_garage_dim",
+   "person": 1,
+   "vehicle": 1,
+   "vehicle_type": "car",
+   "night": true,
+   "zone": "garage",
+   "note": "hard: dim garage, person seen only as torso/legs at close range"
+  },
+  {
+   "frame": "data/eval/frames/person_garage_dim_05.jpg",
+   "clip": "person_garage_dim",
+   "person": 1,
+   "vehicle": 1,
+   "vehicle_type": "car",
+   "night": true,
+   "zone": "garage",
+   "note": "hard: dim garage, person seen only as torso/legs at close range"
+  },
+  {
+   "frame": "data/eval/frames/person_garage_dim_06.jpg",
+   "clip": "person_garage_dim",
+   "person": 1,
+   "vehicle": 1,
+   "vehicle_type": "car",
+   "night": true,
+   "zone": "garage",
+   "note": "hard: dim garage, person seen only as torso/legs at close range"
+  },
+  {
+   "frame": "data/eval/frames/person_garage_dim_07.jpg",
+   "clip": "person_garage_dim",
+   "person": 1,
+   "vehicle": 1,
+   "vehicle_type": "car",
+   "night": true,
+   "zone": "garage",
+   "note": "hard: dim garage, person seen only as torso/legs at close range"
+  },
+  {
+   "frame": "data/eval/frames/person_garage_dim_08.jpg",
+   "clip": "person_garage_dim",
+   "person": 1,
+   "vehicle": 1,
+   "vehicle_type": "car",
+   "night": true,
+   "zone": "garage",
+   "note": "hard: dim garage, person seen only as torso/legs at close range"
+  },
+  {
+   "frame": "data/eval/frames/empty_road_night_aerial_01.jpg",
+   "clip": "empty_road_night_aerial",
+   "person": 0,
+   "vehicle": 0,
+   "vehicle_type": null,
+   "night": true,
+   "zone": "driveway",
+   "note": "empty scene: lit road from the air, no people or vehicles"
+  },
+  {
+   "frame": "data/eval/frames/empty_road_night_aerial_02.jpg",
+   "clip": "empty_road_night_aerial",
+   "person": 0,
+   "vehicle": 0,
+   "vehicle_type": null,
+   "night": true,
+   "zone": "driveway",
+   "note": "empty scene: lit road from the air, no people or vehicles"
+  },
+  {
+   "frame": "data/eval/frames/empty_road_night_aerial_03.jpg",
+   "clip": "empty_road_night_aerial",
+   "person": 0,
+   "vehicle": 0,
+   "vehicle_type": null,
+   "night": true,
+   "zone": "driveway",
+   "note": "empty scene: lit road from the air, no people or vehicles"
+  },
+  {
+   "frame": "data/eval/frames/empty_road_night_aerial_04.jpg",
+   "clip": "empty_road_night_aerial",
+   "person": 0,
+   "vehicle": 0,
+   "vehicle_type": null,
+   "night": true,
+   "zone": "driveway",
+   "note": "empty scene: lit road from the air, no people or vehicles"
+  },
+  {
+   "frame": "data/eval/frames/empty_road_night_aerial_05.jpg",
+   "clip": "empty_road_night_aerial",
+   "person": 0,
+   "vehicle": 0,
+   "vehicle_type": null,
+   "night": true,
+   "zone": "driveway",
+   "note": "empty scene: lit road from the air, no people or vehicles"
+  },
+  {
+   "frame": "data/eval/frames/empty_road_night_aerial_06.jpg",
+   "clip": "empty_road_night_aerial",
+   "person": 0,
+   "vehicle": 0,
+   "vehicle_type": null,
+   "night": true,
+   "zone": "driveway",
+   "note": "empty scene: lit road from the air, no people or vehicles"
+  },
+  {
+   "frame": "data/eval/frames/empty_road_night_aerial_07.jpg",
+   "clip": "empty_road_night_aerial",
+   "person": 0,
+   "vehicle": 0,
+   "vehicle_type": null,
+   "night": true,
+   "zone": "driveway",
+   "note": "empty scene: lit road from the air, no people or vehicles"
+  },
+  {
+   "frame": "data/eval/frames/empty_road_night_aerial_08.jpg",
+   "clip": "empty_road_night_aerial",
+   "person": 0,
+   "vehicle": 0,
+   "vehicle_type": null,
+   "night": true,
+   "zone": "driveway",
+   "note": "empty scene: lit road from the air, no people or vehicles"
+  }
+ ]
+}
